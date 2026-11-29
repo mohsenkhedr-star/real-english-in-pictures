@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01-01",
+    "page": 6,
+    "lines": [
+      "Hi, I’m Sami; I’ve just moved in upstairs.",
+      "Welcome to the building; I’m Nadia.",
+      "It’s nice to meet you; have you lived here long?",
+      "For about three years; let me know if you need anything."
+    ],
+    "avatars": [
+      "01-01-A",
+      "01-01-B"
+    ]
+  },
+  {
+    "id": "01-02",
+    "page": 10,
+    "lines": [
+      "I’m by the main entrance; where are you?",
+      "Do you mean the entrance next to the café?",
+      "Yes, that’s the one; can you see the blue sign?",
+      "I can see it now; hold on a second, I’m coming over."
+    ],
+    "avatars": [
+      "01-02-A",
+      "01-02-B"
+    ]
+  },
+  {
+    "id": "01-03",
+    "page": 14,
+    "lines": [
+      "Excuse me, could you hold the door for a moment?",
+      "Sure thing; would you like a hand with that box?",
+      "Yes, please; it’s heavier than I expected.",
+      "Let’s put it here, where it won’t block the doorway."
+    ],
+    "avatars": [
+      "01-03-A",
+      "01-03-B"
+    ]
+  },
+  {
+    "id": "01-04",
+    "page": 18,
+    "lines": [
+      "Why don’t you come over for lunch on Saturday?",
+      "I’d love to; what time works for you?",
+      "Around one, but let me check my schedule first.",
+      "That works for me; send me a message when you’re sure."
+    ],
+    "avatars": [
+      "01-04-A",
+      "01-04-B"
+    ]
+  },
+  {
+    "id": "01-05",
+    "page": 22,
+    "lines": [
+      "Could you grab some milk on your way home?",
+      "Of course; do we need anything else?",
+      "Just bread, and I’ll get dinner started.",
+      "Great; I’ll do the washing-up afterwards."
+    ],
+    "avatars": [
+      "01-05-A",
+      "01-05-B"
+    ]
+  },
+  {
+    "id": "01-06",
+    "page": 26,
+    "lines": [
+      "I’m sorry I didn’t bring your book; it slipped my mind.",
+      "That’s all right; I don’t need it until Friday.",
+      "Thanks for understanding; I’ll bring it tomorrow.",
+      "Could you send me a message before you set off?"
+    ],
+    "avatars": [
+      "01-06-A",
+      "01-06-B"
+    ]
+  },
+  {
+    "id": "01-07",
+    "page": 30,
+    "lines": [
+      "I’m torn between the early film and dinner at eight.",
+      "It comes down to how much time we want at the restaurant.",
+      "Let’s have dinner first; we can see the film another day.",
+      "That sounds sensible; I’ll book a table for eight."
+    ],
+    "avatars": [
+      "01-07-A",
+      "01-07-B"
+    ]
+  },
+  {
+    "id": "01-08",
+    "page": 34,
+    "lines": [
+      "Fancy a cuppa this arvo?",
+      "Sounds good, mate; I could do with a break.",
+      "You finished that long course, didn’t you? Good on you!",
+      "Cheers; I’m glad I stuck with it."
+    ],
+    "avatars": [
+      "01-08-A",
+      "01-08-B"
+    ]
+  }
+]
