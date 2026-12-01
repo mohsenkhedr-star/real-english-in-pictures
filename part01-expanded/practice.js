@@ -19,9 +19,9 @@ if(liveNo){liveVideo.src=new URL(liveNo+'.mp4',location.href).href;const liveSec
 // Most clips run A first then B; 01-02, 01-07 and 01-08 run the other way round.
 const liveSegments={'01-01':[0,6],'01-02':[1,0],'01-03':[0,7],'01-04':[0,6],'01-05':[0,2],'01-06':[0,7],'01-07':[5,0],'01-08':[7,0],'01-09':[0,5],'01-10':[1,6],'01-11':[0,4],'01-12':[0,5],'01-13':[0,6],'01-14':[2,0],'01-15':[0,2],'01-16':[0,6]};
 let liveSide='left';
-function setLiveSpeaker(side){liveSide=side;liveVideo.style.width='200%';liveVideo.style.transform=side==='right'?'translateX(-50%)':'translateX(0)';}
+function setLiveSpeaker(side){liveSide=side;}
 function playLiveVideo(){if(!liveVideo.src)return;const seg=liveSegments[liveNo]||[0,5];const from=seg[liveSide==='right'?1:0];liveVideo.loop=from<5;try{liveVideo.currentTime=from;}catch(e){}liveVideo.play().catch(()=>{});}
-function pauseLiveVideo(){liveVideo.pause();liveVideo.style.width='100%';liveVideo.style.transform='translateX(0)';}
+function pauseLiveVideo(){liveVideo.pause();}
 
 
 // The dialogue controls, continuous recognition, and scorer extend the approved player.
