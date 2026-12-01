@@ -21,6 +21,12 @@ const liveSegments = {
   "V01-04-01": [5, 0], "V01-04-02": [0, 5],
   "V01-05-01": [5, 1], "V01-05-02": [5, 1],
   "V01-06-01": [3, 6], "V01-06-02": [3, 6],
+  "V01-07-01": [0, 4], "V01-07-02": [4, 0], "V01-07-03": [0, 4],
+  "V01-08-01": [0, 5, 3], "V01-08-02": [3, 0],
+  "V01-09-01": [2, 5], "V01-09-02": [2, 5],
+  "V01-10-01": [2, 4], "V01-10-02": [2, 4], "V01-10-03": [2, 4],
+  "V01-11-01": [4, 0, 4], "V01-11-02": [0, 4],
+  "V01-12-01": [3, 6], "V01-12-02": [6, 3],
 };
 // Voice-gender corrections: the page's data-voice-gender is wrong for these
 // speakers (the book's pictures show a female server in V01-04 and two women
@@ -29,6 +35,10 @@ const liveSegments = {
 const liveGenders = {
   "V01-04-01": { A: "female" },
   "V01-05-01": { A: "female", B: "female" },
+  "V01-07-01": { A: "female" },
+  "V01-09-01": { B: "female" },
+  "V01-11-01": { C: "female" },
+  "V01-12-01": { A: "female" },
 };
 let liveVideo = null;
 if (liveSegments[livePageId]) {
@@ -55,7 +65,10 @@ function liveSpeakerLetter(turn) {
 function liveSegmentStart(turn) {
   const seg = liveSegments[livePageId];
   if (!seg) return 0;
-  return liveSpeakerLetter(turn) === "A" ? seg[0] : seg[1];
+  const letter = liveSpeakerLetter(turn);
+  if (letter === "A") return seg[0];
+  if (letter === "B") return seg[1];
+  return seg[2] ?? seg[1];
 }
 function liveSeek(start) {
   if (!liveVideo) return;
