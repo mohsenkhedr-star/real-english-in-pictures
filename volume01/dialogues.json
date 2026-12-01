@@ -1,0 +1,2220 @@
+[
+  {
+    "id": "V01-01-01",
+    "lines": [
+      "How’s it going? I haven’t seen you in ages.",
+      "Pretty good, thanks. I’ve just started a new job.",
+      "Oh, nice! How’s the new job going?",
+      "It’s busy, but I’m enjoying it. What have you been up to?",
+      "Mostly work. We should catch up sometime.",
+      "Definitely. I’d better get going, but I’ll message you."
+    ],
+    "avatars": [
+      "V01-01-01-A",
+      "V01-01-01-B"
+    ],
+    "title_en": "Starting a real conversation",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-01-01.html",
+    "sentence_ids": [
+      "V01-01-01-S01",
+      "V01-01-01-S02",
+      "V01-01-01-S03",
+      "V01-01-01-S04",
+      "V01-01-01-S05",
+      "V01-01-01-S06"
+    ]
+  },
+  {
+    "id": "V01-01-02",
+    "lines": [
+      "What do you do in your spare time?",
+      "I’m really into reading. How about you?",
+      "I enjoy walking. We should catch up sometime.",
+      "I’d like that. Let me give you my number."
+    ],
+    "avatars": [
+      "V01-01-02-A",
+      "V01-01-02-B"
+    ],
+    "title_en": "At a community event",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-01-02.html",
+    "sentence_ids": [
+      "V01-01-02-S01",
+      "V01-01-02-S02",
+      "V01-01-02-S03",
+      "V01-01-02-S04"
+    ]
+  },
+  {
+    "id": "V01-02-01",
+    "lines": [
+      "The delivery is booked for Friday at fifteen thirty.",
+      "Sorry, your voice is breaking up. Could you say that again?",
+      "Friday. Three thirty in the afternoon.",
+      "Just to be clear, do you mean this Friday?",
+      "Yes, this Friday. I’ll send you a message as well.",
+      "Great, thanks. That’s clear now."
+    ],
+    "avatars": [
+      "V01-02-01-A",
+      "V01-02-01-B"
+    ],
+    "title_en": "Understanding and being understood",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-02-01.html",
+    "sentence_ids": [
+      "V01-02-01-S01",
+      "V01-02-01-S02",
+      "V01-02-01-S03",
+      "V01-02-01-S04",
+      "V01-02-01-S05",
+      "V01-02-01-S06"
+    ]
+  },
+  {
+    "id": "V01-02-02",
+    "lines": [
+      "Could you say that again, please?",
+      "Please fill in the form and bring it back to me.",
+      "Just to be clear, do you mean this form?",
+      "Yes, that’s the one."
+    ],
+    "avatars": [
+      "V01-02-02-A",
+      "V01-02-02-B"
+    ],
+    "title_en": "In a busy reception area",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-02-02.html",
+    "sentence_ids": [
+      "V01-02-02-S01",
+      "V01-02-02-S02",
+      "V01-02-02-S03",
+      "V01-02-02-S04"
+    ]
+  },
+  {
+    "id": "V01-03-01",
+    "lines": [
+      "Are you free on Saturday evening?",
+      "I’m afraid I can’t make it. I’ve got a late shift.",
+      "No problem. Shall we get together on Sunday instead?",
+      "That works for me. Around six?",
+      "Perfect. I’ll book a table and get back to you.",
+      "Great. Thanks for sorting it out."
+    ],
+    "avatars": [
+      "V01-03-01-A",
+      "V01-03-01-B"
+    ],
+    "title_en": "Making plans and changing them",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-03-01.html",
+    "sentence_ids": [
+      "V01-03-01-S01",
+      "V01-03-01-S02",
+      "V01-03-01-S03",
+      "V01-03-01-S04",
+      "V01-03-01-S05",
+      "V01-03-01-S06"
+    ]
+  },
+  {
+    "id": "V01-03-02",
+    "lines": [
+      "Something’s come up. Could we move dinner to Friday?",
+      "Friday works for me. What time?",
+      "I’ll check with the restaurant and get back to you.",
+      "Thanks for letting me know."
+    ],
+    "avatars": [
+      "V01-03-02-A",
+      "V01-03-02-B"
+    ],
+    "title_en": "Changing a dinner booking",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-03-02.html",
+    "sentence_ids": [
+      "V01-03-02-S01",
+      "V01-03-02-S02",
+      "V01-03-02-S03",
+      "V01-03-02-S04"
+    ]
+  },
+  {
+    "id": "V01-04-01",
+    "lines": [
+      "Are you ready to order?",
+      "Yes. Could I have poached eggs on toast, please?",
+      "Of course. Anything else?",
+      "Does the sauce contain nuts? I’m allergic to peanuts.",
+      "I’ll check with the kitchen before I take your order.",
+      "Thank you. Could I have a coffee as well?"
+    ],
+    "avatars": [
+      "V01-04-01-A",
+      "V01-04-01-B"
+    ],
+    "title_en": "Ordering food and eating out",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-04-01.html",
+    "sentence_ids": [
+      "V01-04-01-S01",
+      "V01-04-01-S02",
+      "V01-04-01-S03",
+      "V01-04-01-S04",
+      "V01-04-01-S05",
+      "V01-04-01-S06"
+    ]
+  },
+  {
+    "id": "V01-04-02",
+    "lines": [
+      "Could I get this to take away?",
+      "Of course. Would you like a bag?",
+      "Yes, please. And could you leave the onions out?",
+      "I’ll check whether the kitchen can do that."
+    ],
+    "avatars": [
+      "V01-04-02-A",
+      "V01-04-02-B"
+    ],
+    "title_en": "Checking a takeaway order",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-04-02.html",
+    "sentence_ids": [
+      "V01-04-02-S01",
+      "V01-04-02-S02",
+      "V01-04-02-S03",
+      "V01-04-02-S04"
+    ]
+  },
+  {
+    "id": "V01-05-01",
+    "lines": [
+      "Can I help you find anything?",
+      "Yes, do you have this jacket in a smaller size?",
+      "I’ll have a look in the stockroom.",
+      "Thanks. Could I try it on if you find one?",
+      "Of course. The fitting rooms are over there.",
+      "Great. And can I pay by card?"
+    ],
+    "avatars": [
+      "V01-05-01-A",
+      "V01-05-01-B"
+    ],
+    "title_en": "Shopping and talking about money",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-05-01.html",
+    "sentence_ids": [
+      "V01-05-01-S01",
+      "V01-05-01-S02",
+      "V01-05-01-S03",
+      "V01-05-01-S04",
+      "V01-05-01-S05",
+      "V01-05-01-S06"
+    ]
+  },
+  {
+    "id": "V01-05-02",
+    "lines": [
+      "Could I have half a kilo of tomatoes, please?",
+      "Certainly. Anything else?",
+      "Some spinach as well. How much does it come to altogether?",
+      "I’ll weigh them and check the total for you."
+    ],
+    "avatars": [
+      "V01-05-02-A",
+      "V01-05-02-B"
+    ],
+    "title_en": "At a vegetable stall",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-05-02.html",
+    "sentence_ids": [
+      "V01-05-02-S01",
+      "V01-05-02-S02",
+      "V01-05-02-S03",
+      "V01-05-02-S04"
+    ]
+  },
+  {
+    "id": "V01-06-01",
+    "lines": [
+      "Could you drop me off at the station?",
+      "Sure. Which entrance do you need?",
+      "The main entrance, please. How long does it take?",
+      "Usually fifteen minutes, but traffic’s heavy today.",
+      "I’ll let my friend know I’m running late.",
+      "Good idea. I’ll stop as close to the entrance as I can."
+    ],
+    "avatars": [
+      "V01-06-01-A",
+      "V01-06-01-B"
+    ],
+    "title_en": "Getting around and travelling",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-06-01.html",
+    "sentence_ids": [
+      "V01-06-01-S01",
+      "V01-06-01-S02",
+      "V01-06-01-S03",
+      "V01-06-01-S04",
+      "V01-06-01-S05",
+      "V01-06-01-S06"
+    ]
+  },
+  {
+    "id": "V01-06-02",
+    "lines": [
+      "I’m outside the main entrance. Could you pick me up here?",
+      "Yes, but I’m running about ten minutes late.",
+      "No problem. Let me know when you’re close.",
+      "Will do. Thanks for waiting."
+    ],
+    "avatars": [
+      "V01-06-02-A",
+      "V01-06-02-B"
+    ],
+    "title_en": "Waiting for a friend’s car",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-06-02.html",
+    "sentence_ids": [
+      "V01-06-02-S01",
+      "V01-06-02-S02",
+      "V01-06-02-S03",
+      "V01-06-02-S04"
+    ]
+  },
+  {
+    "id": "V01-07-01",
+    "lines": [
+      "Hi, the kitchen tap keeps dripping.",
+      "Thanks for letting me know. When did it start?",
+      "Yesterday. Could you send someone to have a look?",
+      "I can arrange a plumber for tomorrow afternoon.",
+      "That works for me. I’ll be home after five.",
+      "I’ll confirm the time with you before they come round."
+    ],
+    "avatars": [
+      "V01-07-01-A",
+      "V01-07-01-B"
+    ],
+    "title_en": "Home rental and everyday repairs",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-07-01.html",
+    "sentence_ids": [
+      "V01-07-01-S01",
+      "V01-07-01-S02",
+      "V01-07-01-S03",
+      "V01-07-01-S04",
+      "V01-07-01-S05",
+      "V01-07-01-S06"
+    ]
+  },
+  {
+    "id": "V01-07-02",
+    "lines": [
+      "Thanks for coming round. The kitchen tap keeps dripping.",
+      "Could you show me where the water is coming from?",
+      "Here. Could you have a look?",
+      "Yes. I’ll explain what I find before starting any work."
+    ],
+    "avatars": [
+      "V01-07-02-A",
+      "V01-07-02-B"
+    ],
+    "title_en": "Meeting a plumber",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-07-02.html",
+    "sentence_ids": [
+      "V01-07-02-S01",
+      "V01-07-02-S02",
+      "V01-07-02-S03",
+      "V01-07-02-S04"
+    ]
+  },
+  {
+    "id": "V01-08-01",
+    "lines": [
+      "Let’s get the ball rolling. Could you bring us up to speed?",
+      "The draft is ready, but I’m waiting for the supplier’s figures.",
+      "Could you give me a hand with the summary afterwards?",
+      "Yes. I’ll get right on it once the figures arrive.",
+      "Good. Please follow up with the supplier and keep me posted.",
+      "Will do. I’ll send an update by three."
+    ],
+    "avatars": [
+      "V01-08-01-A",
+      "V01-08-01-B",
+      "V01-08-01-C"
+    ],
+    "title_en": "Working with people and running meetings",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-08-01.html",
+    "sentence_ids": [
+      "V01-08-01-S01",
+      "V01-08-01-S02",
+      "V01-08-01-S03",
+      "V01-08-01-S04",
+      "V01-08-01-S05",
+      "V01-08-01-S06"
+    ]
+  },
+  {
+    "id": "V01-08-02",
+    "lines": [
+      "Could you follow up with the supplier today?",
+      "Yes. I’ll get right on it.",
+      "Great. Please keep me posted.",
+      "I’ll send a summary by the end of the day."
+    ],
+    "avatars": [
+      "V01-08-02-A",
+      "V01-08-02-B"
+    ],
+    "title_en": "Following up after a meeting",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-08-02.html",
+    "sentence_ids": [
+      "V01-08-02-S01",
+      "V01-08-02-S02",
+      "V01-08-02-S03",
+      "V01-08-02-S04"
+    ]
+  },
+  {
+    "id": "V01-09-01",
+    "lines": [
+      "Could you take on another report this week?",
+      "I’ve got a lot on my plate. Could we agree on the priorities first?",
+      "The client update is the most urgent.",
+      "Then I can finish that first and start the new report tomorrow.",
+      "That sounds reasonable. Let’s break it down into smaller steps.",
+      "Thanks. I’ll send you a realistic timeline this afternoon."
+    ],
+    "avatars": [
+      "V01-09-01-A",
+      "V01-09-01-B"
+    ],
+    "title_en": "Workload problems and decisions",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-09-01.html",
+    "sentence_ids": [
+      "V01-09-01-S01",
+      "V01-09-01-S02",
+      "V01-09-01-S03",
+      "V01-09-01-S04",
+      "V01-09-01-S05",
+      "V01-09-01-S06"
+    ]
+  },
+  {
+    "id": "V01-09-02",
+    "lines": [
+      "Do you want to accept the offer?",
+      "Let me sleep on it. There’s a lot at stake.",
+      "Fair enough. We shouldn’t jump to conclusions.",
+      "I’ll compare the details and give you an answer tomorrow."
+    ],
+    "avatars": [
+      "V01-09-02-A",
+      "V01-09-02-B"
+    ],
+    "title_en": "Considering a new offer",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-09-02.html",
+    "sentence_ids": [
+      "V01-09-02-S01",
+      "V01-09-02-S02",
+      "V01-09-02-S03",
+      "V01-09-02-S04"
+    ]
+  },
+  {
+    "id": "V01-10-01",
+    "lines": [
+      "I need to get something off my chest.",
+      "Of course. Do you want to talk about it?",
+      "I snapped at a colleague, and now I feel awful.",
+      "That sounds difficult. Could you speak to them tomorrow?",
+      "Yes. I think I should apologise properly.",
+      "You can count on me if you want to practise what to say."
+    ],
+    "avatars": [
+      "V01-10-01-A",
+      "V01-10-01-B"
+    ],
+    "title_en": "Feelings support and boundaries",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-10-01.html",
+    "sentence_ids": [
+      "V01-10-01-S01",
+      "V01-10-01-S02",
+      "V01-10-01-S03",
+      "V01-10-01-S04",
+      "V01-10-01-S05",
+      "V01-10-01-S06"
+    ]
+  },
+  {
+    "id": "V01-10-02",
+    "lines": [
+      "I’m sorry I snapped at you earlier.",
+      "Thanks for saying that. I’d like to explain how I felt.",
+      "Of course. I’ll hear you out.",
+      "I appreciate that. Let’s take our time."
+    ],
+    "avatars": [
+      "V01-10-02-A",
+      "V01-10-02-B"
+    ],
+    "title_en": "Repairing a disagreement",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-10-02.html",
+    "sentence_ids": [
+      "V01-10-02-S01",
+      "V01-10-02-S02",
+      "V01-10-02-S03",
+      "V01-10-02-S04"
+    ]
+  },
+  {
+    "id": "V01-11-01",
+    "lines": [
+      "How can I help you?",
+      "I’d like to book an appointment. My wrist has been sore since yesterday.",
+      "Would tomorrow morning be suitable?",
+      "Yes. Could you write the time down for me?",
+      "Could you show me where it hurts?",
+      "Here, near my thumb. It hurts when I bend my fingers."
+    ],
+    "avatars": [
+      "V01-11-01-A",
+      "V01-11-01-B",
+      "V01-11-01-C"
+    ],
+    "title_en": "Describing symptoms and everyday body language",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-11",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-11-01.html",
+    "sentence_ids": [
+      "V01-11-01-S01",
+      "V01-11-01-S02",
+      "V01-11-01-S03",
+      "V01-11-01-S04",
+      "V01-11-01-S05",
+      "V01-11-01-S06"
+    ]
+  },
+  {
+    "id": "V01-11-02",
+    "lines": [
+      "I cut my thumb while I was cooking.",
+      "Can you show me which part hurts?",
+      "Here, near my fingernail. My index finger is fine.",
+      "Please explain that to the clinician when they see you."
+    ],
+    "avatars": [
+      "V01-11-02-A",
+      "V01-11-02-B"
+    ],
+    "title_en": "Describing a small hand injury",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-11",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-11-02.html",
+    "sentence_ids": [
+      "V01-11-02-S01",
+      "V01-11-02-S02",
+      "V01-11-02-S03",
+      "V01-11-02-S04"
+    ]
+  },
+  {
+    "id": "V01-12-01",
+    "lines": [
+      "The wind’s picking up. Have you checked the forecast?",
+      "Yes. It looks like it’s going to rain later.",
+      "Shall we take a different route?",
+      "Good idea. The path by the beach is steeper than I expected.",
+      "We can still make the most of the morning.",
+      "Exactly. Let’s head back before the rain starts."
+    ],
+    "avatars": [
+      "V01-12-01-A",
+      "V01-12-01-B"
+    ],
+    "title_en": "Weather nature and the outdoors",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-12",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-12-01.html",
+    "sentence_ids": [
+      "V01-12-01-S01",
+      "V01-12-01-S02",
+      "V01-12-01-S03",
+      "V01-12-01-S04",
+      "V01-12-01-S05",
+      "V01-12-01-S06"
+    ]
+  },
+  {
+    "id": "V01-12-02",
+    "lines": [
+      "It looks like it’s going to rain.",
+      "Shall we go to the gallery instead?",
+      "Good idea. We can go for a hike another day.",
+      "Exactly. Let’s check when it opens."
+    ],
+    "avatars": [
+      "V01-12-02-A",
+      "V01-12-02-B"
+    ],
+    "title_en": "Choosing an indoor alternative",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-12",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-12-02.html",
+    "sentence_ids": [
+      "V01-12-02-S01",
+      "V01-12-02-S02",
+      "V01-12-02-S03",
+      "V01-12-02-S04"
+    ]
+  },
+  {
+    "id": "V01-13-01",
+    "lines": [
+      "What do you like doing outside work?",
+      "I’m more of an outdoors person. I like walking by the coast.",
+      "Same here. My sister is really into horoscopes, though.",
+      "I’m not really into them, but we all have different interests.",
+      "Absolutely. Would you like some more tea?",
+      "Yes, please. And thanks for having us."
+    ],
+    "avatars": [
+      "V01-13-01-A",
+      "V01-13-01-B"
+    ],
+    "title_en": "Personality culture and social occasions",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-13",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-13-01.html",
+    "sentence_ids": [
+      "V01-13-01-S01",
+      "V01-13-01-S02",
+      "V01-13-01-S03",
+      "V01-13-01-S04",
+      "V01-13-01-S05",
+      "V01-13-01-S06"
+    ]
+  },
+  {
+    "id": "V01-13-02",
+    "lines": [
+      "That recipe has been passed down through the family.",
+      "I’d never have guessed! Who taught you to make it?",
+      "My grandmother. Cooking helps us keep in touch.",
+      "That’s lovely. Thanks for sharing it."
+    ],
+    "avatars": [
+      "V01-13-02-A",
+      "V01-13-02-B"
+    ],
+    "title_en": "Talking about a family recipe",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-13",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-13-02.html",
+    "sentence_ids": [
+      "V01-13-02-S01",
+      "V01-13-02-S02",
+      "V01-13-02-S03",
+      "V01-13-02-S04"
+    ]
+  },
+  {
+    "id": "V01-14-01",
+    "lines": [
+      "According to this report, the minister has stepped down.",
+      "Has that been confirmed by another source?",
+      "The article quotes a statement, but some details are still unclear.",
+      "Then let’s distinguish the confirmed facts from the opinions.",
+      "Agreed. The proposal seems to have drawn mixed reactions.",
+      "I’d like to read the full statement before forming an opinion."
+    ],
+    "avatars": [
+      "V01-14-01-A",
+      "V01-14-01-B"
+    ],
+    "title_en": "Following the news and public discussion",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-14",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-14-01.html",
+    "sentence_ids": [
+      "V01-14-01-S01",
+      "V01-14-01-S02",
+      "V01-14-01-S03",
+      "V01-14-01-S04",
+      "V01-14-01-S05",
+      "V01-14-01-S06"
+    ]
+  },
+  {
+    "id": "V01-14-02",
+    "lines": [
+      "The headline sounds certain, but the article is more cautious.",
+      "Has the claim been independently verified?",
+      "Not yet, according to the report.",
+      "Then let’s wait for more information before forming an opinion."
+    ],
+    "avatars": [
+      "V01-14-02-A",
+      "V01-14-02-B"
+    ],
+    "title_en": "Reading a second news source",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-14",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-14-02.html",
+    "sentence_ids": [
+      "V01-14-02-S01",
+      "V01-14-02-S02",
+      "V01-14-02-S03",
+      "V01-14-02-S04"
+    ]
+  },
+  {
+    "id": "V01-15-01",
+    "lines": [
+      "Could you walk me through the main findings?",
+      "The system isn’t working as expected. We need a further inspection.",
+      "Will that affect the programme?",
+      "Possibly. We’re reviewing the scope before we proceed.",
+      "Please flag any issues as soon as you identify them.",
+      "Of course. I’ll confirm the details in writing this afternoon."
+    ],
+    "avatars": [
+      "V01-15-01-A",
+      "V01-15-01-B"
+    ],
+    "title_en": "Property projects and technical conversations",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-15",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-15-01.html",
+    "sentence_ids": [
+      "V01-15-01-S01",
+      "V01-15-01-S02",
+      "V01-15-01-S03",
+      "V01-15-01-S04",
+      "V01-15-01-S05",
+      "V01-15-01-S06"
+    ]
+  },
+  {
+    "id": "V01-15-02",
+    "lines": [
+      "Could you send through the revised drawings?",
+      "Yes. I’ll flag the changes in my email.",
+      "Please explain what this means for the schedule.",
+      "I’ll review the details and confirm them in writing."
+    ],
+    "avatars": [
+      "V01-15-02-A",
+      "V01-15-02-B"
+    ],
+    "title_en": "Explaining a project update",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-15",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-15-02.html",
+    "sentence_ids": [
+      "V01-15-02-S01",
+      "V01-15-02-S02",
+      "V01-15-02-S03",
+      "V01-15-02-S04"
+    ]
+  },
+  {
+    "id": "V01-16-01",
+    "lines": [
+      "Broadly speaking, the plan makes sense.",
+      "I agree with you up to a point, but I’m not entirely convinced.",
+      "What makes you say that?",
+      "We haven’t taken the extra costs into account.",
+      "That’s a fair point. We need more information.",
+      "Exactly. Let’s compare the figures before drawing a conclusion."
+    ],
+    "avatars": [
+      "V01-16-01-A",
+      "V01-16-01-B"
+    ],
+    "title_en": "Explaining opinions reasons and evidence",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-16",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-16-01.html",
+    "sentence_ids": [
+      "V01-16-01-S01",
+      "V01-16-01-S02",
+      "V01-16-01-S03",
+      "V01-16-01-S04",
+      "V01-16-01-S05",
+      "V01-16-01-S06"
+    ]
+  },
+  {
+    "id": "V01-16-02",
+    "lines": [
+      "The first option is cheaper, but the second may last longer.",
+      "That’s a fair point. We should take that into account.",
+      "We still need evidence about the maintenance costs.",
+      "Agreed. Let’s check the details before drawing a conclusion."
+    ],
+    "avatars": [
+      "V01-16-02-A",
+      "V01-16-02-B"
+    ],
+    "title_en": "Comparing two options",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-16",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-16-02.html",
+    "sentence_ids": [
+      "V01-16-02-S01",
+      "V01-16-02-S02",
+      "V01-16-02-S03",
+      "V01-16-02-S04"
+    ]
+  },
+  {
+    "id": "V01-17-01",
+    "lines": [
+      "What matters most to you in this election?",
+      "Public transport. I’d like to know how they plan to fund it.",
+      "I see your point, but housing is my main concern.",
+      "How would their proposal affect people in our area?",
+      "I’m not sure. We should read the detailed plan.",
+      "Agreed. Let’s focus on the policy rather than the person."
+    ],
+    "avatars": [
+      "V01-17-01-A",
+      "V01-17-01-B"
+    ],
+    "title_en": "Politics elections and civic life",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-17",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-17-01.html",
+    "sentence_ids": [
+      "V01-17-01-S01",
+      "V01-17-01-S02",
+      "V01-17-01-S03",
+      "V01-17-01-S04",
+      "V01-17-01-S05",
+      "V01-17-01-S06"
+    ]
+  },
+  {
+    "id": "V01-17-02",
+    "lines": [
+      "What does the party stand for?",
+      "The leaflet describes its priorities, but I still have questions.",
+      "I’m still making up my mind.",
+      "We can compare the proposals without agreeing on everything."
+    ],
+    "avatars": [
+      "V01-17-02-A",
+      "V01-17-02-B"
+    ],
+    "title_en": "At a community discussion",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-17",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-17-02.html",
+    "sentence_ids": [
+      "V01-17-02-S01",
+      "V01-17-02-S02",
+      "V01-17-02-S03",
+      "V01-17-02-S04"
+    ]
+  },
+  {
+    "id": "V01-18-01",
+    "lines": [
+      "Our bills have gone up again.",
+      "The cost of living is putting pressure on our budget.",
+      "Could we cut back on non-essential spending?",
+      "Yes, but let’s compare the total costs first.",
+      "We should also set some money aside for unexpected bills.",
+      "Agreed. Let’s go through the figures together."
+    ],
+    "avatars": [
+      "V01-18-01-A",
+      "V01-18-01-B"
+    ],
+    "title_en": "The economy prices and cost of living",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-18",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-18-01.html",
+    "sentence_ids": [
+      "V01-18-01-S01",
+      "V01-18-01-S02",
+      "V01-18-01-S03",
+      "V01-18-01-S04",
+      "V01-18-01-S05",
+      "V01-18-01-S06"
+    ]
+  },
+  {
+    "id": "V01-18-02",
+    "lines": [
+      "Business has slowed down this month.",
+      "Is that based on sales or enquiries?",
+      "Sales. Enquiries seem to be picking up.",
+      "Let’s compare both before drawing conclusions."
+    ],
+    "avatars": [
+      "V01-18-02-A",
+      "V01-18-02-B"
+    ],
+    "title_en": "Discussing a small business",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-18",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-18-02.html",
+    "sentence_ids": [
+      "V01-18-02-S01",
+      "V01-18-02-S02",
+      "V01-18-02-S03",
+      "V01-18-02-S04"
+    ]
+  },
+  {
+    "id": "V01-19-01",
+    "lines": [
+      "How is my child getting on in class?",
+      "She’s making steady progress in reading.",
+      "What would you suggest we work on at home?",
+      "A little reading each day would support the classwork.",
+      "Could we set a small goal for the next few weeks?",
+      "Yes. Let’s agree a goal and review how it’s going."
+    ],
+    "avatars": [
+      "V01-19-01-A",
+      "V01-19-01-B"
+    ],
+    "title_en": "School learning and parent teacher conversations",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-19",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-19-01.html",
+    "sentence_ids": [
+      "V01-19-01-S01",
+      "V01-19-01-S02",
+      "V01-19-01-S03",
+      "V01-19-01-S04",
+      "V01-19-01-S05",
+      "V01-19-01-S06"
+    ]
+  },
+  {
+    "id": "V01-19-02",
+    "lines": [
+      "Could you explain what the assignment involves?",
+      "Read the short article and write a response.",
+      "When does it need to be handed in?",
+      "Check the date on the task sheet, and ask if it’s unclear."
+    ],
+    "avatars": [
+      "V01-19-02-A",
+      "V01-19-02-B"
+    ],
+    "title_en": "Checking a homework task",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-19",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-19-02.html",
+    "sentence_ids": [
+      "V01-19-02-S01",
+      "V01-19-02-S02",
+      "V01-19-02-S03",
+      "V01-19-02-S04"
+    ]
+  },
+  {
+    "id": "V01-20-01",
+    "lines": [
+      "Could you clarify the assessment criteria?",
+      "You need a clear argument supported by evidence.",
+      "I’m trying to narrow down my topic.",
+      "Choose one question you can explore in enough detail.",
+      "Could we go through one example together?",
+      "Yes. Let’s look at how the claim connects to the evidence."
+    ],
+    "avatars": [
+      "V01-20-01-A",
+      "V01-20-01-B"
+    ],
+    "title_en": "University exams and independent study",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-20",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-20-01.html",
+    "sentence_ids": [
+      "V01-20-01-S01",
+      "V01-20-01-S02",
+      "V01-20-01-S03",
+      "V01-20-01-S04",
+      "V01-20-01-S05",
+      "V01-20-01-S06"
+    ]
+  },
+  {
+    "id": "V01-20-02",
+    "lines": [
+      "I’ve fallen a little behind with the reading.",
+      "Shall we go through the main points together?",
+      "Yes. I’d like to understand the reasoning.",
+      "Let’s work through one example first."
+    ],
+    "avatars": [
+      "V01-20-02-A",
+      "V01-20-02-B"
+    ],
+    "title_en": "Planning a study session",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-20",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-20-02.html",
+    "sentence_ids": [
+      "V01-20-02-S01",
+      "V01-20-02-S02",
+      "V01-20-02-S03",
+      "V01-20-02-S04"
+    ]
+  },
+  {
+    "id": "V01-21-01",
+    "lines": [
+      "Could we talk about how to share the chores?",
+      "Yes. I didn’t mean to leave it all to you.",
+      "I’ll do the washing-up if you put the food away.",
+      "That works. Shall we take turns cooking this week?",
+      "Good idea. Let’s plan ahead for the busy evenings.",
+      "Agreed. We can review the routine next weekend."
+    ],
+    "avatars": [
+      "V01-21-01-A",
+      "V01-21-01-B"
+    ],
+    "title_en": "Family life parenting and shared responsibilities",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-21",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-21-01.html",
+    "sentence_ids": [
+      "V01-21-01-S01",
+      "V01-21-01-S02",
+      "V01-21-01-S03",
+      "V01-21-01-S04",
+      "V01-21-01-S05",
+      "V01-21-01-S06"
+    ]
+  },
+  {
+    "id": "V01-21-02",
+    "lines": [
+      "Could you pick the children up after school?",
+      "Yes. What time should I be there?",
+      "I’ll send you the details. Thanks for stepping in.",
+      "No problem. Let’s confirm who’s collecting them tomorrow too."
+    ],
+    "avatars": [
+      "V01-21-02-A",
+      "V01-21-02-B"
+    ],
+    "title_en": "Arranging school collection",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-21",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-21-02.html",
+    "sentence_ids": [
+      "V01-21-02-S01",
+      "V01-21-02-S02",
+      "V01-21-02-S03",
+      "V01-21-02-S04"
+    ]
+  },
+  {
+    "id": "V01-22-01",
+    "lines": [
+      "I don’t think we’ve met properly. I’m Sam.",
+      "I’m Hana. I’m still finding my feet in the area.",
+      "We’re putting together a small event. Would you like to join us?",
+      "I’d love to. Let me know if I can help with anything.",
+      "Thanks. We could use a hand setting up the tables.",
+      "I’d be happy to lend a hand."
+    ],
+    "avatars": [
+      "V01-22-01-A",
+      "V01-22-01-B"
+    ],
+    "title_en": "Friends neighbours and community life",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-22",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-22-01.html",
+    "sentence_ids": [
+      "V01-22-01-S01",
+      "V01-22-01-S02",
+      "V01-22-01-S03",
+      "V01-22-01-S04",
+      "V01-22-01-S05",
+      "V01-22-01-S06"
+    ]
+  },
+  {
+    "id": "V01-22-02",
+    "lines": [
+      "Could we keep the noise down after ten?",
+      "Of course. I didn’t realise it was carrying through the wall.",
+      "Thanks. I appreciate it.",
+      "No problem. Let me know if it happens again."
+    ],
+    "avatars": [
+      "V01-22-02-A",
+      "V01-22-02-B"
+    ],
+    "title_en": "A polite neighbour request",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-22",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-22-02.html",
+    "sentence_ids": [
+      "V01-22-02-S01",
+      "V01-22-02-S02",
+      "V01-22-02-S03",
+      "V01-22-02-S04"
+    ]
+  },
+  {
+    "id": "V01-23-01",
+    "lines": [
+      "Could you tell me which form I need?",
+      "What are you trying to update?",
+      "My contact details. I’m not sure which section applies to me.",
+      "I can show you the relevant section.",
+      "Thanks. How can I check the progress afterwards?",
+      "Keep the reference number and use the status page."
+    ],
+    "avatars": [
+      "V01-23-01-A",
+      "V01-23-01-B"
+    ],
+    "title_en": "Public services forms and appointments",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-23",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-23-01.html",
+    "sentence_ids": [
+      "V01-23-01-S01",
+      "V01-23-01-S02",
+      "V01-23-01-S03",
+      "V01-23-01-S04",
+      "V01-23-01-S05",
+      "V01-23-01-S06"
+    ]
+  },
+  {
+    "id": "V01-23-02",
+    "lines": [
+      "I submitted it last week but haven’t heard back.",
+      "Do you have a reference number?",
+      "Yes. Could you put me through to the right department?",
+      "I’ll check which team handles that request."
+    ],
+    "avatars": [
+      "V01-23-02-A",
+      "V01-23-02-B"
+    ],
+    "title_en": "Following up a request",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-23",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-23-02.html",
+    "sentence_ids": [
+      "V01-23-02-S01",
+      "V01-23-02-S02",
+      "V01-23-02-S03",
+      "V01-23-02-S04"
+    ]
+  },
+  {
+    "id": "V01-24-01",
+    "lines": [
+      "I’d like to ask about a charge on my statement.",
+      "Which transaction are you referring to?",
+      "This one. I don’t recognise it.",
+      "I can explain the description and the date shown here.",
+      "Could you send me a breakdown of the charges?",
+      "Yes. I’ll also explain how you can follow it up."
+    ],
+    "avatars": [
+      "V01-24-01-A",
+      "V01-24-01-B"
+    ],
+    "title_en": "Banking bills insurance and everyday administration",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-24",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-24-01.html",
+    "sentence_ids": [
+      "V01-24-01-S01",
+      "V01-24-01-S02",
+      "V01-24-01-S03",
+      "V01-24-01-S04",
+      "V01-24-01-S05",
+      "V01-24-01-S06"
+    ]
+  },
+  {
+    "id": "V01-24-02",
+    "lines": [
+      "What does the policy cover?",
+      "Let’s go through the cover and exclusions.",
+      "Could you send me written confirmation of the change?",
+      "I’ll explain what can be confirmed in writing."
+    ],
+    "avatars": [
+      "V01-24-02-A",
+      "V01-24-02-B"
+    ],
+    "title_en": "Checking an insurance document",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-24",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-24-02.html",
+    "sentence_ids": [
+      "V01-24-02-S01",
+      "V01-24-02-S02",
+      "V01-24-02-S03",
+      "V01-24-02-S04"
+    ]
+  },
+  {
+    "id": "V01-25-01",
+    "lines": [
+      "I’m having trouble signing in.",
+      "What happens when you try?",
+      "The page keeps freezing. I’ve tried restarting it.",
+      "Could you describe the error message without sharing your password?",
+      "Yes. Could you talk me through the next steps?",
+      "Of course. Let’s check one thing at a time."
+    ],
+    "avatars": [
+      "V01-25-01-A",
+      "V01-25-01-B"
+    ],
+    "title_en": "Digital life technology and troubleshooting",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-25",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-25-01.html",
+    "sentence_ids": [
+      "V01-25-01-S01",
+      "V01-25-01-S02",
+      "V01-25-01-S03",
+      "V01-25-01-S04",
+      "V01-25-01-S05",
+      "V01-25-01-S06"
+    ]
+  },
+  {
+    "id": "V01-25-02",
+    "lines": [
+      "The file is too large to upload.",
+      "Could you check the allowed file size?",
+      "I’ll check. Could you also confirm that the link works?",
+      "Yes. I’ll let you know what I see."
+    ],
+    "avatars": [
+      "V01-25-02-A",
+      "V01-25-02-B"
+    ],
+    "title_en": "Sharing a document",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-25",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-25-02.html",
+    "sentence_ids": [
+      "V01-25-02-S01",
+      "V01-25-02-S02",
+      "V01-25-02-S03",
+      "V01-25-02-S04"
+    ]
+  },
+  {
+    "id": "V01-26-01",
+    "lines": [
+      "Could you tell me about your experience?",
+      "My experience has mainly been in project delivery.",
+      "Could you give me a recent example?",
+      "I’d be happy to talk you through one. I worked closely with the team to resolve an issue.",
+      "What did you learn from that?",
+      "The importance of clear responsibilities and timely communication."
+    ],
+    "avatars": [
+      "V01-26-01-A",
+      "V01-26-01-B"
+    ],
+    "title_en": "Jobs interviews and career conversations",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-26",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-26-01.html",
+    "sentence_ids": [
+      "V01-26-01-S01",
+      "V01-26-01-S02",
+      "V01-26-01-S03",
+      "V01-26-01-S04",
+      "V01-26-01-S05",
+      "V01-26-01-S06"
+    ]
+  },
+  {
+    "id": "V01-26-02",
+    "lines": [
+      "I’m following up on our conversation last week.",
+      "Thanks for getting in touch. What would you like to know?",
+      "I’d like to understand the next steps in the process.",
+      "I can explain the current stage and how we’ll update you."
+    ],
+    "avatars": [
+      "V01-26-02-A",
+      "V01-26-02-B"
+    ],
+    "title_en": "A follow-up call",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-26",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-26-02.html",
+    "sentence_ids": [
+      "V01-26-02-S01",
+      "V01-26-02-S02",
+      "V01-26-02-S03",
+      "V01-26-02-S04"
+    ]
+  },
+  {
+    "id": "V01-27-01",
+    "lines": [
+      "I’d like to explain a problem with my order.",
+      "Could you tell me what happened?",
+      "The item arrived damaged. What options are available?",
+      "I’ll look into it and explain the next steps.",
+      "Thanks. I’d prefer a replacement if that’s possible.",
+      "I’ll check that and confirm the available options in writing."
+    ],
+    "avatars": [
+      "V01-27-01-A",
+      "V01-27-01-B"
+    ],
+    "title_en": "Customer service returns and complaints",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-27",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-27-01.html",
+    "sentence_ids": [
+      "V01-27-01-S01",
+      "V01-27-01-S02",
+      "V01-27-01-S03",
+      "V01-27-01-S04",
+      "V01-27-01-S05",
+      "V01-27-01-S06"
+    ]
+  },
+  {
+    "id": "V01-27-02",
+    "lines": [
+      "I’ve already contacted support twice.",
+      "Do you have your reference number?",
+      "Yes. Could this be escalated to the appropriate team?",
+      "I’ll check the case and explain the review process."
+    ],
+    "avatars": [
+      "V01-27-02-A",
+      "V01-27-02-B"
+    ],
+    "title_en": "Following up a complaint",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-27",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-27-02.html",
+    "sentence_ids": [
+      "V01-27-02-S01",
+      "V01-27-02-S02",
+      "V01-27-02-S03",
+      "V01-27-02-S04"
+    ]
+  },
+  {
+    "id": "V01-28-01",
+    "lines": [
+      "Is now a good time to talk?",
+      "I’m just heading into a meeting. Could you email me?",
+      "Of course. I’ll send you the details.",
+      "Thanks. Is there a deadline?",
+      "Could you let me know by Thursday?",
+      "Yes. I’ll call you back if I have any questions."
+    ],
+    "avatars": [
+      "V01-28-01-A",
+      "V01-28-01-B"
+    ],
+    "title_en": "Phone calls email and everyday messages",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-28",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-28-01.html",
+    "sentence_ids": [
+      "V01-28-01-S01",
+      "V01-28-01-S02",
+      "V01-28-01-S03",
+      "V01-28-01-S04",
+      "V01-28-01-S05",
+      "V01-28-01-S06"
+    ]
+  },
+  {
+    "id": "V01-28-02",
+    "lines": [
+      "I’m getting in touch about our appointment.",
+      "Thanks. Have you sent the document?",
+      "I’ve attached the file we discussed.",
+      "Received, thank you. I’ll review it before we meet."
+    ],
+    "avatars": [
+      "V01-28-02-A",
+      "V01-28-02-B"
+    ],
+    "title_en": "A concise follow-up email",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-28",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-28-02.html",
+    "sentence_ids": [
+      "V01-28-02-S01",
+      "V01-28-02-S02",
+      "V01-28-02-S03",
+      "V01-28-02-S04"
+    ]
+  },
+  {
+    "id": "V01-29-01",
+    "lines": [
+      "Do you fancy going for a walk after work?",
+      "Yes. I’m trying to get back into a routine.",
+      "Let’s start slowly and see how we go.",
+      "Good idea. I’m a bit out of breath already.",
+      "We can take a short break. There’s no rush.",
+      "Thanks for keeping me company."
+    ],
+    "avatars": [
+      "V01-29-01-A",
+      "V01-29-01-B"
+    ],
+    "title_en": "Sport exercise and everyday motivation",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-29",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-29-01.html",
+    "sentence_ids": [
+      "V01-29-01-S01",
+      "V01-29-01-S02",
+      "V01-29-01-S03",
+      "V01-29-01-S04",
+      "V01-29-01-S05",
+      "V01-29-01-S06"
+    ]
+  },
+  {
+    "id": "V01-29-02",
+    "lines": [
+      "That was harder than I expected.",
+      "Let’s not overdo it today.",
+      "I’d like to make this a regular thing.",
+      "Me too. Shall we check our schedules?"
+    ],
+    "avatars": [
+      "V01-29-02-A",
+      "V01-29-02-B"
+    ],
+    "title_en": "After a first session",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-29",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-29-02.html",
+    "sentence_ids": [
+      "V01-29-02-S01",
+      "V01-29-02-S02",
+      "V01-29-02-S03",
+      "V01-29-02-S04"
+    ]
+  },
+  {
+    "id": "V01-30-01",
+    "lines": [
+      "I need help with an urgent problem.",
+      "Please tell me where you are.",
+      "We’re near the main entrance. I can describe the location.",
+      "Tell me what happened.",
+      "There’s been an accident. I’ll explain exactly what I can see.",
+      "Please stay on the line and listen to the instructions."
+    ],
+    "avatars": [
+      "V01-30-01-A",
+      "V01-30-01-B"
+    ],
+    "title_en": "Reporting urgent problems and asking for help",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-30",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-30-01.html",
+    "sentence_ids": [
+      "V01-30-01-S01",
+      "V01-30-01-S02",
+      "V01-30-01-S03",
+      "V01-30-01-S04",
+      "V01-30-01-S05",
+      "V01-30-01-S06"
+    ]
+  },
+  {
+    "id": "V01-30-02",
+    "lines": [
+      "There’s water coming through the ceiling.",
+      "Where in the building is it happening?",
+      "In the kitchen. Could you send someone to help?",
+      "I’ll explain the next step for reporting this."
+    ],
+    "avatars": [
+      "V01-30-02-A",
+      "V01-30-02-B"
+    ],
+    "title_en": "Reporting a building problem",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-30",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-30-02.html",
+    "sentence_ids": [
+      "V01-30-02-S01",
+      "V01-30-02-S02",
+      "V01-30-02-S03",
+      "V01-30-02-S04"
+    ]
+  },
+  {
+    "id": "V01-31-01",
+    "lines": [
+      "I’m looking for a more energy-efficient option.",
+      "We need to weigh up the costs and benefits.",
+      "The long-term impact matters as well.",
+      "Could you explain what these figures are based on?",
+      "I’ll find the source so we can compare it properly.",
+      "Good. I’d like to see a practical plan."
+    ],
+    "avatars": [
+      "V01-31-01-A",
+      "V01-31-01-B"
+    ],
+    "title_en": "Climate energy and everyday sustainability",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-31",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-31-01.html",
+    "sentence_ids": [
+      "V01-31-01-S01",
+      "V01-31-01-S02",
+      "V01-31-01-S03",
+      "V01-31-01-S04",
+      "V01-31-01-S05",
+      "V01-31-01-S06"
+    ]
+  },
+  {
+    "id": "V01-31-02",
+    "lines": [
+      "What can we realistically do as a community?",
+      "We could start by finding ways to reuse materials.",
+      "Could we measure the amount of waste before and after?",
+      "Yes. That would help us check the result."
+    ],
+    "avatars": [
+      "V01-31-02-A",
+      "V01-31-02-B"
+    ],
+    "title_en": "Organising a local waste initiative",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-31",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-31-02.html",
+    "sentence_ids": [
+      "V01-31-02-S01",
+      "V01-31-02-S02",
+      "V01-31-02-S03",
+      "V01-31-02-S04"
+    ]
+  },
+  {
+    "id": "V01-32-01",
+    "lines": [
+      "Have you seen anything good lately?",
+      "Yes, a drama. The story really drew me in.",
+      "What’s it about?",
+      "A family trying to start again. I don’t want to give the ending away.",
+      "Would you recommend it?",
+      "Yes, if you enjoy thoughtful dramas."
+    ],
+    "avatars": [
+      "V01-32-01-A",
+      "V01-32-01-B"
+    ],
+    "title_en": "Books films media and entertainment",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-32",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-32-01.html",
+    "sentence_ids": [
+      "V01-32-01-S01",
+      "V01-32-01-S02",
+      "V01-32-01-S03",
+      "V01-32-01-S04",
+      "V01-32-01-S05",
+      "V01-32-01-S06"
+    ]
+  },
+  {
+    "id": "V01-32-02",
+    "lines": [
+      "It took me a while to get into it.",
+      "Did you finish it?",
+      "Yes. By the end, I couldn’t put it down.",
+      "I’ll add it to my reading list."
+    ],
+    "avatars": [
+      "V01-32-02-A",
+      "V01-32-02-B"
+    ],
+    "title_en": "Discussing a book",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-32",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-32-02.html",
+    "sentence_ids": [
+      "V01-32-02-S01",
+      "V01-32-02-S02",
+      "V01-32-02-S03",
+      "V01-32-02-S04"
+    ]
+  },
+  {
+    "id": "V01-33-01",
+    "lines": [
+      "Could you check whether my flight is still on time?",
+      "There’s a delay. Let me check the latest update.",
+      "I have a connecting flight. I’m worried I might miss it.",
+      "Could I see your booking reference?",
+      "Of course. Could you talk me through the options?",
+      "I’ll check what’s available and explain the next steps."
+    ],
+    "avatars": [
+      "V01-33-01-A",
+      "V01-33-01-B"
+    ],
+    "title_en": "At the airport: flights and connections",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-33",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-33-01.html",
+    "sentence_ids": [
+      "V01-33-01-S01",
+      "V01-33-01-S02",
+      "V01-33-01-S03",
+      "V01-33-01-S04",
+      "V01-33-01-S05",
+      "V01-33-01-S06"
+    ]
+  },
+  {
+    "id": "V01-33-02",
+    "lines": [
+      "My suitcase hasn’t arrived. Where can I report it?",
+      "I can help you here. Do you have the baggage receipt?",
+      "Yes. Could you give me a reference number for the report?",
+      "Certainly. Keep a copy of the details."
+    ],
+    "avatars": [
+      "V01-33-02-A",
+      "V01-33-02-B"
+    ],
+    "title_en": "At the baggage desk",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-33",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-33-02.html",
+    "sentence_ids": [
+      "V01-33-02-S01",
+      "V01-33-02-S02",
+      "V01-33-02-S03",
+      "V01-33-02-S04"
+    ]
+  },
+  {
+    "id": "V01-34-01",
+    "lines": [
+      "Excuse me, would you mind bringing your seat back upright, please?",
+      "Is it making it difficult for you to sit?",
+      "Yes, it’s a bit cramped back here.",
+      "Of course. I’ll move it up a little.",
+      "Thanks for adjusting it. That gives me a little more room.",
+      "No problem. Thanks for letting me know."
+    ],
+    "avatars": [
+      "V01-34-01-A",
+      "V01-34-01-B"
+    ],
+    "title_en": "On board: comfort and considerate requests",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-34",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-34-01.html",
+    "sentence_ids": [
+      "V01-34-01-S01",
+      "V01-34-01-S02",
+      "V01-34-01-S03",
+      "V01-34-01-S04",
+      "V01-34-01-S05",
+      "V01-34-01-S06"
+    ]
+  },
+  {
+    "id": "V01-34-02",
+    "lines": [
+      "I’m having trouble sitting comfortably. Could you help?",
+      "Tell me what the difficulty is.",
+      "There’s very little space in front of me. Are there any options?",
+      "Let me see what I can do."
+    ],
+    "avatars": [
+      "V01-34-02-A",
+      "V01-34-02-B"
+    ],
+    "title_en": "Asking the crew for help",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-34",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-34-02.html",
+    "sentence_ids": [
+      "V01-34-02-S01",
+      "V01-34-02-S02",
+      "V01-34-02-S03",
+      "V01-34-02-S04"
+    ]
+  },
+  {
+    "id": "V01-35-01",
+    "lines": [
+      "I think this has scanned at a different price from the shelf label.",
+      "Which price did you see?",
+      "The label showed a special. Does it apply to this size?",
+      "I’ll check the shelf label for you.",
+      "Thank you. Could you check that before I pay?",
+      "Certainly. Thanks for your patience."
+    ],
+    "avatars": [
+      "V01-35-01-A",
+      "V01-35-01-B"
+    ],
+    "title_en": "Supermarket aisles and the checkout",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-35",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-35-01.html",
+    "sentence_ids": [
+      "V01-35-01-S01",
+      "V01-35-01-S02",
+      "V01-35-01-S03",
+      "V01-35-01-S04",
+      "V01-35-01-S05",
+      "V01-35-01-S06"
+    ]
+  },
+  {
+    "id": "V01-35-02",
+    "lines": [
+      "Do you have any more of these out the back?",
+      "I’ll check. Would another brand work for you?",
+      "Possibly. I’m looking for something without added sugar.",
+      "Let’s compare the labels."
+    ],
+    "avatars": [
+      "V01-35-02-A",
+      "V01-35-02-B"
+    ],
+    "title_en": "Finding a substitute",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-35",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-35-02.html",
+    "sentence_ids": [
+      "V01-35-02-S01",
+      "V01-35-02-S02",
+      "V01-35-02-S03",
+      "V01-35-02-S04"
+    ]
+  },
+  {
+    "id": "V01-36-01",
+    "lines": [
+      "I may have misunderstood the message about the excursion.",
+      "What would you like to check?",
+      "Is there anything we need to send in before Friday?",
+      "Let me check the message with you.",
+      "Could you talk me through the permission form as well?",
+      "Of course. We can go through it together."
+    ],
+    "avatars": [
+      "V01-36-01-A",
+      "V01-36-01-B"
+    ],
+    "title_en": "School routines and the school office",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-36",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-36-01.html",
+    "sentence_ids": [
+      "V01-36-01-S01",
+      "V01-36-01-S02",
+      "V01-36-01-S03",
+      "V01-36-01-S04",
+      "V01-36-01-S05",
+      "V01-36-01-S06"
+    ]
+  },
+  {
+    "id": "V01-36-02",
+    "lines": [
+      "Could we discuss how she’s settling in?",
+      "Certainly. What have you noticed at home?",
+      "She seems reluctant to talk about school.",
+      "Let’s arrange a time when we can talk properly."
+    ],
+    "avatars": [
+      "V01-36-02-A",
+      "V01-36-02-B"
+    ],
+    "title_en": "Arranging a conversation with a teacher",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-36",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-36-02.html",
+    "sentence_ids": [
+      "V01-36-02-S01",
+      "V01-36-02-S02",
+      "V01-36-02-S03",
+      "V01-36-02-S04"
+    ]
+  },
+  {
+    "id": "V01-37-01",
+    "lines": [
+      "Are we working off the latest revision of the drawing?",
+      "Let’s check the revision number first.",
+      "This detail doesn’t line up with what’s shown on the plan.",
+      "We need clarification before we go any further.",
+      "Who’s taking ownership of that follow- up?",
+      "I’ll raise it with the project team and confirm the response."
+    ],
+    "avatars": [
+      "V01-37-01-A",
+      "V01-37-01-B"
+    ],
+    "title_en": "On site: coordination and handovers",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-37",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-37-01.html",
+    "sentence_ids": [
+      "V01-37-01-S01",
+      "V01-37-01-S02",
+      "V01-37-01-S03",
+      "V01-37-01-S04",
+      "V01-37-01-S05",
+      "V01-37-01-S06"
+    ]
+  },
+  {
+    "id": "V01-37-02",
+    "lines": [
+      "We’re waiting on confirmation of the delivery time.",
+      "If that slips, what does it mean for the next trade?",
+      "We’ll need to review the sequence with the team.",
+      "Please flag that in the handover notes."
+    ],
+    "avatars": [
+      "V01-37-02-A",
+      "V01-37-02-B"
+    ],
+    "title_en": "A handover between teams",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-37",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-37-02.html",
+    "sentence_ids": [
+      "V01-37-02-S01",
+      "V01-37-02-S02",
+      "V01-37-02-S03",
+      "V01-37-02-S04"
+    ]
+  },
+  {
+    "id": "V01-38-01",
+    "lines": [
+      "Could you explain what this section is asking for?",
+      "Which part would you like to go through?",
+      "This part here. Do you need the original document?",
+      "Let me check the requirements for your application.",
+      "Thank you. Is there anything missing that would hold it up?",
+      "We can check the list together."
+    ],
+    "avatars": [
+      "V01-38-01-A",
+      "V01-38-01-B"
+    ],
+    "title_en": "At a government office: documents and follow-up",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-38",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-38-01.html",
+    "sentence_ids": [
+      "V01-38-01-S01",
+      "V01-38-01-S02",
+      "V01-38-01-S03",
+      "V01-38-01-S04",
+      "V01-38-01-S05",
+      "V01-38-01-S06"
+    ]
+  },
+  {
+    "id": "V01-38-02",
+    "lines": [
+      "I’d like to check on the progress of my application.",
+      "Do you have a reference number?",
+      "Yes. Could you tell me whether anything else is needed?",
+      "I’ll check the record and explain the next step."
+    ],
+    "avatars": [
+      "V01-38-02-A",
+      "V01-38-02-B"
+    ],
+    "title_en": "Following up a pending request",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-38",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-38-02.html",
+    "sentence_ids": [
+      "V01-38-02-S01",
+      "V01-38-02-S02",
+      "V01-38-02-S03",
+      "V01-38-02-S04"
+    ]
+  },
+  {
+    "id": "V01-39-01",
+    "lines": [
+      "Is this a new application, or should I use the renewal form?",
+      "Let’s check which process applies to your situation.",
+      "Could you point me to the current requirements?",
+      "I’ll show you where to find the relevant information.",
+      "And does an acknowledgement mean it’s approved?",
+      "We should check the exact wording of the notice."
+    ],
+    "avatars": [
+      "V01-39-01-A",
+      "V01-39-01-B"
+    ],
+    "title_en": "Applying for licences permits and renewals",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-39",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-39-01.html",
+    "sentence_ids": [
+      "V01-39-01-S01",
+      "V01-39-01-S02",
+      "V01-39-01-S03",
+      "V01-39-01-S04",
+      "V01-39-01-S05",
+      "V01-39-01-S06"
+    ]
+  },
+  {
+    "id": "V01-39-02",
+    "lines": [
+      "I need to reschedule my driving test.",
+      "Do you have your booking reference?",
+      "Yes. Could you explain the available options and any applicable fee?",
+      "Let me check the booking details first."
+    ],
+    "avatars": [
+      "V01-39-02-A",
+      "V01-39-02-B"
+    ],
+    "title_en": "Changing a test booking",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-39",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-39-02.html",
+    "sentence_ids": [
+      "V01-39-02-S01",
+      "V01-39-02-S02",
+      "V01-39-02-S03",
+      "V01-39-02-S04"
+    ]
+  },
+  {
+    "id": "V01-40-01",
+    "lines": [
+      "I don’t suppose you could give me a hand with this, could you?",
+      "I’d be happy to help, but I can’t commit to that today.",
+      "Would there be any flexibility on the timing?",
+      "Tomorrow afternoon would work better for me.",
+      "That suits me too. I don’t want to put you out.",
+      "No trouble. Let’s confirm the time tomorrow morning."
+    ],
+    "avatars": [
+      "V01-40-01-A",
+      "V01-40-01-B"
+    ],
+    "title_en": "Everyday tact: requests boundaries and solutions",
+    "title_ar": "الحوار الأول",
+    "chapter_id": "V01-40",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-40-01.html",
+    "sentence_ids": [
+      "V01-40-01-S01",
+      "V01-40-01-S02",
+      "V01-40-01-S03",
+      "V01-40-01-S04",
+      "V01-40-01-S05",
+      "V01-40-01-S06"
+    ]
+  },
+  {
+    "id": "V01-40-02",
+    "lines": [
+      "I’m afraid there’s been a mix-up with the booking.",
+      "Could you explain what you had in mind?",
+      "I booked for tomorrow, but the confirmation says today.",
+      "Let’s go through the details and see what we can do."
+    ],
+    "avatars": [
+      "V01-40-02-A",
+      "V01-40-02-B"
+    ],
+    "title_en": "Sorting out a booking",
+    "title_ar": "الحوار الثاني",
+    "chapter_id": "V01-40",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-40-02.html",
+    "sentence_ids": [
+      "V01-40-02-S01",
+      "V01-40-02-S02",
+      "V01-40-02-S03",
+      "V01-40-02-S04"
+    ]
+  },
+  {
+    "id": "V01-01-03",
+    "lines": [
+      "Is this your first time at the book swap too?",
+      "I was here last month, and now I help set the tables up.",
+      "How did you get involved in organising it?",
+      "I left a recommendation inside a book and the organiser invited me to help.",
+      "I find that rather intriguing, as I’ve never seen a swap with readers’ notes.",
+      "Have a look at the table by the window and let me know what you find."
+    ],
+    "avatars": [
+      "V01-01-03-A",
+      "V01-01-03-B"
+    ],
+    "title_en": "At the community book swap",
+    "title_ar": "في فعالية تبادل الكتب في الحيّ",
+    "chapter_id": "V01-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-01-03.html",
+    "sentence_ids": [
+      "V01-01-03-S01",
+      "V01-01-03-S02",
+      "V01-01-03-S03",
+      "V01-01-03-S04",
+      "V01-01-03-S05",
+      "V01-01-03-S06"
+    ]
+  },
+  {
+    "id": "V01-07-03",
+    "lines": [
+      "Thanks for the swift response about the leak under the bathroom basin.",
+      "The plumber can come between two and four tomorrow.",
+      "I’ll be at work, so could my sister let the plumber in?",
+      "That’s fine if you confirm her name and phone number in writing.",
+      "Could you send her a heads-up when the plumber is on the way?",
+      "I’ll ask the plumber to text her before arriving."
+    ],
+    "avatars": [
+      "V01-07-03-A",
+      "V01-07-03-B"
+    ],
+    "title_en": "Arranging access for a repair",
+    "title_ar": "ترتيب دخول الفنّي لإجراء إصلاح",
+    "chapter_id": "V01-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-07-03.html",
+    "sentence_ids": [
+      "V01-07-03-S01",
+      "V01-07-03-S02",
+      "V01-07-03-S03",
+      "V01-07-03-S04",
+      "V01-07-03-S05",
+      "V01-07-03-S06"
+    ]
+  },
+  {
+    "id": "V01-10-03",
+    "lines": [
+      "Can we talk about the photo you posted in the group chat?",
+      "I thought it was fine to share, but I should’ve checked with you.",
+      "It’s none of my business what you post about yourself, but please ask before sharing pictures of me.",
+      "Fair enough, I’ll take it down now.",
+      "Thanks, I appreciate you hearing me out.",
+      "I’ll check with you first next time."
+    ],
+    "avatars": [
+      "V01-10-03-A",
+      "V01-10-03-B"
+    ],
+    "title_en": "Before sharing a photo",
+    "title_ar": "قبل مشاركة صورة",
+    "chapter_id": "V01-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-10-03.html",
+    "sentence_ids": [
+      "V01-10-03-S01",
+      "V01-10-03-S02",
+      "V01-10-03-S03",
+      "V01-10-03-S04",
+      "V01-10-03-S05",
+      "V01-10-03-S06"
+    ]
+  },
+  {
+    "id": "V01-16-03",
+    "lines": [
+      "The average wait fell by four minutes at the pilot site.",
+      "Do you think we’d see the same result elsewhere?",
+      "That remains to be seen.",
+      "Could we test it at a busier site before drawing a wider conclusion?",
+      "Yes, that would tell us whether the result holds up under different conditions.",
+      "Let’s describe these findings as preliminary for now."
+    ],
+    "avatars": [
+      "V01-16-03-A",
+      "V01-16-03-B"
+    ],
+    "title_en": "What the pilot results can tell us",
+    "title_ar": "ما الذي تخبرنا به نتائج التجربة الأولية؟",
+    "chapter_id": "V01-16",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-16-03.html",
+    "sentence_ids": [
+      "V01-16-03-S01",
+      "V01-16-03-S02",
+      "V01-16-03-S03",
+      "V01-16-03-S04",
+      "V01-16-03-S05",
+      "V01-16-03-S06"
+    ]
+  },
+  {
+    "id": "V01-17-03",
+    "lines": [
+      "Could we put access to the hall on the agenda for the next council meeting?",
+      "Yes, could you tell me what you noticed at the last meeting?",
+      "The side entrance had a ramp, but some chairs were blocking it.",
+      "I’ll ask the venue to keep it clear so there’s unimpeded access to the hall.",
+      "Could we also put a note about the side entrance on the meeting notice?",
+      "Good idea, I’ll add directions to the notice before it goes out."
+    ],
+    "avatars": [
+      "V01-17-03-A",
+      "V01-17-03-B"
+    ],
+    "title_en": "Making a community meeting accessible",
+    "title_ar": "إتاحة حضور اجتماع الحيّ للجميع",
+    "chapter_id": "V01-17",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-17-03.html",
+    "sentence_ids": [
+      "V01-17-03-S01",
+      "V01-17-03-S02",
+      "V01-17-03-S03",
+      "V01-17-03-S04",
+      "V01-17-03-S05",
+      "V01-17-03-S06"
+    ]
+  },
+  {
+    "id": "V01-20-03",
+    "lines": [
+      "Could I bring a short draft to your office hours next week?",
+      "Of course, what kind of feedback would be most useful?",
+      "I’d like to check whether my introduction sets up the argument clearly.",
+      "Bring the introduction and one paragraph you’re finding difficult.",
+      "Should I speak to my tutor as well about the assignment requirements?",
+      "Yes, confer with your tutor if you’re unsure what the assignment expects."
+    ],
+    "avatars": [
+      "V01-20-03-A",
+      "V01-20-03-B"
+    ],
+    "title_en": "Getting feedback before a deadline",
+    "title_ar": "الحصول على ملاحظات قبل موعد التسليم",
+    "chapter_id": "V01-20",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-20-03.html",
+    "sentence_ids": [
+      "V01-20-03-S01",
+      "V01-20-03-S02",
+      "V01-20-03-S03",
+      "V01-20-03-S04",
+      "V01-20-03-S05",
+      "V01-20-03-S06"
+    ]
+  },
+  {
+    "id": "V01-26-03",
+    "lines": [
+      "Can you describe a result your team achieved under pressure?",
+      "We cleared a backlog of orders in two weeks during our busiest month.",
+      "What did you personally contribute to that result?",
+      "I kept a shared log of orders on hold so we knew what needed attention.",
+      "Who else helped make the change work?",
+      "We couldn’t have done it without the warehouse team checking the stock every morning."
+    ],
+    "avatars": [
+      "V01-26-03-A",
+      "V01-26-03-B"
+    ],
+    "title_en": "Explaining a team achievement",
+    "title_ar": "شرح إنجاز حقّقه الفريق",
+    "chapter_id": "V01-26",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-26-03.html",
+    "sentence_ids": [
+      "V01-26-03-S01",
+      "V01-26-03-S02",
+      "V01-26-03-S03",
+      "V01-26-03-S04",
+      "V01-26-03-S05",
+      "V01-26-03-S06"
+    ]
+  },
+  {
+    "id": "V01-33-03",
+    "lines": [
+      "My flight landed late, and the gate for my connection closes in half an hour.",
+      "The quickest route is through the transfer corridor on your left.",
+      "Do I need to pick up my suitcase before I go to the gate?",
+      "It’s tagged through to Darwin, so it’ll be transferred to your next flight.",
+      "Where can I check the gate number once I’m through?",
+      "There’s a departures screen just before you reach the gates."
+    ],
+    "avatars": [
+      "V01-33-03-A",
+      "V01-33-03-B"
+    ],
+    "title_en": "Finding the way to a connecting flight",
+    "title_ar": "الوصول إلى الرحلة التالية",
+    "chapter_id": "V01-33",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/V01-33-03.html",
+    "sentence_ids": [
+      "V01-33-03-S01",
+      "V01-33-03-S02",
+      "V01-33-03-S03",
+      "V01-33-03-S04",
+      "V01-33-03-S05",
+      "V01-33-03-S06"
+    ]
+  }
+]

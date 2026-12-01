@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Before sharing a photo · KALIMA</title>
+  <base href="volume01/">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <span class="brand">KALIMA</span>
+    <a href="index.html">All dialogues <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جميع الحوارات</span></a>
+  </header>
+  <div class="page-title">
+    <div class="chapter bilingual">
+      <span>V01-10-03 · Feelings support and boundaries</span>
+      <span lang="ar" dir="rtl">المشاعر والدعم والحدود الشخصية</span>
+    </div>
+    <h1>Before sharing a photo</h1>
+    <p lang="ar" dir="rtl">قبل مشاركة صورة</p>
+  </div>
+  <section id="practice" class="panel" data-bundled-audio="true" aria-label="Pronunciation practice">
+    <noscript>
+      <div class="status"><p>Enable JavaScript to listen and check your speech.</p><p lang="ar" dir="rtl">فعّل جافاسكربت للاستماع واختبار النطق.</p></div>
+    </noscript>
+    <div class="settings">
+      <label>Accent <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اللهجة</span>
+        <select id="accent">
+          <option value="en-GB">British | بريطانية</option>
+          <option value="en-US">American | أمريكية</option>
+        </select>
+      </label>
+      <label>Speed <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">السرعة</span>
+        <select id="speed">
+          <option value="1">Normal | عادية</option>
+          <option value="0.75">Slow | بطيئة</option>
+        </select>
+      </label>
+    </div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button id="all" type="button" aria-pressed="true"><span>Listen to all</span><span lang="ar" dir="rtl">استمع للكل</span></button>
+      <button id="single" type="button" aria-pressed="false"><span>Single sentence</span><span lang="ar" dir="rtl">جملة واحدة</span></button>
+      <button id="full" type="button" aria-pressed="false"><span>Full dialogue</span><span lang="ar" dir="rtl">الحوار الكامل</span></button>
+    </div>
+    <div class="controls">
+      <button class="primary" id="listen" type="button" hidden>Listen <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">استمع</span></button>
+      <button class="primary" id="record" type="button" hidden>Speech check <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اختبر نطقك</span></button>
+      <button id="end" type="button" disabled>Stop <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إيقاف</span></button>
+      <button id="reset" type="button" hidden>Reset scores <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إعادة</span></button>
+    </div>
+    <div class="status" role="status" aria-live="polite" aria-atomic="true">
+      <p id="status-en"></p>
+      <p id="status-ar" lang="ar" dir="rtl"></p>
+    </div>
+    <p class="progress" id="count"></p>
+    <ol id="liveDialogue" class="dialogue">
+      <li class="dialogue-line" id="V01-10-03-S01" data-speaker="V01-10-03-A" data-voice-gender="female">
+        <p class="speaker">Dina <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">دينا</span></p>
+        <p class="english">Can we talk about the photo you posted in the group chat?</p>
+        <p class="translation" lang="ar" dir="rtl">هل يمكننا التحدّث عن الصورة التي نشرتَها في المحادثة الجماعية؟</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 1 · Dina | اختر الجملة 1" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V01-10-03-S02" data-speaker="V01-10-03-B" data-voice-gender="male">
+        <p class="speaker">Tariq <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">طارق</span></p>
+        <p class="english">I thought it was fine to share, but I should’ve checked with you.</p>
+        <p class="translation" lang="ar" dir="rtl">ظننتُ أن مشاركتها لا بأس بها، لكن كان ينبغي أن أسألكِ أولًا.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 2 · Tariq | اختر الجملة 2" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V01-10-03-S03" data-speaker="V01-10-03-A" data-voice-gender="female">
+        <p class="speaker">Dina <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">دينا</span></p>
+        <p class="english">It’s none of my business what you post about yourself, but please ask before sharing pictures of me.</p>
+        <p class="translation" lang="ar" dir="rtl">ما تنشره عن نفسك لا يخصّني، لكن أرجو أن تسألني قبل أن تشارك صورًا لي.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 3 · Dina | اختر الجملة 3" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V01-10-03-S04" data-speaker="V01-10-03-B" data-voice-gender="male">
+        <p class="speaker">Tariq <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">طارق</span></p>
+        <p class="english">Fair enough, I’ll take it down now.</p>
+        <p class="translation" lang="ar" dir="rtl">معكِ حقّ، سأحذفها الآن.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 4 · Tariq | اختر الجملة 4" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V01-10-03-S05" data-speaker="V01-10-03-A" data-voice-gender="female">
+        <p class="speaker">Dina <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">دينا</span></p>
+        <p class="english">Thanks, I appreciate you hearing me out.</p>
+        <p class="translation" lang="ar" dir="rtl">شكرًا، أقدّر لك أنك سمعتني حتى النهاية.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 5 · Dina | اختر الجملة 5" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V01-10-03-S06" data-speaker="V01-10-03-B" data-voice-gender="male">
+        <p class="speaker">Tariq <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">طارق</span></p>
+        <p class="english">I’ll check with you first next time.</p>
+        <p class="translation" lang="ar" dir="rtl">سأسألكِ أولًا في المرّة المقبلة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 6 · Tariq | اختر الجملة 6" aria-pressed="false" hidden></button>
+      </li>
+    </ol>
+    <div id="finalResults" class="results" hidden>
+      <h2>Results <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">النتائج</span></h2>
+      <div class="word-estimate"><p>Scores estimate how closely the recognised words match. They do not measure phonetic pronunciation accuracy.</p><p lang="ar" dir="rtl">تقدّر الدرجات مدى تطابق الكلمات التي تعرّف عليها المتصفح، ولا تقيس دقّة النطق الصوتي.</p></div>
+      <ol id="feedback"></ol>
+      <p id="overall-result" class="overall" hidden>Overall average <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتوسط الكلّي</span> <span id="overall"></span></p>
+    </div>
+  </section>
+  <footer>Author: Mohsen Khedr</footer>
+</main>
+<script src="score.js" defer></script>
+<script src="practice.js" defer></script>
+</body>
+</html>

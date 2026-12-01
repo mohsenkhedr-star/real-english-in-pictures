@@ -1,0 +1,402 @@
+[
+  {
+    "id": "04-01",
+    "lines": [
+      "You seem quiet; has it been a difficult day?",
+      "I've been feeling overwhelmed, and I don't know where to start.",
+      "Would a short break help before we look at the list?",
+      "Yes, I need a moment to get my head around everything."
+    ],
+    "avatars": [
+      "04-01-A",
+      "04-01-B"
+    ],
+    "title_en": "A break after a difficult day",
+    "title_ar": "استراحة بعد يوم صعب",
+    "chapter_id": "04-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-01.html",
+    "sentence_ids": [
+      "04-01-S01",
+      "04-01-S02",
+      "04-01-S03",
+      "04-01-S04"
+    ]
+  },
+  {
+    "id": "04-02",
+    "lines": [
+      "I'm worried I'll forget everything as soon as they ask a question.",
+      "You've prepared carefully, and I'm here if you want to practise.",
+      "Could you listen to my introduction without interrupting first?",
+      "Of course; you can count on me."
+    ],
+    "avatars": [
+      "04-02-A",
+      "04-02-B"
+    ],
+    "title_en": "Practising for an interview",
+    "title_ar": "التدرّب على مقابلة",
+    "chapter_id": "04-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-02.html",
+    "sentence_ids": [
+      "04-02-S01",
+      "04-02-S02",
+      "04-02-S03",
+      "04-02-S04"
+    ]
+  },
+  {
+    "id": "04-03",
+    "lines": [
+      "It feels as if we've drifted apart this year.",
+      "I miss our conversations, but I didn't know how to say it.",
+      "I still cherish our friendship; I've just had less time.",
+      "Then let's find a way to keep in touch that works for both of us."
+    ],
+    "avatars": [
+      "04-03-A",
+      "04-03-B"
+    ],
+    "title_en": "Keeping in touch",
+    "title_ar": "البقاء على تواصل",
+    "chapter_id": "04-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-03.html",
+    "sentence_ids": [
+      "04-03-S01",
+      "04-03-S02",
+      "04-03-S03",
+      "04-03-S04"
+    ]
+  },
+  {
+    "id": "04-04",
+    "lines": [
+      "Are you comfortable telling us why you moved?",
+      "I'd rather keep that private for now.",
+      "Of course; I didn't mean to put you on the spot.",
+      "Thank you for understanding; I'm happy to talk about the new neighbourhood."
+    ],
+    "avatars": [
+      "04-04-A",
+      "04-04-B"
+    ],
+    "title_en": "Keeping a personal matter private",
+    "title_ar": "الاحتفاظ بأمر شخصي",
+    "chapter_id": "04-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-04.html",
+    "sentence_ids": [
+      "04-04-S01",
+      "04-04-S02",
+      "04-04-S03",
+      "04-04-S04"
+    ]
+  },
+  {
+    "id": "04-05",
+    "lines": [
+      "I'm upset about the noise after midnight.",
+      "I see where you're coming from, but I didn't realise you could hear us.",
+      "I don't want an argument; I want us to agree on a quieter time.",
+      "That's fair; let's talk about what would work."
+    ],
+    "avatars": [
+      "04-05-A",
+      "04-05-B"
+    ],
+    "title_en": "A quieter time",
+    "title_ar": "وقت أكثر هدوءًا",
+    "chapter_id": "04-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-05.html",
+    "sentence_ids": [
+      "04-05-S01",
+      "04-05-S02",
+      "04-05-S03",
+      "04-05-S04"
+    ]
+  },
+  {
+    "id": "04-06",
+    "lines": [
+      "You said you would bring the materials, but we had to start without them.",
+      "You're right; I let you down, and I'm sorry.",
+      "I appreciate the apology, but I need a more reliable plan next time.",
+      "I'll confirm the list the day before and tell you early if anything changes."
+    ],
+    "avatars": [
+      "04-06-A",
+      "04-06-B"
+    ],
+    "title_en": "Making amends after a missed task",
+    "title_ar": "تصحيح الخطأ بعد نسيان مهمة",
+    "chapter_id": "04-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-06.html",
+    "sentence_ids": [
+      "04-06-S01",
+      "04-06-S02",
+      "04-06-S03",
+      "04-06-S04"
+    ]
+  },
+  {
+    "id": "04-07",
+    "lines": [
+      "I keep comparing myself with people who speak more fluently.",
+      "You can admire their progress without dismissing your own.",
+      "I'd like to sound confident even when I need time to think.",
+      "Then let's practise asking for that time clearly."
+    ],
+    "avatars": [
+      "04-07-A",
+      "04-07-B"
+    ],
+    "title_en": "Sounding confident",
+    "title_ar": "التحدّث بثقة",
+    "chapter_id": "04-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-07.html",
+    "sentence_ids": [
+      "04-07-S01",
+      "04-07-S02",
+      "04-07-S03",
+      "04-07-S04"
+    ]
+  },
+  {
+    "id": "04-08",
+    "lines": [
+      "Does 'I don't give a shit' sound stronger than 'I don't mind'?",
+      "Much stronger; it's vulgar and can sound dismissive.",
+      "Then I'll say, 'Either option works for me.'",
+      "That makes your flexibility clear without sounding hostile."
+    ],
+    "avatars": [
+      "04-08-A",
+      "04-08-B"
+    ],
+    "title_en": "Reading the tone of a message",
+    "title_ar": "فهم نبرة الرسالة",
+    "chapter_id": "04-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-08.html",
+    "sentence_ids": [
+      "04-08-S01",
+      "04-08-S02",
+      "04-08-S03",
+      "04-08-S04"
+    ]
+  },
+  {
+    "id": "04-09",
+    "lines": [
+      "I keep reading the messages again and getting more upset.",
+      "You don’t have to reply straight away. Give yourself a minute.",
+      "I wish I could just snap out of it, but I’m still upset.",
+      "I get why it bothered you. Do you want to talk about it?",
+      "Yes, but I’d like you to listen before we talk about what to do.",
+      "All right. Put the phone aside and tell me what happened."
+    ],
+    "avatars": [
+      "04-09-A",
+      "04-09-B"
+    ],
+    "title_en": "Taking a moment before replying",
+    "title_ar": "لحظة هدوء قبل الردّ",
+    "chapter_id": "04-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-09.html",
+    "sentence_ids": [
+      "04-09-S01",
+      "04-09-S02",
+      "04-09-S03",
+      "04-09-S04",
+      "04-09-S05",
+      "04-09-S06"
+    ]
+  },
+  {
+    "id": "04-10",
+    "lines": [
+      "They’ve offered me a place on the arts course.",
+      "That’s wonderful, Lina. I know how much this meant to you.",
+      "I believe God has answered my prayer. I’d almost given up hope.",
+      "I’m so happy for you. You put a lot of work into that portfolio.",
+      "Thank you for looking through it with me. I’m still taking it all in.",
+      "Take your time. We can celebrate when you feel ready."
+    ],
+    "avatars": [
+      "04-10-A",
+      "04-10-B"
+    ],
+    "title_en": "Good news after a long wait",
+    "title_ar": "خبر سارّ بعد انتظار طويل",
+    "chapter_id": "04-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-10.html",
+    "sentence_ids": [
+      "04-10-S01",
+      "04-10-S02",
+      "04-10-S03",
+      "04-10-S04",
+      "04-10-S05",
+      "04-10-S06"
+    ]
+  },
+  {
+    "id": "04-11",
+    "lines": [
+      "I told you I might leave the team, and I asked you to keep it between us.",
+      "I told the coach before the trial. I thought it might help my chances.",
+      "It felt like you sold me out to get a place on the team.",
+      "I did put myself first. I’m sorry I broke your trust.",
+      "I want to speak to the coach myself when I’m ready.",
+      "Of course. I won’t say anything else without checking with you."
+    ],
+    "avatars": [
+      "04-11-A",
+      "04-11-B"
+    ],
+    "title_en": "When a confidence is shared",
+    "title_ar": "عندما يُفشى سرّ",
+    "chapter_id": "04-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-11.html",
+    "sentence_ids": [
+      "04-11-S01",
+      "04-11-S02",
+      "04-11-S03",
+      "04-11-S04",
+      "04-11-S05",
+      "04-11-S06"
+    ]
+  },
+  {
+    "id": "04-12",
+    "lines": [
+      "Could you take that family photo down? I don’t want it on your public page.",
+      "I thought I could post it because it was on my phone.",
+      "You’re free to do as you please with your own photos. This one includes me.",
+      "I see what you mean. I should have asked before sharing it.",
+      "Thanks. Would you run it past me next time?",
+      "Of course. I’ll take it down now."
+    ],
+    "avatars": [
+      "04-12-A",
+      "04-12-B"
+    ],
+    "title_en": "Ask before sharing a photo",
+    "title_ar": "استأذن قبل نشر صورة",
+    "chapter_id": "04-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-12.html",
+    "sentence_ids": [
+      "04-12-S01",
+      "04-12-S02",
+      "04-12-S03",
+      "04-12-S04",
+      "04-12-S05",
+      "04-12-S06"
+    ]
+  },
+  {
+    "id": "04-13",
+    "lines": [
+      "I’m sorry I was late. The train was cancelled, and I couldn’t get a taxi.",
+      "I got frustrated when I couldn’t reach you. I’d already started cooking.",
+      "I know you’re frustrated, but please don’t take it out on me.",
+      "You’re right. I’m sorry I snapped at you.",
+      "Can we sit down first and talk about what to do next time?",
+      "Yes. Let’s agree to text each other if either of us is running late."
+    ],
+    "avatars": [
+      "04-13-A",
+      "04-13-B"
+    ],
+    "title_en": "Making space for a difficult conversation",
+    "title_ar": "إتاحة وقت لحديث صعب",
+    "chapter_id": "04-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-13.html",
+    "sentence_ids": [
+      "04-13-S01",
+      "04-13-S02",
+      "04-13-S03",
+      "04-13-S04",
+      "04-13-S05",
+      "04-13-S06"
+    ]
+  },
+  {
+    "id": "04-14",
+    "lines": [
+      "I’m sorry I joked about you always turning up late.",
+      "I was held up at work, and everyone heard what you said.",
+      "That came out wrong. I shouldn’t have said it in front of everyone.",
+      "I don’t want to say “forget it” and pretend it didn’t bother me.",
+      "I understand. I won’t put you on the spot like that again.",
+      "Thanks. I appreciate you saying that."
+    ],
+    "avatars": [
+      "04-14-A",
+      "04-14-B"
+    ],
+    "title_en": "An apology for a joke",
+    "title_ar": "اعتذار عن مزحة",
+    "chapter_id": "04-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-14.html",
+    "sentence_ids": [
+      "04-14-S01",
+      "04-14-S02",
+      "04-14-S03",
+      "04-14-S04",
+      "04-14-S05",
+      "04-14-S06"
+    ]
+  },
+  {
+    "id": "04-15",
+    "lines": [
+      "I’m still finding my feet. Everyone else seems to know what they’re doing.",
+      "Your cup stands up on its own today. Remember how it leaned last week?",
+      "You’re right. I’ve come a long way since the first class.",
+      "What would you like to work on next?",
+      "I’d like to make the sides more even. Could you show me how?",
+      "Sure. Let’s practise on this small piece of clay first."
+    ],
+    "avatars": [
+      "04-15-A",
+      "04-15-B"
+    ],
+    "title_en": "Finding my feet in pottery class",
+    "title_ar": "التأقلم مع درس الخزف",
+    "chapter_id": "04-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-15.html",
+    "sentence_ids": [
+      "04-15-S01",
+      "04-15-S02",
+      "04-15-S03",
+      "04-15-S04",
+      "04-15-S05",
+      "04-15-S06"
+    ]
+  },
+  {
+    "id": "04-16",
+    "lines": [
+      "When you said “That’s rubbish”, did you mean my answer or the rule?",
+      "The rule. I should have said it was confusing.",
+      "I don’t mind losing. It just sounded like you were having a go at me.",
+      "I see. My joke came out harsher than I meant it to.",
+      "Thanks. Next time just tell me what you think is unfair.",
+      "I will. Your answer was actually pretty clever."
+    ],
+    "avatars": [
+      "04-16-A",
+      "04-16-B"
+    ],
+    "title_en": "A joke that sounded harsh",
+    "title_ar": "مزحة بدت قاسية",
+    "chapter_id": "04-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/04-16.html",
+    "sentence_ids": [
+      "04-16-S01",
+      "04-16-S02",
+      "04-16-S03",
+      "04-16-S04",
+      "04-16-S05",
+      "04-16-S06"
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaking with more confidence · KALIMA</title>
+  <base href="part03/">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <span class="brand">KALIMA</span>
+    <a href="index.html">All dialogues <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جميع الحوارات</span></a>
+  </header>
+  <div class="page-title">
+    <div class="chapter bilingual">
+      <span>03-10 · Learning, language and developing skills</span>
+      <span lang="ar" dir="rtl">التعلّم واللغة وتطوير المهارات</span>
+    </div>
+    <h1>Speaking with more confidence</h1>
+    <p lang="ar" dir="rtl">التحدّث بثقة أكبر</p>
+  </div>
+  <section id="practice" class="panel" data-bundled-audio="true" aria-label="Pronunciation practice">
+    <noscript>
+      <div class="status"><p>Enable JavaScript to listen and check your speech.</p><p lang="ar" dir="rtl">فعّل جافاسكربت للاستماع واختبار النطق.</p></div>
+    </noscript>
+    <div class="settings">
+      <label>Accent <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اللهجة</span>
+        <select id="accent">
+          <option value="en-GB">British | بريطانية</option>
+          <option value="en-US">American | أمريكية</option>
+        </select>
+      </label>
+      <label>Speed <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">السرعة</span>
+        <select id="speed">
+          <option value="1">Normal | عادية</option>
+          <option value="0.75">Slow | بطيئة</option>
+        </select>
+      </label>
+    </div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button id="all" type="button" aria-pressed="true"><span>Listen to all</span><span lang="ar" dir="rtl">استمع للكل</span></button>
+      <button id="single" type="button" aria-pressed="false"><span>Single sentence</span><span lang="ar" dir="rtl">جملة واحدة</span></button>
+      <button id="full" type="button" aria-pressed="false"><span>Full dialogue</span><span lang="ar" dir="rtl">الحوار الكامل</span></button>
+    </div>
+    <div class="controls">
+      <button class="primary" id="listen" type="button" hidden>Listen <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">استمع</span></button>
+      <button class="primary" id="record" type="button" hidden>Speech check <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اختبر نطقك</span></button>
+      <button id="end" type="button" disabled>Stop <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إيقاف</span></button>
+      <button id="reset" type="button" hidden>Reset scores <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إعادة</span></button>
+    </div>
+    <div class="status" role="status" aria-live="polite" aria-atomic="true">
+      <p id="status-en"></p>
+      <p id="status-ar" lang="ar" dir="rtl"></p>
+    </div>
+    <p class="progress" id="count"></p>
+    <ol id="liveDialogue" class="dialogue">
+      <li class="dialogue-line" id="03-10-S01" data-speaker="03-10-A" data-voice-gender="male">
+        <p class="speaker">Speaker A <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتحدث أ</span></p>
+        <p class="english">I want to brush up on my English before the course.</p>
+        <p class="translation" lang="ar" dir="rtl">أريد مراجعة الإنجليزية وتحسينها قبل الدورة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 1 · Speaker A | اختر الجملة 1" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="03-10-S02" data-speaker="03-10-B" data-voice-gender="female">
+        <p class="speaker">Speaker B <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتحدثة ب</span></p>
+        <p class="english">Which situations do you find most difficult?</p>
+        <p class="translation" lang="ar" dir="rtl">ما المواقف التي تجدها أصعب؟</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 2 · Speaker B | اختر الجملة 2" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="03-10-S03" data-speaker="03-10-A" data-voice-gender="male">
+        <p class="speaker">Speaker A <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتحدث أ</span></p>
+        <p class="english">I can follow a lesson, but I hesitate when I speak.</p>
+        <p class="translation" lang="ar" dir="rtl">أستطيع متابعة الدرس، لكنني أتردّد عندما أتكلّم.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 3 · Speaker A | اختر الجملة 3" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="03-10-S04" data-speaker="03-10-B" data-voice-gender="female">
+        <p class="speaker">Speaker B <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتحدثة ب</span></p>
+        <p class="english">Let&#x27;s practise one short exchange at a time.</p>
+        <p class="translation" lang="ar" dir="rtl">لنتدرّب على حوار قصير واحد في كل مرة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 4 · Speaker B | اختر الجملة 4" aria-pressed="false" hidden></button>
+      </li>
+    </ol>
+    <div id="finalResults" class="results" hidden>
+      <h2>Results <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">النتائج</span></h2>
+      <div class="word-estimate"><p>Scores estimate how closely the recognised words match. They do not measure phonetic pronunciation accuracy.</p><p lang="ar" dir="rtl">تقدّر الدرجات مدى تطابق الكلمات التي تعرّف عليها المتصفح، ولا تقيس دقّة النطق الصوتي.</p></div>
+      <ol id="feedback"></ol>
+      <p id="overall-result" class="overall" hidden>Overall average <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتوسط الكلّي</span> <span id="overall"></span></p>
+    </div>
+  </section>
+  <footer>Author: Mohsen Khedr</footer>
+</main>
+<script src="score.js" defer></script>
+<script src="practice.js" defer></script>
+</body>
+</html>

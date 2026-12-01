@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checking a photo before publication · KALIMA</title>
+  <base href="part06/">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <span class="brand">KALIMA</span>
+    <a href="index.html">All dialogues <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جميع الحوارات</span></a>
+  </header>
+  <div class="page-title">
+    <div class="chapter bilingual">
+      <span>06-17 · Arts, media and vivid descriptions</span>
+      <span lang="ar" dir="rtl">الفنون والإعلام والوصف الحيّ</span>
+    </div>
+    <h1>Checking a photo before publication</h1>
+    <p lang="ar" dir="rtl">التحقّق من صورة قبل نشرها</p>
+  </div>
+  <section id="practice" class="panel" data-bundled-audio="true" aria-label="Pronunciation practice">
+    <noscript>
+      <div class="status"><p>Enable JavaScript to listen and check your speech.</p><p lang="ar" dir="rtl">فعّل جافاسكربت للاستماع واختبار النطق.</p></div>
+    </noscript>
+    <div class="settings">
+      <label>Accent <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اللهجة</span>
+        <select id="accent">
+          <option value="en-GB">British | بريطانية</option>
+          <option value="en-US">American | أمريكية</option>
+        </select>
+      </label>
+      <label>Speed <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">السرعة</span>
+        <select id="speed">
+          <option value="1">Normal | عادية</option>
+          <option value="0.75">Slow | بطيئة</option>
+        </select>
+      </label>
+    </div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button id="all" type="button" aria-pressed="true"><span>Listen to all</span><span lang="ar" dir="rtl">استمع للكل</span></button>
+      <button id="single" type="button" aria-pressed="false"><span>Single sentence</span><span lang="ar" dir="rtl">جملة واحدة</span></button>
+      <button id="full" type="button" aria-pressed="false"><span>Full dialogue</span><span lang="ar" dir="rtl">الحوار الكامل</span></button>
+    </div>
+    <div class="controls">
+      <button class="primary" id="listen" type="button" hidden>Listen <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">استمع</span></button>
+      <button class="primary" id="record" type="button" hidden>Speech check <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اختبر نطقك</span></button>
+      <button id="end" type="button" disabled>Stop <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إيقاف</span></button>
+      <button id="reset" type="button" hidden>Reset scores <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إعادة</span></button>
+    </div>
+    <div class="status" role="status" aria-live="polite" aria-atomic="true">
+      <p id="status-en"></p>
+      <p id="status-ar" lang="ar" dir="rtl"></p>
+    </div>
+    <p class="progress" id="count"></p>
+    <ol id="liveDialogue" class="dialogue">
+      <li class="dialogue-line" id="06-17-S01" data-speaker="06-17-A" data-voice-gender="female">
+        <p class="speaker">Rana <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">رنا</span></p>
+        <p class="english">A popular post says the photo shows today’s flood, but the caption looks familiar.</p>
+        <p class="translation" lang="ar" dir="rtl">يزعم منشور واسع الانتشار أنّ الصورة تُظهر فيضان اليوم، لكنّ التعليق المصاحب يبدو مألوفًا.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 1 · Rana | اختر الجملة 1" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="06-17-S02" data-speaker="06-17-B" data-voice-gender="male">
+        <p class="speaker">Fadi <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">فادي</span></p>
+        <p class="english">Can you verify where it first appeared?</p>
+        <p class="translation" lang="ar" dir="rtl">هل يمكنك التحقّق من المكان الذي ظهرت فيه للمرّة الأولى؟</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 2 · Fadi | اختر الجملة 2" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="06-17-S03" data-speaker="06-17-A" data-voice-gender="female">
+        <p class="speaker">Rana <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">رنا</span></p>
+        <p class="english">I checked the archive and spoke to the photographer. Both put it in last year’s coverage.</p>
+        <p class="translation" lang="ar" dir="rtl">راجعت الأرشيف وتحدّثت إلى المصوّر. وكلا المصدرين يؤكّد أنّ الصورة من تغطية العام الماضي.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 3 · Rana | اختر الجملة 3" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="06-17-S04" data-speaker="06-17-B" data-voice-gender="male">
+        <p class="speaker">Fadi <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">فادي</span></p>
+        <p class="english">Let’s publish a correction and link to the original caption.</p>
+        <p class="translation" lang="ar" dir="rtl">لننشر تصحيحًا ونضع رابطًا للتعليق الأصلي.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 4 · Fadi | اختر الجملة 4" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="06-17-S05" data-speaker="06-17-A" data-voice-gender="female">
+        <p class="speaker">Rana <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">رنا</span></p>
+        <p class="english">Should we repeat the sensational headline so readers recognise the post?</p>
+        <p class="translation" lang="ar" dir="rtl">هل نكرّر العنوان المثير للضجّة حتى يتعرّف القرّاء على المنشور؟</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 5 · Rana | اختر الجملة 5" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="06-17-S06" data-speaker="06-17-B" data-voice-gender="male">
+        <p class="speaker">Fadi <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">فادي</span></p>
+        <p class="english">Give them enough to identify it, and lead with what you’ve verified.</p>
+        <p class="translation" lang="ar" dir="rtl">أعطيهم ما يكفي للتعرّف عليه، وابدئي بما تحقّقتِ من صحّته.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 6 · Fadi | اختر الجملة 6" aria-pressed="false" hidden></button>
+      </li>
+    </ol>
+    <div id="finalResults" class="results" hidden>
+      <h2>Results <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">النتائج</span></h2>
+      <div class="word-estimate"><p>Scores estimate how closely the recognised words match. They do not measure phonetic pronunciation accuracy.</p><p lang="ar" dir="rtl">تقدّر الدرجات مدى تطابق الكلمات التي تعرّف عليها المتصفح، ولا تقيس دقّة النطق الصوتي.</p></div>
+      <ol id="feedback"></ol>
+      <p id="overall-result" class="overall" hidden>Overall average <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتوسط الكلّي</span> <span id="overall"></span></p>
+    </div>
+  </section>
+  <footer>Author: Mohsen Khedr</footer>
+</main>
+<script src="score.js" defer></script>
+<script src="practice.js" defer></script>
+</body>
+</html>

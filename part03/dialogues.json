@@ -1,0 +1,502 @@
+[
+  {
+    "id": "03-01",
+    "lines": [
+      "Could you tell me about your recent experience?",
+      "I coordinated a small team and tracked our progress.",
+      "What would you like to improve?",
+      "I am learning to ask for help earlier."
+    ],
+    "avatars": [
+      "03-01-A",
+      "03-01-B"
+    ],
+    "title_en": "Recent experience",
+    "title_ar": "الخبرة الأخيرة",
+    "chapter_id": "03-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-01.html",
+    "sentence_ids": [
+      "03-01-S01",
+      "03-01-S02",
+      "03-01-S03",
+      "03-01-S04"
+    ]
+  },
+  {
+    "id": "03-02",
+    "lines": [
+      "How are you getting on with your new job?",
+      "I am still finding my feet.",
+      "Who is showing you the handover process?",
+      "My supervisor is taking me through it today."
+    ],
+    "avatars": [
+      "03-02-A",
+      "03-02-B"
+    ],
+    "title_en": "Finding your feet",
+    "title_ar": "التأقلم في الوظيفة الجديدة",
+    "chapter_id": "03-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-02.html",
+    "sentence_ids": [
+      "03-02-S01",
+      "03-02-S02",
+      "03-02-S03",
+      "03-02-S04"
+    ]
+  },
+  {
+    "id": "03-03",
+    "lines": [
+      "Could you give us a quick update?",
+      "The draft is ready, but two figures still need checking.",
+      "Can we still meet Friday's deadline?",
+      "Only if we agree on what to deprioritize."
+    ],
+    "avatars": [
+      "03-03-A",
+      "03-03-B"
+    ],
+    "title_en": "Friday’s deadline",
+    "title_ar": "الموعد النهائي يوم الجمعة",
+    "chapter_id": "03-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-03.html",
+    "sentence_ids": [
+      "03-03-S01",
+      "03-03-S02",
+      "03-03-S03",
+      "03-03-S04"
+    ]
+  },
+  {
+    "id": "03-04",
+    "lines": [
+      "We have hit a bit of a snag with the delivery.",
+      "What is the main issue?",
+      "The revised date would leave us too little time.",
+      "Let's find some common ground before we reply."
+    ],
+    "avatars": [
+      "03-04-A",
+      "03-04-B"
+    ],
+    "title_en": "A delay in delivery",
+    "title_ar": "التأخّر في التوريد",
+    "chapter_id": "03-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-04.html",
+    "sentence_ids": [
+      "03-04-S01",
+      "03-04-S02",
+      "03-04-S03",
+      "03-04-S04"
+    ]
+  },
+  {
+    "id": "03-05",
+    "lines": [
+      "I am after a specific type of drainpipe.",
+      "Do you have the reference from the drawing?",
+      "Yes, but I want the supervisor to confirm it.",
+      "Let's check the latest revision before we order."
+    ],
+    "avatars": [
+      "03-05-A",
+      "03-05-B"
+    ],
+    "title_en": "Checking a drawing reference",
+    "title_ar": "التحقّق من المرجع في الرسم",
+    "chapter_id": "03-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-05.html",
+    "sentence_ids": [
+      "03-05-S01",
+      "03-05-S02",
+      "03-05-S03",
+      "03-05-S04"
+    ]
+  },
+  {
+    "id": "03-06",
+    "lines": [
+      "I noticed a damaged barrier near the entrance.",
+      "Have you told the supervisor?",
+      "Yes, and I am writing down what I observed.",
+      "Please include the time and the exact location."
+    ],
+    "avatars": [
+      "03-06-A",
+      "03-06-B"
+    ],
+    "title_en": "Reporting a damaged barrier",
+    "title_ar": "الإبلاغ عن حاجز تالف",
+    "chapter_id": "03-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-06.html",
+    "sentence_ids": [
+      "03-06-S01",
+      "03-06-S02",
+      "03-06-S03",
+      "03-06-S04"
+    ]
+  },
+  {
+    "id": "03-07",
+    "lines": [
+      "Has the shipment arrived at the inbound dock?",
+      "Only part of it, and one box has no label.",
+      "Could you check the delivery reference?",
+      "I will compare it with the order and call you back."
+    ],
+    "avatars": [
+      "03-07-A",
+      "03-07-B"
+    ],
+    "title_en": "A partial shipment",
+    "title_ar": "وصول جزء من الشحنة",
+    "chapter_id": "03-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-07.html",
+    "sentence_ids": [
+      "03-07-S01",
+      "03-07-S02",
+      "03-07-S03",
+      "03-07-S04"
+    ]
+  },
+  {
+    "id": "03-08",
+    "lines": [
+      "How is my daughter getting on in class?",
+      "She understands the tasks, but she rarely asks questions.",
+      "What could we practise together at home?",
+      "A short conversation about her reading would help."
+    ],
+    "avatars": [
+      "03-08-A",
+      "03-08-B"
+    ],
+    "title_en": "Participating in class",
+    "title_ar": "المشاركة في الصفّ",
+    "chapter_id": "03-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-08.html",
+    "sentence_ids": [
+      "03-08-S01",
+      "03-08-S02",
+      "03-08-S03",
+      "03-08-S04"
+    ]
+  },
+  {
+    "id": "03-09",
+    "lines": [
+      "Which exam did you sit yesterday?",
+      "I sat the statistics exam, and now I need to finish my paper.",
+      "Have you checked the submission requirements?",
+      "Yes, but I still need to check two references."
+    ],
+    "avatars": [
+      "03-09-A",
+      "03-09-B"
+    ],
+    "title_en": "Exams and a paper to finish",
+    "title_ar": "الامتحانات وإنهاء البحث",
+    "chapter_id": "03-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-09.html",
+    "sentence_ids": [
+      "03-09-S01",
+      "03-09-S02",
+      "03-09-S03",
+      "03-09-S04"
+    ]
+  },
+  {
+    "id": "03-10",
+    "lines": [
+      "I want to brush up on my English before the course.",
+      "Which situations do you find most difficult?",
+      "I can follow a lesson, but I hesitate when I speak.",
+      "Let's practise one short exchange at a time."
+    ],
+    "avatars": [
+      "03-10-A",
+      "03-10-B"
+    ],
+    "title_en": "Speaking with more confidence",
+    "title_ar": "التحدّث بثقة أكبر",
+    "chapter_id": "03-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-10.html",
+    "sentence_ids": [
+      "03-10-S01",
+      "03-10-S02",
+      "03-10-S03",
+      "03-10-S04"
+    ]
+  },
+  {
+    "id": "03-11",
+    "lines": [
+      "Could you tell me what happens after this interview?",
+      "We’ll finish the interviews on Thursday and run reference checks next week.",
+      "Is it all right to put down a former team lead as a referee?",
+      "Yes, as long as they can speak about your recent work.",
+      "I’ll ask for their permission and email you their contact details.",
+      "Thanks, a name and a work email address will be enough."
+    ],
+    "avatars": [
+      "03-11-A",
+      "03-11-B"
+    ],
+    "title_en": "The next step after an interview",
+    "title_ar": "الخطوة التالية بعد المقابلة",
+    "chapter_id": "03-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-11.html",
+    "sentence_ids": [
+      "03-11-S01",
+      "03-11-S02",
+      "03-11-S03",
+      "03-11-S04",
+      "03-11-S05",
+      "03-11-S06"
+    ]
+  },
+  {
+    "id": "03-12",
+    "lines": [
+      "Who should I speak to about swapping my Saturday shift?",
+      "Ask me first, and I can check who’s available on the roster.",
+      "Someone said you had to suck up to the manager to get the shifts you want.",
+      "You just need someone to agree to swap before you put in a request.",
+      "Would you mind showing me where to put in the request?",
+      "Sure, let’s pull up the roster together."
+    ],
+    "avatars": [
+      "03-12-A",
+      "03-12-B"
+    ],
+    "title_en": "A fair way to ask for shifts",
+    "title_ar": "طلب المناوبات بطريقة مهنية",
+    "chapter_id": "03-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-12.html",
+    "sentence_ids": [
+      "03-12-S01",
+      "03-12-S02",
+      "03-12-S03",
+      "03-12-S04",
+      "03-12-S05",
+      "03-12-S06"
+    ]
+  },
+  {
+    "id": "03-13",
+    "lines": [
+      "Can we go live with the new booking system on Monday?",
+      "Switching everyone over at once could cause operational disruption.",
+      "Could we phase it in, starting with the reception team?",
+      "That would give us time to fix any problems before the other teams switch over.",
+      "I’ll send the revised rollout plan to the team for review.",
+      "Great, I’ll confirm the training dates by Friday."
+    ],
+    "avatars": [
+      "03-13-A",
+      "03-13-B"
+    ],
+    "title_en": "Starting with a small rollout",
+    "title_ar": "بدء التطبيق تدريجيًا مع مجموعة صغيرة",
+    "chapter_id": "03-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-13.html",
+    "sentence_ids": [
+      "03-13-S01",
+      "03-13-S02",
+      "03-13-S03",
+      "03-13-S04",
+      "03-13-S05",
+      "03-13-S06"
+    ]
+  },
+  {
+    "id": "03-14",
+    "lines": [
+      "I think we should push the release back by a week.",
+      "With all due respect, I don’t think moving the date solves the problem.",
+      "What would you suggest instead?",
+      "Let’s scale back the first release and include only the essential features.",
+      "I can agree to that if we explain the change to the client today.",
+      "I’ll draft the email and send it to you before it goes out."
+    ],
+    "avatars": [
+      "03-14-A",
+      "03-14-B"
+    ],
+    "title_en": "Agreeing on a smaller first release",
+    "title_ar": "الاتفاق على إصدار أول محدود",
+    "chapter_id": "03-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-14.html",
+    "sentence_ids": [
+      "03-14-S01",
+      "03-14-S02",
+      "03-14-S03",
+      "03-14-S04",
+      "03-14-S05",
+      "03-14-S06"
+    ]
+  },
+  {
+    "id": "03-15",
+    "lines": [
+      "The opening on this drawing doesn’t match the opening listed in the door schedule.",
+      "Is this the current drawing or a superseded copy?",
+      "It’s the current revision in the project folder.",
+      "Let’s raise a request for information and send both references to the designer.",
+      "I’ll mark the difference on a copy so it’s easy to find.",
+      "I’ll let the supervisor know we’re waiting for clarification."
+    ],
+    "avatars": [
+      "03-15-A",
+      "03-15-B"
+    ],
+    "title_en": "Clarifying a drawing discrepancy",
+    "title_ar": "الاستفسار عن تعارض بين رسم وجدول",
+    "chapter_id": "03-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-15.html",
+    "sentence_ids": [
+      "03-15-S01",
+      "03-15-S02",
+      "03-15-S03",
+      "03-15-S04",
+      "03-15-S05",
+      "03-15-S06"
+    ]
+  },
+  {
+    "id": "03-16",
+    "lines": [
+      "Can we close out the inspection finding about the missing label?",
+      "I’ve attached a photo and updated the record with the date.",
+      "Who needs to sign off on the corrective action?",
+      "The quality lead still needs to review the evidence.",
+      "I’ll send the record through to her this afternoon.",
+      "Please copy me into the email so I can follow up tomorrow."
+    ],
+    "avatars": [
+      "03-16-A",
+      "03-16-B"
+    ],
+    "title_en": "Closing an inspection finding",
+    "title_ar": "إغلاق ملاحظة من تقرير التفتيش",
+    "chapter_id": "03-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-16.html",
+    "sentence_ids": [
+      "03-16-S01",
+      "03-16-S02",
+      "03-16-S03",
+      "03-16-S04",
+      "03-16-S05",
+      "03-16-S06"
+    ]
+  },
+  {
+    "id": "03-17",
+    "lines": [
+      "The packing slip lists twelve cartons, but I can only see ten.",
+      "Let me ring dispatch to see whether the other two are on a separate truck.",
+      "Could you note the discrepancy on the delivery record?",
+      "Yes, I’ll enter the quantity you actually received.",
+      "Could you email me a copy once you’ve spoken to dispatch?",
+      "Of course, and I’ll ask them to confirm when the other two will arrive."
+    ],
+    "avatars": [
+      "03-17-A",
+      "03-17-B"
+    ],
+    "title_en": "A short shipment at the warehouse",
+    "title_ar": "نقص في شحنة إلى المستودع",
+    "chapter_id": "03-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-17.html",
+    "sentence_ids": [
+      "03-17-S01",
+      "03-17-S02",
+      "03-17-S03",
+      "03-17-S04",
+      "03-17-S05",
+      "03-17-S06"
+    ]
+  },
+  {
+    "id": "03-18",
+    "lines": [
+      "Could you walk me through the marking guide?",
+      "We’ll look at the argument, the evidence and how clearly the ideas are organised.",
+      "Does she need to hand in an outline before the full assignment?",
+      "An outline is optional, but she can send me one for feedback by Friday.",
+      "What’s one question I can ask her about her draft at home?",
+      "Ask her which piece of evidence supports her main point best."
+    ],
+    "avatars": [
+      "03-18-A",
+      "03-18-B"
+    ],
+    "title_en": "Understanding the marking guide",
+    "title_ar": "فهم دليل التصحيح",
+    "chapter_id": "03-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-18.html",
+    "sentence_ids": [
+      "03-18-S01",
+      "03-18-S02",
+      "03-18-S03",
+      "03-18-S04",
+      "03-18-S05",
+      "03-18-S06"
+    ]
+  },
+  {
+    "id": "03-19",
+    "lines": [
+      "I’ve drafted my interview questions, but I’m not sure whether they’ll give me useful answers.",
+      "Could you run a small pilot before you begin the main study?",
+      "I’d like to confer with my supervisor about the right way to set that up.",
+      "Bring the questions and explain what each one is meant to find out.",
+      "Should I include the pilot in my research proposal?",
+      "Yes, briefly explain what you’ll test and how you’ll use what you learn."
+    ],
+    "avatars": [
+      "03-19-A",
+      "03-19-B"
+    ],
+    "title_en": "Testing a research method",
+    "title_ar": "تجربة طريقة البحث",
+    "chapter_id": "03-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-19.html",
+    "sentence_ids": [
+      "03-19-S01",
+      "03-19-S02",
+      "03-19-S03",
+      "03-19-S04",
+      "03-19-S05",
+      "03-19-S06"
+    ]
+  },
+  {
+    "id": "03-20",
+    "lines": [
+      "I’d like to get better at presenting our findings to clients.",
+      "How about setting a development goal for the next quarter?",
+      "I could beef up my next presentation with another example.",
+      "Let’s do a dry run together before the client meeting.",
+      "Could you give me feedback on how I handle questions?",
+      "Of course, and we’ll review your progress at our next check-in."
+    ],
+    "avatars": [
+      "03-20-A",
+      "03-20-B"
+    ],
+    "title_en": "Setting a development goal",
+    "title_ar": "تحديد هدف للتطوّر المهني",
+    "chapter_id": "03-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/03-20.html",
+    "sentence_ids": [
+      "03-20-S01",
+      "03-20-S02",
+      "03-20-S03",
+      "03-20-S04",
+      "03-20-S05",
+      "03-20-S06"
+    ]
+  }
+]

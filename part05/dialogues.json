@@ -1,0 +1,502 @@
+[
+  {
+    "id": "05-01",
+    "lines": [
+      "I'd like to make an appointment with a doctor.",
+      "What seems to be the problem?",
+      "My arm feels numb, and I'd like to speak to a clinician.",
+      "I'll put you through to the nurse."
+    ],
+    "avatars": [
+      "05-01-A",
+      "05-01-B"
+    ],
+    "title_en": "Booking a medical appointment",
+    "title_ar": "حجز موعد طبي",
+    "chapter_id": "05-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-01.html",
+    "sentence_ids": [
+      "05-01-S01",
+      "05-01-S02",
+      "05-01-S03",
+      "05-01-S04"
+    ]
+  },
+  {
+    "id": "05-02",
+    "lines": [
+      "Could you explain the instructions on this prescription?",
+      "Which part would you like me to explain?",
+      "I'm not sure what the repeat authorisation means.",
+      "Let me check the prescription and explain it to you."
+    ],
+    "avatars": [
+      "05-02-A",
+      "05-02-B"
+    ],
+    "title_en": "A question about a prescription",
+    "title_ar": "سؤال عن وصفة طبية",
+    "chapter_id": "05-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-02.html",
+    "sentence_ids": [
+      "05-02-S01",
+      "05-02-S02",
+      "05-02-S03",
+      "05-02-S04"
+    ]
+  },
+  {
+    "id": "05-03",
+    "lines": [
+      "I'm still recovering from a shoulder injury.",
+      "Thanks for letting me know before we start.",
+      "Could we discuss a session that suits my current ability?",
+      "Let's talk through your concerns first."
+    ],
+    "avatars": [
+      "05-03-A",
+      "05-03-B"
+    ],
+    "title_en": "A conversation before a gym session",
+    "title_ar": "حديث قبل حصة رياضية",
+    "chapter_id": "05-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-03.html",
+    "sentence_ids": [
+      "05-03-S01",
+      "05-03-S02",
+      "05-03-S03",
+      "05-03-S04"
+    ]
+  },
+  {
+    "id": "05-04",
+    "lines": [
+      "My card just got declined.",
+      "Did you receive an error message?",
+      "Yes, but the payment also appears as pending.",
+      "Let's check the transaction details."
+    ],
+    "avatars": [
+      "05-04-A",
+      "05-04-B"
+    ],
+    "title_en": "Checking a declined card payment",
+    "title_ar": "الاستفسار عن دفعة مرفوضة بالبطاقة",
+    "chapter_id": "05-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-04.html",
+    "sentence_ids": [
+      "05-04-S01",
+      "05-04-S02",
+      "05-04-S03",
+      "05-04-S04"
+    ]
+  },
+  {
+    "id": "05-05",
+    "lines": [
+      "I've been cutting back on my spending.",
+      "Has that helped with the household bills?",
+      "A little, but I'm still struggling to make ends meet.",
+      "Let's list the regular expenses first."
+    ],
+    "avatars": [
+      "05-05-A",
+      "05-05-B"
+    ],
+    "title_en": "Reviewing household spending",
+    "title_ar": "مراجعة مصروفات المنزل",
+    "chapter_id": "05-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-05.html",
+    "sentence_ids": [
+      "05-05-S01",
+      "05-05-S02",
+      "05-05-S03",
+      "05-05-S04"
+    ]
+  },
+  {
+    "id": "05-06",
+    "lines": [
+      "I'm here to renew my licence.",
+      "Have you filled out the application form?",
+      "Most of it, but I'm unsure about this section.",
+      "Let me explain what information it asks for."
+    ],
+    "avatars": [
+      "05-06-A",
+      "05-06-B"
+    ],
+    "title_en": "Renewing a licence",
+    "title_ar": "تجديد الرخصة",
+    "chapter_id": "05-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-06.html",
+    "sentence_ids": [
+      "05-06-S01",
+      "05-06-S02",
+      "05-06-S03",
+      "05-06-S04"
+    ]
+  },
+  {
+    "id": "05-07",
+    "lines": [
+      "There's a leak under the kitchen sink.",
+      "When did you first notice it?",
+      "This morning, and I've sent you a photo.",
+      "I'll contact someone to arrange a repair."
+    ],
+    "avatars": [
+      "05-07-A",
+      "05-07-B"
+    ],
+    "title_en": "Arranging a repair",
+    "title_ar": "ترتيب إصلاح",
+    "chapter_id": "05-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-07.html",
+    "sentence_ids": [
+      "05-07-S01",
+      "05-07-S02",
+      "05-07-S03",
+      "05-07-S04"
+    ]
+  },
+  {
+    "id": "05-08",
+    "lines": [
+      "My laptop connects to Wi-Fi, but the internet isn't working.",
+      "Does the same thing happen on your phone?",
+      "Yes, and the connection keeps dropping.",
+      "Could you tell me when the problem started?"
+    ],
+    "avatars": [
+      "05-08-A",
+      "05-08-B"
+    ],
+    "title_en": "A problem with the internet connection",
+    "title_ar": "مشكلة في الاتصال بالإنترنت",
+    "chapter_id": "05-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-08.html",
+    "sentence_ids": [
+      "05-08-S01",
+      "05-08-S02",
+      "05-08-S03",
+      "05-08-S04"
+    ]
+  },
+  {
+    "id": "05-09",
+    "lines": [
+      "Did you send me an email with an attachment?",
+      "No, I haven't emailed you today.",
+      "The message asks me to sign in with my password.",
+      "Please check with our support team about that message."
+    ],
+    "avatars": [
+      "05-09-A",
+      "05-09-B"
+    ],
+    "title_en": "Checking an unexpected email",
+    "title_ar": "التحقق من رسالة بريد غير متوقعة",
+    "chapter_id": "05-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-09.html",
+    "sentence_ids": [
+      "05-09-S01",
+      "05-09-S02",
+      "05-09-S03",
+      "05-09-S04"
+    ]
+  },
+  {
+    "id": "05-10",
+    "lines": [
+      "I'd like to report an incident.",
+      "Can you tell me where it happened?",
+      "It happened outside the station about ten minutes ago.",
+      "Please describe what you saw."
+    ],
+    "avatars": [
+      "05-10-A",
+      "05-10-B"
+    ],
+    "title_en": "Reporting an incident",
+    "title_ar": "الإبلاغ عن واقعة",
+    "chapter_id": "05-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-10.html",
+    "sentence_ids": [
+      "05-10-S01",
+      "05-10-S02",
+      "05-10-S03",
+      "05-10-S04"
+    ]
+  },
+  {
+    "id": "05-11",
+    "lines": [
+      "I’ve been getting a burning feeling after meals for about two weeks.",
+      "How soon after eating does it usually come on?",
+      "About half an hour later. Spicy meals seem to bring it on.",
+      "Does it happen after every meal or just certain ones?",
+      "Only after certain meals, as far as I can tell.",
+      "I’ll note when it started and what you’ve noticed so far."
+    ],
+    "avatars": [
+      "05-11-A",
+      "05-11-B"
+    ],
+    "title_en": "Explaining when a symptom starts",
+    "title_ar": "شرح توقيت ظهور العَرَض",
+    "chapter_id": "05-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-11.html",
+    "sentence_ids": [
+      "05-11-S01",
+      "05-11-S02",
+      "05-11-S03",
+      "05-11-S04",
+      "05-11-S05",
+      "05-11-S06"
+    ]
+  },
+  {
+    "id": "05-12",
+    "lines": [
+      "The directions on this box look different from last time.",
+      "Could I see the label? I’ll compare it with your prescription.",
+      "Here you go. Could you tell me whether the instructions have changed?",
+      "I’ll check exactly what the prescriber has written.",
+      "Thanks. Could I have the directions in larger print as well?",
+      "Of course. I’ll print a copy and go through it with you."
+    ],
+    "avatars": [
+      "05-12-A",
+      "05-12-B"
+    ],
+    "title_en": "Checking a changed medicine label",
+    "title_ar": "الاستفسار عن تعليمات تغيّرت على عبوة الدواء",
+    "chapter_id": "05-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-12.html",
+    "sentence_ids": [
+      "05-12-S01",
+      "05-12-S02",
+      "05-12-S03",
+      "05-12-S04",
+      "05-12-S05",
+      "05-12-S06"
+    ]
+  },
+  {
+    "id": "05-13",
+    "lines": [
+      "Do you have a beginner class after nine? I do the school run in the morning.",
+      "There’s a drop-in class at half past nine on Wednesdays.",
+      "Can I just try it once? I’d like to ease back into exercise.",
+      "Of course. You can pay for a single session at the front desk.",
+      "Great. What should I bring along?",
+      "Bring a water bottle. I’ll show you where the class meets."
+    ],
+    "avatars": [
+      "05-13-A",
+      "05-13-B"
+    ],
+    "title_en": "Finding a class after the school run",
+    "title_ar": "اختيار حصة رياضية بعد توصيل الأطفال إلى المدرسة",
+    "chapter_id": "05-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-13.html",
+    "sentence_ids": [
+      "05-13-S01",
+      "05-13-S02",
+      "05-13-S03",
+      "05-13-S04",
+      "05-13-S05",
+      "05-13-S06"
+    ]
+  },
+  {
+    "id": "05-14",
+    "lines": [
+      "I cancelled my subscription last month, but another payment’s come out of my account.",
+      "Do you have the cancellation email handy?",
+      "Yes. I have it here, and the charge is on yesterday’s statement.",
+      "I can reverse that charge. The money will go back to the card you paid with.",
+      "Could you confirm the refund and check that auto-renewal is off?",
+      "Yes, I’ll email you confirmation of both."
+    ],
+    "avatars": [
+      "05-14-A",
+      "05-14-B"
+    ],
+    "title_en": "A charge after cancellation",
+    "title_ar": "خصم مبلغ بعد إلغاء الاشتراك",
+    "chapter_id": "05-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-14.html",
+    "sentence_ids": [
+      "05-14-S01",
+      "05-14-S02",
+      "05-14-S03",
+      "05-14-S04",
+      "05-14-S05",
+      "05-14-S06"
+    ]
+  },
+  {
+    "id": "05-15",
+    "lines": [
+      "The home insurance is up for renewal next month.",
+      "Already? Between that and the other bills, I feel chained to this mortgage.",
+      "I know. Let’s put the due dates on the calendar so we can see what’s coming up.",
+      "Will the insurance be a one-off payment this year?",
+      "The renewal notice shows a monthly amount and an annual total.",
+      "Right, let’s write both down so we can compare them."
+    ],
+    "avatars": [
+      "05-15-A",
+      "05-15-B"
+    ],
+    "title_en": "A household budget conversation",
+    "title_ar": "حديث عن ميزانية الأسرة",
+    "chapter_id": "05-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-15.html",
+    "sentence_ids": [
+      "05-15-S01",
+      "05-15-S02",
+      "05-15-S03",
+      "05-15-S04",
+      "05-15-S05",
+      "05-15-S06"
+    ]
+  },
+  {
+    "id": "05-16",
+    "lines": [
+      "I’m here to ask about enrolling my daughter for next term.",
+      "Do you have any proof of address with you?",
+      "I have a recent council rates notice on my phone. Will a digital copy do?",
+      "Let me take a look. Here’s our checklist for the other documents.",
+      "Can I start the application now and bring the rest in later?",
+      "Yes. I’ll give you the form and show you where to submit it."
+    ],
+    "avatars": [
+      "05-16-A",
+      "05-16-B"
+    ],
+    "title_en": "Asking about school enrolment documents",
+    "title_ar": "الاستفسار عن مستندات التسجيل في المدرسة",
+    "chapter_id": "05-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-16.html",
+    "sentence_ids": [
+      "05-16-S01",
+      "05-16-S02",
+      "05-16-S03",
+      "05-16-S04",
+      "05-16-S05",
+      "05-16-S06"
+    ]
+  },
+  {
+    "id": "05-17",
+    "lines": [
+      "The front-door lock keeps sticking. Could someone come and take a look?",
+      "I’ll see whether a tradie can come by on Thursday.",
+      "Could they come after four? I’ll be at work until then.",
+      "That should work. I’ll ask them to call half an hour before they arrive.",
+      "Thanks. Do you need me there to let them in?",
+      "Yes, please. I’ll confirm the time in writing."
+    ],
+    "avatars": [
+      "05-17-A",
+      "05-17-B"
+    ],
+    "title_en": "Booking a repair visit with the property manager",
+    "title_ar": "ترتيب زيارة للإصلاح مع مدير العقار",
+    "chapter_id": "05-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-17.html",
+    "sentence_ids": [
+      "05-17-S01",
+      "05-17-S02",
+      "05-17-S03",
+      "05-17-S04",
+      "05-17-S05",
+      "05-17-S06"
+    ]
+  },
+  {
+    "id": "05-18",
+    "lines": [
+      "I’ve filled in the form, but it won’t accept my scanned document.",
+      "What happens when you try to upload it?",
+      "It says the file exceeds the size limit.",
+      "The upload screen lists the file types and sizes the form accepts.",
+      "I see the list now. Is there another way to submit it if I still can’t upload it?",
+      "Yes. I can show you how to book an appointment at the service counter."
+    ],
+    "avatars": [
+      "05-18-A",
+      "05-18-B"
+    ],
+    "title_en": "An online form will not accept a scan",
+    "title_ar": "نموذج إلكتروني لا يقبل مستندًا ممسوحًا ضوئيًا",
+    "chapter_id": "05-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-18.html",
+    "sentence_ids": [
+      "05-18-S01",
+      "05-18-S02",
+      "05-18-S03",
+      "05-18-S04",
+      "05-18-S05",
+      "05-18-S06"
+    ]
+  },
+  {
+    "id": "05-19",
+    "lines": [
+      "I’m checking the time of my parent–teacher interview. The calendar invite still says Tuesday.",
+      "It’s been moved to Thursday at half past three.",
+      "Thanks. Is the old video link still valid?",
+      "I’ll send you an updated invite with a fresh link from my school email address.",
+      "Could you include the teacher who’ll be joining us?",
+      "Of course. I’ll copy him in so you can reply to us both."
+    ],
+    "avatars": [
+      "05-19-A",
+      "05-19-B"
+    ],
+    "title_en": "Confirming a parent–teacher video meeting",
+    "title_ar": "تأكيد موعد لقاء وليّ الأمر والمعلّم عبر الفيديو",
+    "chapter_id": "05-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-19.html",
+    "sentence_ids": [
+      "05-19-S01",
+      "05-19-S02",
+      "05-19-S03",
+      "05-19-S04",
+      "05-19-S05",
+      "05-19-S06"
+    ]
+  },
+  {
+    "id": "05-20",
+    "lines": [
+      "We need an ambulance. Someone’s fallen outside the shopping centre.",
+      "What’s the street address or the nearest landmark?",
+      "I’m by the main entrance on King Street, beside the taxi rank.",
+      "Is that the entrance opposite the library?",
+      "Yes. I’m standing by the doors where the crew can see me.",
+      "I’ve passed that on. Please stay on the line."
+    ],
+    "avatars": [
+      "05-20-A",
+      "05-20-B"
+    ],
+    "title_en": "Giving your location when calling for help",
+    "title_ar": "تحديد موقعك عند الاتّصال لطلب النجدة",
+    "chapter_id": "05-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/05-20.html",
+    "sentence_ids": [
+      "05-20-S01",
+      "05-20-S02",
+      "05-20-S03",
+      "05-20-S04",
+      "05-20-S05",
+      "05-20-S06"
+    ]
+  }
+]

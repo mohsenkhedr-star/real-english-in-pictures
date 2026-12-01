@@ -1,0 +1,502 @@
+[
+  {
+    "id": "06-01",
+    "lines": [
+      "Have you read the council's proposal?",
+      "Only the summary, so I may be missing some context.",
+      "The committee seems to have reached a deadlock.",
+      "Then let's hear both sides before we judge."
+    ],
+    "avatars": [
+      "06-01-A",
+      "06-01-B"
+    ],
+    "title_en": "A council proposal under debate",
+    "title_ar": "مقترح بلدي موضع نقاش",
+    "chapter_id": "06-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-01.html",
+    "sentence_ids": [
+      "06-01-S01",
+      "06-01-S02",
+      "06-01-S03",
+      "06-01-S04"
+    ]
+  },
+  {
+    "id": "06-02",
+    "lines": [
+      "The company's turnover is expected to increase this quarter.",
+      "Does that mean its profit will increase too?",
+      "Not necessarily; we still need to consider costs.",
+      "Then let's ask for a clearer breakdown."
+    ],
+    "avatars": [
+      "06-02-A",
+      "06-02-B"
+    ],
+    "title_en": "Turnover and profit",
+    "title_ar": "المبيعات والأرباح",
+    "chapter_id": "06-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-02.html",
+    "sentence_ids": [
+      "06-02-S01",
+      "06-02-S02",
+      "06-02-S03",
+      "06-02-S04"
+    ]
+  },
+  {
+    "id": "06-03",
+    "lines": [
+      "How can we make the event more welcoming?",
+      "Let's ask people what prevents them from taking part.",
+      "Some residents felt the previous decision was unfair.",
+      "We should listen without making assumptions about them."
+    ],
+    "avatars": [
+      "06-03-A",
+      "06-03-B"
+    ],
+    "title_en": "A more welcoming event",
+    "title_ar": "فعالية ترحّب بالجميع",
+    "chapter_id": "06-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-03.html",
+    "sentence_ids": [
+      "06-03-S01",
+      "06-03-S02",
+      "06-03-S03",
+      "06-03-S04"
+    ]
+  },
+  {
+    "id": "06-04",
+    "lines": [
+      "Is there anything I should know before the ceremony?",
+      "Customs vary, so it is fine to ask the hosts.",
+      "I would like to show respect without making assumptions.",
+      "A thoughtful question is a good place to start."
+    ],
+    "avatars": [
+      "06-04-A",
+      "06-04-B"
+    ],
+    "title_en": "Asking about a ceremony",
+    "title_ar": "السؤال عن مراسم الاحتفال",
+    "chapter_id": "06-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-04.html",
+    "sentence_ids": [
+      "06-04-S01",
+      "06-04-S02",
+      "06-04-S03",
+      "06-04-S04"
+    ]
+  },
+  {
+    "id": "06-05",
+    "lines": [
+      "The path looks different after the rain.",
+      "Parts of the soil were washed away into the creek.",
+      "Shall we choose another route for our walk?",
+      "Yes, and we can describe what we saw to the park team."
+    ],
+    "avatars": [
+      "06-05-A",
+      "06-05-B"
+    ],
+    "title_en": "A path after the rain",
+    "title_ar": "ممرّ بعد هطول المطر",
+    "chapter_id": "06-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-05.html",
+    "sentence_ids": [
+      "06-05-S01",
+      "06-05-S02",
+      "06-05-S03",
+      "06-05-S04"
+    ]
+  },
+  {
+    "id": "06-06",
+    "lines": [
+      "Did you see the fluffy cat beside the gate?",
+      "Yes, but I was trying to photograph the flowers.",
+      "Are these marks enough to identify the insect?",
+      "Not on their own; we need to take a closer look."
+    ],
+    "avatars": [
+      "06-06-A",
+      "06-06-B"
+    ],
+    "title_en": "A closer look in the garden",
+    "title_ar": "نظرة أدقّ في الحديقة",
+    "chapter_id": "06-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-06.html",
+    "sentence_ids": [
+      "06-06-S01",
+      "06-06-S02",
+      "06-06-S03",
+      "06-06-S04"
+    ]
+  },
+  {
+    "id": "06-07",
+    "lines": [
+      "What did you think of the final scene?",
+      "The mountain view was absolutely stunning.",
+      "I liked it too, although the music was a bit too loud.",
+      "Perhaps they could fine-tune the sound before the next screening."
+    ],
+    "avatars": [
+      "06-07-A",
+      "06-07-B"
+    ],
+    "title_en": "After the film screening",
+    "title_ar": "بعد عرض الفيلم",
+    "chapter_id": "06-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-07.html",
+    "sentence_ids": [
+      "06-07-S01",
+      "06-07-S02",
+      "06-07-S03",
+      "06-07-S04"
+    ]
+  },
+  {
+    "id": "06-08",
+    "lines": [
+      "The writer says the new timetable caused fewer delays.",
+      "What evidence supports that conclusion?",
+      "There is a comparison, but several details are missing.",
+      "Then let's not jump to conclusions."
+    ],
+    "avatars": [
+      "06-08-A",
+      "06-08-B"
+    ],
+    "title_en": "Testing a writer’s conclusion",
+    "title_ar": "فحص استنتاج الكاتب",
+    "chapter_id": "06-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-08.html",
+    "sentence_ids": [
+      "06-08-S01",
+      "06-08-S02",
+      "06-08-S03",
+      "06-08-S04"
+    ]
+  },
+  {
+    "id": "06-09",
+    "lines": [
+      "The proposal is ambitious, but the budget is limited.",
+      "Nonetheless, we could start with a smaller version.",
+      "Would that still serve the main purpose?",
+      "Yes, provided that we explain the limits clearly."
+    ],
+    "avatars": [
+      "06-09-A",
+      "06-09-B"
+    ],
+    "title_en": "A proposal within the budget",
+    "title_ar": "مقترح في حدود الميزانية",
+    "chapter_id": "06-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-09.html",
+    "sentence_ids": [
+      "06-09-S01",
+      "06-09-S02",
+      "06-09-S03",
+      "06-09-S04"
+    ]
+  },
+  {
+    "id": "06-10",
+    "lines": [
+      "Have you managed to track down the missing story?",
+      "Not yet, but I came across an old programme.",
+      "If I had known about it earlier, I would have kept a copy.",
+      "Let's sort this out before the guests arrive."
+    ],
+    "avatars": [
+      "06-10-A",
+      "06-10-B"
+    ],
+    "title_en": "A missing story",
+    "title_ar": "قصّة مفقودة",
+    "chapter_id": "06-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-10.html",
+    "sentence_ids": [
+      "06-10-S01",
+      "06-10-S02",
+      "06-10-S03",
+      "06-10-S04"
+    ]
+  },
+  {
+    "id": "06-11",
+    "lines": [
+      "The draft calls for a sister-city agreement. Is the council voting on it tonight?",
+      "Tonight is for public consultation. The vote is scheduled for next month.",
+      "Would the agreement give either council the power to enact laws in the other city?",
+      "The draft only sets out a student exchange and some joint cultural events.",
+      "A letter in the local paper decried the cost. Is there an official estimate?",
+      "Yes, it’s attached to the draft. We can send comments until Friday."
+    ],
+    "avatars": [
+      "06-11-A",
+      "06-11-B"
+    ],
+    "title_en": "A sister-city proposal",
+    "title_ar": "مقترح توأمة بين مدينتين",
+    "chapter_id": "06-01",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-11.html",
+    "sentence_ids": [
+      "06-11-S01",
+      "06-11-S02",
+      "06-11-S03",
+      "06-11-S04",
+      "06-11-S05",
+      "06-11-S06"
+    ]
+  },
+  {
+    "id": "06-12",
+    "lines": [
+      "Inflation is squeezing our customers’ purchasing power. Another price rise might be hard to justify.",
+      "We could absorb part of the cost increase, but that would narrow our profit margin.",
+      "Would we have to put the trainee hire on hold?",
+      "Possibly. A phased price increase might leave us enough room in the budget.",
+      "Let’s compare how each option might affect sales and recruitment.",
+      "I’ll prepare two forecasts and flag the assumptions behind each one."
+    ],
+    "avatars": [
+      "06-12-A",
+      "06-12-B"
+    ],
+    "title_en": "Prices and a new hire",
+    "title_ar": "الأسعار وتوظيف متدرّب",
+    "chapter_id": "06-02",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-12.html",
+    "sentence_ids": [
+      "06-12-S01",
+      "06-12-S02",
+      "06-12-S03",
+      "06-12-S04",
+      "06-12-S05",
+      "06-12-S06"
+    ]
+  },
+  {
+    "id": "06-13",
+    "lines": [
+      "Our daytime class works for some learners, but people on shifts keep asking for another time.",
+      "Could we run two short evening sessions to address that gap?",
+      "Yes, and a laptop loan could remove another barrier to participation.",
+      "Can we set aside a few places for people who haven’t taken a course here before?",
+      "Let’s try that for one term and ask learners what made it easier for them to attend.",
+      "Then we’ll know which changes to keep when we plan the next course."
+    ],
+    "avatars": [
+      "06-13-A",
+      "06-13-B"
+    ],
+    "title_en": "Making evening classes accessible",
+    "title_ar": "إتاحة الدروس المسائية",
+    "chapter_id": "06-03",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-13.html",
+    "sentence_ids": [
+      "06-13-S01",
+      "06-13-S02",
+      "06-13-S03",
+      "06-13-S04",
+      "06-13-S05",
+      "06-13-S06"
+    ]
+  },
+  {
+    "id": "06-14",
+    "lines": [
+      "The textiles are on loan for the touring exhibition. Have we heard back about the labels?",
+      "Yes. The lending museum asked us to explain how the shawls are used at weddings.",
+      "That cultural context might get lost in translation if we just list the materials.",
+      "Could we describe one family’s custom and say where that account comes from?",
+      "Good idea. We can ask our partners to review the wording in both languages.",
+      "I’ll send them a draft with space for their comments."
+    ],
+    "avatars": [
+      "06-14-A",
+      "06-14-B"
+    ],
+    "title_en": "Translating a museum display",
+    "title_ar": "ترجمة نصوص معرض متحفي",
+    "chapter_id": "06-04",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-14.html",
+    "sentence_ids": [
+      "06-14-S01",
+      "06-14-S02",
+      "06-14-S03",
+      "06-14-S04",
+      "06-14-S05",
+      "06-14-S06"
+    ]
+  },
+  {
+    "id": "06-15",
+    "lines": [
+      "The energy audit suggests rooftop solar could reduce how much electricity we buy from the grid.",
+      "How would we keep the main hall cooler during heatwaves?",
+      "We could shade the west-facing windows to reduce the need for cooling.",
+      "Could we compare the upfront costs and expected emissions reductions for both options?",
+      "Yes. We can show what each estimate assumes about the weather and how we use the hall.",
+      "That gives the committee a clear basis for its decision."
+    ],
+    "avatars": [
+      "06-15-A",
+      "06-15-B"
+    ],
+    "title_en": "Solar panels or shade first?",
+    "title_ar": "ألواح شمسية أم تظليل أوّلًا؟",
+    "chapter_id": "06-05",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-15.html",
+    "sentence_ids": [
+      "06-15-S01",
+      "06-15-S02",
+      "06-15-S03",
+      "06-15-S04",
+      "06-15-S05",
+      "06-15-S06"
+    ]
+  },
+  {
+    "id": "06-16",
+    "lines": [
+      "The water is cloudier here than it was last week.",
+      "It rained overnight, so the two readings may not be directly comparable.",
+      "Should we take a second sample downstream?",
+      "Yes. Log the depth and the time so we can repeat the method on our next visit.",
+      "If the pattern shows up across several visits, we can investigate what’s driving it.",
+      "In the meantime, let’s report what we observed and say when it was measured."
+    ],
+    "avatars": [
+      "06-16-A",
+      "06-16-B"
+    ],
+    "title_en": "A second reading at the creek",
+    "title_ar": "قراءة ثانية عند الجدول",
+    "chapter_id": "06-06",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-16.html",
+    "sentence_ids": [
+      "06-16-S01",
+      "06-16-S02",
+      "06-16-S03",
+      "06-16-S04",
+      "06-16-S05",
+      "06-16-S06"
+    ]
+  },
+  {
+    "id": "06-17",
+    "lines": [
+      "A popular post says the photo shows today’s flood, but the caption looks familiar.",
+      "Can you verify where it first appeared?",
+      "I checked the archive and spoke to the photographer. Both put it in last year’s coverage.",
+      "Let’s publish a correction and link to the original caption.",
+      "Should we repeat the sensational headline so readers recognise the post?",
+      "Give them enough to identify it, and lead with what you’ve verified."
+    ],
+    "avatars": [
+      "06-17-A",
+      "06-17-B"
+    ],
+    "title_en": "Checking a photo before publication",
+    "title_ar": "التحقّق من صورة قبل نشرها",
+    "chapter_id": "06-07",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-17.html",
+    "sentence_ids": [
+      "06-17-S01",
+      "06-17-S02",
+      "06-17-S03",
+      "06-17-S04",
+      "06-17-S05",
+      "06-17-S06"
+    ]
+  },
+  {
+    "id": "06-18",
+    "lines": [
+      "The trial looks promising, but we only tested a small sample of searches.",
+      "Were there enough queries in languages other than English?",
+      "Those queries were underrepresented. We need a more balanced sample.",
+      "One answer was disconcerting. It recommended a book that isn’t in our collection.",
+      "Let’s compare the answers against the catalogue and note where they diverge.",
+      "Then we can report separate results for each group of searches."
+    ],
+    "avatars": [
+      "06-18-A",
+      "06-18-B"
+    ],
+    "title_en": "What did the AI trial show?",
+    "title_ar": "ماذا أظهرت تجربة الذكاء الاصطناعي؟",
+    "chapter_id": "06-08",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-18.html",
+    "sentence_ids": [
+      "06-18-S01",
+      "06-18-S02",
+      "06-18-S03",
+      "06-18-S04",
+      "06-18-S05",
+      "06-18-S06"
+    ]
+  },
+  {
+    "id": "06-19",
+    "lines": [
+      "We could fund travel if your team covers accommodation.",
+      "That’s a consequential commitment for a small institution. Could we start with fewer students?",
+      "We could run a pilot for four students from each side and assess it at the end.",
+      "That sounds workable, subject to approval from both committees.",
+      "It looks as though we have some common ground. Shall we draft the proposal together?",
+      "Yes. Let’s give both committees time to review the costs and responsibilities."
+    ],
+    "avatars": [
+      "06-19-A",
+      "06-19-B"
+    ],
+    "title_en": "A student exchange on a smaller scale",
+    "title_ar": "تبادل طلّابي على نطاق أصغر",
+    "chapter_id": "06-09",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-19.html",
+    "sentence_ids": [
+      "06-19-S01",
+      "06-19-S02",
+      "06-19-S03",
+      "06-19-S04",
+      "06-19-S05",
+      "06-19-S06"
+    ]
+  },
+  {
+    "id": "06-20",
+    "lines": [
+      "The new proposal differs in both form and substance.",
+      "The map looks simpler. What has changed about the route itself?",
+      "We’ve moved the proposed crossing, and we plan to phase in the changes over two months.",
+      "Could we bring forward the installation of the signs by the school?",
+      "Yes. That would give drivers advance notice before the crossing moves.",
+      "Let’s spell out the two stages in the next public update."
+    ],
+    "avatars": [
+      "06-20-A",
+      "06-20-B"
+    ],
+    "title_en": "Phasing in a safer route",
+    "title_ar": "تنفيذ مسار أكثر أمانًا على مراحل",
+    "chapter_id": "06-10",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/06-20.html",
+    "sentence_ids": [
+      "06-20-S01",
+      "06-20-S02",
+      "06-20-S03",
+      "06-20-S04",
+      "06-20-S05",
+      "06-20-S06"
+    ]
+  }
+]
