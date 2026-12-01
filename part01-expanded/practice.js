@@ -458,5 +458,6 @@ $("reset").addEventListener("click", () => {
   status("Scores reset.", "أُعيد ضبط النتائج.");
 });
 window.addEventListener("pagehide", stop);
+document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); });
 
 render();
