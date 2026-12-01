@@ -192,12 +192,11 @@ function assignVoices(accent) {
 }
 
 function showPlaybackFailure(current) {
-  if (finish(current)) {
-    status(
-      "Playback is unavailable for this accent. Try the other accent or reopen the page.",
-      "التشغيل غير متاح لهذه اللهجة. جرّب اللهجة الأخرى أو أعد فتح الصفحة."
-    );
-  }
+  if (task !== current) return;
+  status(
+    "Playback is unavailable for this accent. Try the other accent or reopen the page.",
+    "التشغيل غير متاح لهذه اللهجة. جرّب اللهجة الأخرى أو أعد فتح الصفحة."
+  );
 }
 
 function playInBrowser(current, turn, next) {
