@@ -20,8 +20,16 @@ const liveSegments = {
   "02-04": [0, 1],
   "02-05": [1, 1],
   "02-06": [0, 4],
+  "02-07": [0, 1],
+  "02-08": [0, 3],
+  "02-09": [0, 1],
+  "02-10": [0, 3],
+  "02-11": [0, 1],
+  "02-12": [0, 4],
 };
 const liveGenders = {
+  "02-07": { B: "female" },
+  "02-09": { B: "female" },
 };
 let liveVideo = null;
 if (liveSegments[livePageId]) {
