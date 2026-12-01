@@ -1,0 +1,434 @@
+[
+  {
+    "id": "02-01",
+    "lines": [
+      "Good morning. Is this the check-in desk for the morning flight?",
+      "Yes. May I see your passport and booking confirmation?",
+      "Here you are. Could I have an aisle seat, please?",
+      "Let me check what is available."
+    ],
+    "avatars": [
+      "02-01-A",
+      "02-01-B"
+    ],
+    "title_en": "Morning flight check-in",
+    "title_ar": "تسجيل السفر للرحلة الصباحية",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-01.html",
+    "sentence_ids": [
+      "02-01-S01",
+      "02-01-S02",
+      "02-01-S03",
+      "02-01-S04"
+    ]
+  },
+  {
+    "id": "02-02",
+    "lines": [
+      "Excuse me. Would you mind putting your seat upright for a moment?",
+      "Of course. Is that better?",
+      "Yes, thank you. I was having trouble using the tray table.",
+      "No problem. Just let me know if you need more room."
+    ],
+    "avatars": [
+      "02-02-A",
+      "02-02-B"
+    ],
+    "title_en": "More space for the tray table",
+    "title_ar": "مساحة أكبر للطاولة القابلة للطي",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-02.html",
+    "sentence_ids": [
+      "02-02-S01",
+      "02-02-S02",
+      "02-02-S03",
+      "02-02-S04"
+    ]
+  },
+  {
+    "id": "02-03",
+    "lines": [
+      "I have a reservation for two nights under the name Nadia.",
+      "Welcome. Are you checking in today?",
+      "Actually, could I move my booking back by one day?",
+      "Let me check availability and any change in the price."
+    ],
+    "avatars": [
+      "02-03-A",
+      "02-03-B"
+    ],
+    "title_en": "Changing a hotel reservation",
+    "title_ar": "تغيير موعد حجز الفندق",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-03.html",
+    "sentence_ids": [
+      "02-03-S01",
+      "02-03-S02",
+      "02-03-S03",
+      "02-03-S04"
+    ]
+  },
+  {
+    "id": "02-04",
+    "lines": [
+      "Does this train stop near the museum?",
+      "Yes, but you need to change at Central.",
+      "Which platform should I go to?",
+      "Platform three. The museum is opposite the last stop."
+    ],
+    "avatars": [
+      "02-04-A",
+      "02-04-B"
+    ],
+    "title_en": "Taking the train to the museum",
+    "title_ar": "الذهاب إلى المتحف بالقطار",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-04.html",
+    "sentence_ids": [
+      "02-04-S01",
+      "02-04-S02",
+      "02-04-S03",
+      "02-04-S04"
+    ]
+  },
+  {
+    "id": "02-05",
+    "lines": [
+      "I am running late. The car park is full.",
+      "There is another car park in the next street.",
+      "Thanks. Could you send me its location?",
+      "Sure. I will meet you by the entrance when you arrive."
+    ],
+    "avatars": [
+      "02-05-A",
+      "02-05-B"
+    ],
+    "title_en": "When the car park is full",
+    "title_ar": "حين يمتلئ موقف السيارات",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-05.html",
+    "sentence_ids": [
+      "02-05-S01",
+      "02-05-S02",
+      "02-05-S03",
+      "02-05-S04"
+    ]
+  },
+  {
+    "id": "02-06",
+    "lines": [
+      "Excuse me. Which aisle is the shampoo in?",
+      "Aisle six, next to the soap.",
+      "Is there a sale on shampoo today?",
+      "There is an offer on the larger bottles."
+    ],
+    "avatars": [
+      "02-06-A",
+      "02-06-B"
+    ],
+    "title_en": "Finding a supermarket offer",
+    "title_ar": "العثور على عرض في السوبرماركت",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-06.html",
+    "sentence_ids": [
+      "02-06-S01",
+      "02-06-S02",
+      "02-06-S03",
+      "02-06-S04"
+    ]
+  },
+  {
+    "id": "02-07",
+    "lines": [
+      "I bought this shirt yesterday, but it is too tight.",
+      "Would you like to try a larger size?",
+      "Yes, please. Could you explain your exchange policy?",
+      "Of course. Let me check your receipt first."
+    ],
+    "avatars": [
+      "02-07-A",
+      "02-07-B"
+    ],
+    "title_en": "Exchanging a shirt",
+    "title_ar": "استبدال قميص",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-07.html",
+    "sentence_ids": [
+      "02-07-S01",
+      "02-07-S02",
+      "02-07-S03",
+      "02-07-S04"
+    ]
+  },
+  {
+    "id": "02-08",
+    "lines": [
+      "Could we have a table outside, please?",
+      "Certainly. Would you like anything to drink first?",
+      "Let us start with some water, please.",
+      "Of course. I will bring the menus as well."
+    ],
+    "avatars": [
+      "02-08-A",
+      "02-08-B"
+    ],
+    "title_en": "A table outside",
+    "title_ar": "طاولة في الخارج",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-08.html",
+    "sentence_ids": [
+      "02-08-S01",
+      "02-08-S02",
+      "02-08-S03",
+      "02-08-S04"
+    ]
+  },
+  {
+    "id": "02-09",
+    "lines": [
+      "Are you up for a walk in the woods on Saturday?",
+      "That sounds lovely. Shall we invite Dina too?",
+      "Yes. We could have lunch together afterwards.",
+      "Great. Let us check the forecast before we make a final plan."
+    ],
+    "avatars": [
+      "02-09-A",
+      "02-09-B"
+    ],
+    "title_en": "A walk in the woods",
+    "title_ar": "نزهة في الغابة",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-09.html",
+    "sentence_ids": [
+      "02-09-S01",
+      "02-09-S02",
+      "02-09-S03",
+      "02-09-S04"
+    ]
+  },
+  {
+    "id": "02-10",
+    "lines": [
+      "Excuse me, is this where the Perth flight is boarding?",
+      "It’s been moved to Gate Eighteen, just past the café.",
+      "I’ve come through security, but my boarding pass still says Gate Twelve.",
+      "The gate changed a few minutes ago, so check the departures screen for updates.",
+      "Have they started boarding yet?",
+      "You’ve still got fifteen minutes before boarding starts."
+    ],
+    "avatars": [
+      "02-10-A",
+      "02-10-B"
+    ],
+    "title_en": "A last-minute gate change",
+    "title_ar": "تغيير بوابة الصعود في آخر لحظة",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-10.html",
+    "sentence_ids": [
+      "02-10-S01",
+      "02-10-S02",
+      "02-10-S03",
+      "02-10-S04",
+      "02-10-S05",
+      "02-10-S06"
+    ]
+  },
+  {
+    "id": "02-11",
+    "lines": [
+      "Excuse me, the overhead locker above my seat is full.",
+      "Will your backpack fit under the seat in front of you?",
+      "It should fit if I take my water bottle out.",
+      "That’s fine, as long as the whole bag fits under the seat.",
+      "Could you give me a moment to get my headphones out too?",
+      "Of course, I’ll come back in a minute."
+    ],
+    "avatars": [
+      "02-11-A",
+      "02-11-B"
+    ],
+    "title_en": "The overhead locker is full",
+    "title_ar": "خزانة الأمتعة العلوية ممتلئة",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-11.html",
+    "sentence_ids": [
+      "02-11-S01",
+      "02-11-S02",
+      "02-11-S03",
+      "02-11-S04",
+      "02-11-S05",
+      "02-11-S06"
+    ]
+  },
+  {
+    "id": "02-12",
+    "lines": [
+      "I’ve checked out, but my train doesn’t leave until four.",
+      "Would you like us to hold your suitcase until then?",
+      "That would be great, as I’d like to see a bit more of the city.",
+      "I’ll put a luggage tag on it and give you the matching ticket.",
+      "Where do I collect it later?",
+      "Bring the ticket back here and I’ll get the suitcase for you."
+    ],
+    "avatars": [
+      "02-12-A",
+      "02-12-B"
+    ],
+    "title_en": "Leaving bags after checkout",
+    "title_ar": "ترك الأمتعة بعد تسجيل المغادرة",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-12.html",
+    "sentence_ids": [
+      "02-12-S01",
+      "02-12-S02",
+      "02-12-S03",
+      "02-12-S04",
+      "02-12-S05",
+      "02-12-S06"
+    ]
+  },
+  {
+    "id": "02-13",
+    "lines": [
+      "Excuse me, does this tram have step-free access?",
+      "Yes, use the middle doors where the platform is level with the floor.",
+      "Can I get off at the library without using any steps?",
+      "Yes, that stop has a level platform and a ramp to the footpath.",
+      "Which way is the entrance from the stop?",
+      "Turn left at the bottom of the ramp and keep straight on."
+    ],
+    "avatars": [
+      "02-13-A",
+      "02-13-B"
+    ],
+    "title_en": "A step-free route to the library",
+    "title_ar": "الطريق إلى المكتبة من دون درجات",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-13.html",
+    "sentence_ids": [
+      "02-13-S01",
+      "02-13-S02",
+      "02-13-S03",
+      "02-13-S04",
+      "02-13-S05",
+      "02-13-S06"
+    ]
+  },
+  {
+    "id": "02-14",
+    "lines": [
+      "I got held up on the motorway because a van broke down.",
+      "The traffic is terrible round here too.",
+      "Can I pick you up outside the main entrance?",
+      "The sign says no stopping there, so please don’t double-park.",
+      "I’ll use the pick-up bay round the corner.",
+      "Great, I’ll meet you there in five minutes."
+    ],
+    "avatars": [
+      "02-14-A",
+      "02-14-B"
+    ],
+    "title_en": "Held up on the motorway",
+    "title_ar": "تأخير على الطريق السريع",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-14.html",
+    "sentence_ids": [
+      "02-14-S01",
+      "02-14-S02",
+      "02-14-S03",
+      "02-14-S04",
+      "02-14-S05",
+      "02-14-S06"
+    ]
+  },
+  {
+    "id": "02-15",
+    "lines": [
+      "These scanned at six dollars each, but the shelf label said two for ten.",
+      "Let me check whether the offer applies to this size.",
+      "I took both from the shelf under the yellow label.",
+      "You’re right, and the discount comes off at the end.",
+      "Will I see the discount on the receipt?",
+      "Yes, you’ll see it just below the two items."
+    ],
+    "avatars": [
+      "02-15-A",
+      "02-15-B"
+    ],
+    "title_en": "When the price on the shelf is different",
+    "title_ar": "عندما يختلف السعر عن سعر الرفّ",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-15.html",
+    "sentence_ids": [
+      "02-15-S01",
+      "02-15-S02",
+      "02-15-S03",
+      "02-15-S04",
+      "02-15-S05",
+      "02-15-S06"
+    ]
+  },
+  {
+    "id": "02-16",
+    "lines": [
+      "Excuse me, is this the queue for collecting online orders?",
+      "This one is for returns, and the end of the queue is just behind me.",
+      "Sorry, I didn’t mean to cut in line.",
+      "No worries, the collection counter is just by the lift.",
+      "Thanks, I’ll head over there.",
+      "Have your order number ready and they’ll look it up for you."
+    ],
+    "avatars": [
+      "02-16-A",
+      "02-16-B"
+    ],
+    "title_en": "Finding the right queue",
+    "title_ar": "العثور على الطابور الصحيح",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-16.html",
+    "sentence_ids": [
+      "02-16-S01",
+      "02-16-S02",
+      "02-16-S03",
+      "02-16-S04",
+      "02-16-S05",
+      "02-16-S06"
+    ]
+  },
+  {
+    "id": "02-17",
+    "lines": [
+      "Could I get the chicken wrap to take away?",
+      "Of course, would you like chilli sauce with it?",
+      "Spicy food gives me acid reflux, so could you leave the sauce off?",
+      "Sure, I’ll make a note so the kitchen leaves it off.",
+      "Thanks, where should I wait for my order?",
+      "By the window is fine, and I’ll call your name when it’s ready."
+    ],
+    "avatars": [
+      "02-17-A",
+      "02-17-B"
+    ],
+    "title_en": "A takeaway order without chilli",
+    "title_ar": "طلب سفري من دون فلفل حارّ",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-17.html",
+    "sentence_ids": [
+      "02-17-S01",
+      "02-17-S02",
+      "02-17-S03",
+      "02-17-S04",
+      "02-17-S05",
+      "02-17-S06"
+    ]
+  },
+  {
+    "id": "02-18",
+    "lines": [
+      "The gallery was crowded and noisy last Saturday, so when is it usually quieter?",
+      "It’s usually quietest just after we open on Sunday.",
+      "Do I need to book a time slot?",
+      "We recommend booking ahead for weekend visits.",
+      "Are there any spaces left for the first session?",
+      "Yes, I can book two places for ten o’clock if you’d like."
+    ],
+    "avatars": [
+      "02-18-A",
+      "02-18-B"
+    ],
+    "title_en": "A quieter time at the gallery",
+    "title_ar": "وقت أقلّ ازدحامًا في المعرض",
+    "pronunciation_url": "https://mohsenkhedr-star.github.io/real-english-in-pictures/02-18.html",
+    "sentence_ids": [
+      "02-18-S01",
+      "02-18-S02",
+      "02-18-S03",
+      "02-18-S04",
+      "02-18-S05",
+      "02-18-S06"
+    ]
+  }
+]
