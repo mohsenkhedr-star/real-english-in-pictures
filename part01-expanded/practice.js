@@ -1,4 +1,17 @@
 "use strict";
+// Live dialogue video: silent clip of this dialogue's book characters, shown
+// above the dialogue. It never autoplays: it starts only when Listen playback
+// starts and pauses when playback stops or finishes, looping while the
+// dialogue audio plays.
+const liveVideo=document.createElement('video');
+liveVideo.muted=true;liveVideo.loop=true;liveVideo.playsInline=true;liveVideo.preload='metadata';
+liveVideo.style.width='100%';liveVideo.style.borderRadius='12px';liveVideo.style.display='block';
+liveVideo.setAttribute('aria-label','Live dialogue video');
+const liveNo=(location.pathname.match(/(01-\d{2})\.html/)||[])[1];
+if(liveNo){liveVideo.src=new URL('videos/'+liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideo);}
+function playLiveVideo(){if(liveVideo.src)liveVideo.play().catch(()=>{});}
+function pauseLiveVideo(){liveVideo.pause();}
+
 
 // The dialogue controls, continuous recognition, and scorer extend the approved player.
 const $ = id => document.getElementById(id);
@@ -135,6 +148,7 @@ function finish(current) {
   if (task !== current) return false;
   task = null;
   cursor = null;
+  pauseLiveVideo();
   render();
   return true;
 }
@@ -144,6 +158,7 @@ function stop() {
   const previous = task;
   task = null;
   cursor = null;
+  pauseLiveVideo();
   previous.cancel();
   render();
   status("Stopped.", "تم الإيقاف.");
@@ -219,6 +234,7 @@ function play(sequence) {
     },
   };
   task = current;
+  playLiveVideo();
   status("Playing…", "جارٍ التشغيل…");
 
   function step(position) {
