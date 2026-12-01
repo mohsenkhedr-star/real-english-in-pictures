@@ -32,6 +32,8 @@ const liveSegments = {
   "06-16": [5, 0],
   "06-17": [0, 4],
   "06-18": [0, 3],
+  "06-19": [4, 0],
+  "06-20": [4, 0],
 };
 const liveGenders = {};
 let liveVideo = null;
