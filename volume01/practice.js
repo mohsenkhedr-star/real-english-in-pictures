@@ -44,6 +44,12 @@ const liveSegments = {
   "V01-27-01": [0, 4], "V01-27-02": [4, 0],
   "V01-28-01": [0, 0], "V01-28-02": [0, 0],
   "V01-29-01": [0, 4], "V01-29-02": [0, 4],
+  "V01-31-01": [0, 4], "V01-31-02": [0, 4],
+  "V01-32-01": [0, 3], "V01-32-02": [0, 3],
+  "V01-33-01": [0, 5], "V01-33-02": [0, 5], "V01-33-03": [5, 0],
+  "V01-34-01": [0, 3], "V01-34-02": [3, 4],
+  "V01-35-01": [0, 1], "V01-35-02": [0, 1],
+  "V01-36-01": [2, 1], "V01-36-02": [2, 1],
 };
 // Voice-gender corrections: the page's data-voice-gender is wrong for these
 // speakers (the book's pictures show a female server in V01-04 and two women
@@ -69,6 +75,14 @@ const liveGenders = {
   "V01-26-01": { A: "female" },
   "V01-26-02": { B: "female" },
   "V01-27-01": { A: "female" },
+  "V01-33-01": { B: "female" },
+  "V01-33-02": { B: "female" },
+  "V01-34-01": { A: "female" },
+  "V01-34-02": { B: "female" },
+  "V01-35-01": { A: "female" },
+  "V01-35-02": { A: "female" },
+  "V01-36-01": { B: "female" },
+  "V01-36-02": { B: "female" },
 };
 let liveVideo = null;
 if (liveSegments[livePageId]) {
