@@ -19,7 +19,8 @@ const bundledAudio = hero.dataset.bundledAudio === "true";
 const audio = bundledAudio ? new Audio() : null;
 const selectedVoiceIDs = new Map();
 const synthesis = window.speechSynthesis;
-const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+const speechReady = import(new URL('../speech/recognition.js', document.currentScript.src))
+  .then(module => module.Recognition, () => window.SpeechRecognition || window.webkitSpeechRecognition);
 
 let mode = "listen";
 let selected = 0;
@@ -280,6 +281,14 @@ function choose(nextMode) {
 
 function recognitionError(reason) {
   const messages = {
+    "unsupported": [
+      "Speech check is unavailable in this browser. Try opening the page in Chrome or Edge.",
+      "اختبار النطق غير متاح في هذا المتصفح. جرّب فتح الصفحة في كروم أو إيدج.",
+    ],
+    "local-unavailable": [
+      "Speech recognition could not start on this device. Check your connection and try again.",
+      "تعذّر بدء التعرّف على الكلام على هذا الجهاز. تحقّق من الاتصال وحاول مرة أخرى.",
+    ],
     "not-allowed": [
       "Allow microphone access to try again.",
       "اسمح باستخدام الميكروفون ثم حاول مرة أخرى.",
@@ -311,15 +320,8 @@ function recognitionError(reason) {
   ]));
 }
 
-function checkSpeech() {
+async function checkSpeech() {
   if (task || mode === "listen") return;
-  if (!Recognition) {
-    status(
-      "Speech check is unavailable in this browser. Try opening the page in Chrome or Edge.",
-      "اختبار النطق غير متاح في هذا المتصفح. جرّب فتح الصفحة في كروم أو إيدج."
-    );
-    return;
-  }
 
   const full = mode === "full";
   const scores = full ? fullScores : singleScores;
@@ -341,7 +343,18 @@ function checkSpeech() {
   status("Starting the microphone…", "جارٍ تشغيل الميكروفون…");
 
   try {
+    const Recognition = await speechReady;
+    if (task !== current) return;
+    if (!Recognition) {
+      finish(current);
+      recognitionError("unsupported");
+      return;
+    }
     recogniser = new Recognition();
+    recogniser.onlocalstart = () => status(
+      "Loading speech recognition on this device. First use can take a moment…",
+      "جارٍ تحميل التعرّف على الكلام على هذا الجهاز. قد يستغرق الاستخدام الأول بعض الوقت…"
+    );
     recogniser.lang = $("accent").value;
     recogniser.continuous = full;
     recogniser.interimResults = false;

@@ -1,4 +1,6 @@
 const $=id=>document.getElementById(id);let selected=0,mode='listen',results=lines.map(()=>null),busy=false,recognition,token=0,rec,stream,url;const voiceCache={};
+const speechReady = import(new URL('speech/recognition.js', document.currentScript.src))
+  .then(module => module.Recognition, () => window.SpeechRecognition || window.webkitSpeechRecognition);
 function status(s){$('status').textContent=s}function render(){rows.forEach((r,j)=>{r.classList.toggle('active',j===selected);r.querySelector('.score').textContent='';r.querySelector('button').disabled=busy||mode!=='single'});$('sentence').textContent=lines[selected];$('count').textContent=`${selected+1} / ${lines.length}`;for(const [id,m] of [['all','listen'],['single','single'],['full','full']]){$(id).setAttribute('aria-pressed',String(mode===m));$(id).classList.toggle('chosen',mode===m)}$('record').hidden=mode==='listen';$('listen').hidden=mode==='listen';$('reset').hidden=mode==='listen';for(const id of ['listen','record','reset','accent','speed'])$(id).disabled=busy;$('end').disabled=!busy;const done=!busy&&(mode==='single'?results[selected]!==null:mode==='full'&&results.every(x=>x!==null));$('finalResults').hidden=!done;$('feedback').replaceChildren();if(done){const indices=mode==='single'?[selected]:lines.map((_,i)=>i);for(const j of indices){const r=results[j],p=document.createElement('p');p.textContent=`${j+1}. ${lines[j]} — ${r.score}%`;p.className=r.score>=80?'good':r.score>=50?'warn':'bad';$('feedback').append(p);const q=document.createElement('p');q.textContent='Recognised | النص المتعرف عليه: '+r.actual;$('feedback').append(q);for(const e of r.edits){if(e.kind==='match')continue;const t=document.createElement('span');t.className='bad';t.textContent=e.kind==='missing'?'[missing: '+e.expected+'] ':e.kind==='extra'?'[extra: '+e.actual+'] ':'['+e.expected+' → '+e.actual+'] ';$('feedback').append(t)}}$('overall').textContent=Math.round(indices.reduce((sum,j)=>sum+results[j].score,0)/indices.length)+'%'}}
 const rows=lines.map((line,j)=>{const r=document.createElement('div');r.className='dialogue-line';const b=document.createElement('button');b.textContent=`${j+1} · Speaker ${j%2?'B':'A'} | اختر`;b.onclick=()=>{selected=j;render()};const t=document.createElement('div');t.textContent=line;const s=document.createElement('strong');s.className='score';r.append(b,s,t);$('liveDialogue').append(r);return r});
 function voices(){return window.speechSynthesis?speechSynthesis.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===$('accent').value.toLowerCase()&&!/child|kid|junior|baby/i.test(v.name)):[]}
@@ -8,6 +10,84 @@ function stop(){token++;if(window.speechSynthesis)speechSynthesis.cancel();if(re
 function speak(seq){if(!window.speechSynthesis)return status('Speech playback unavailable');const vs=voices(),chosen=['voiceA','voiceB'].map(id=>vs.find(v=>v.voiceURI===$(id).value));if(chosen.some(v=>!v))return status('No matching voice available. Choose another accent or install voices.');stop();const t=token;busy=true;render();function step(k){if(t!==token)return;if(k===seq.length){busy=false;render();return status('Playback complete | انتهى الاستماع')}selected=seq[k];render();const u=new SpeechSynthesisUtterance(lines[selected]);u.voice=chosen[selected%2];u.lang=$('accent').value;u.rate=Number($('speed').value);u.onend=()=>step(k+1);u.onerror=e=>{if(t===token){busy=false;render();status(e.error)}};status('Listening | استمع');speechSynthesis.speak(u)}step(0)}
 function choose(m){stop();mode=m;results=lines.map(()=>null);selected=0;render();status(m==='single'?'Select a sentence | اختر جملة':m==='full'?'Speak each highlighted sentence | تحدث بالجملة المحددة':'Listening mode | الاستماع')}
 $('listen').onclick=()=>speak(mode==='full'?lines.map((_,j)=>j):[selected]);$('all').onclick=()=>{choose('listen');speak(lines.map((_,j)=>j))};$('end').onclick=stop;$('single').onclick=()=>choose('single');$('full').onclick=()=>choose('full');$('reset').onclick=()=>{stop();if(mode==='single')results[selected]=null;else{results=lines.map(()=>null);selected=0}render();status('Scores reset | تمت إعادة التقييم')};
-function checkSpeech(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return status('Speech recognition unavailable. Try Chrome or Edge.');const full=mode==='full';let j=full?results.findIndex(x=>x===null):selected;if(j<0)return;selected=j;results[j]=null;let consumed=0,complete=false,failed=false;try{const r=new R();recognition=r;r.lang=$('accent').value;r.continuous=full;r.interimResults=false;r.onstart=()=>status('Speak the highlighted sentence, then pause | تحدث بالجملة المحددة ثم توقف قليلاً');r.onresult=e=>{if(recognition!==r||complete||failed)return;for(let k=Math.max(consumed,e.resultIndex);k<e.results.length;k++){if(!e.results[k].isFinal)break;consumed=k+1;const result=assess(lines[j],e.results[k][0].transcript);if(!result){status('No recognised words; retry | أعد المحاولة');continue}results[j]=result;const next=full?results.findIndex(x=>x===null):-1;if(next<0){complete=true;try{r.stop()}catch{}break}j=next;selected=j;render();status('Next sentence — speak, then pause | الجملة التالية')}};r.onerror=e=>{if(recognition===r){failed=true;status('Recognition: '+e.error+' | أعد المحاولة')}};r.onend=()=>{if(recognition!==r)return;recognition=null;busy=false;render();if(complete)status(full?'Full dialogue assessed | اكتمل تقييم الحوار':'Assessment complete | تم التقييم');else if(!failed)status('Microphone session ended. Press Speech check to resume | اضغط لاختبار النطق للمتابعة')};busy=true;render();r.start()}catch(e){recognition=null;busy=false;render();status(e.message)}}
+async function checkSpeech() {
+  if (busy || mode === 'listen') return;
+  const attempt = ++token;
+  busy = true;
+  render();
+  status('Starting the microphone… | جارٍ تشغيل الميكروفون…');
+  const Recognition = await speechReady;
+  if (attempt !== token) return;
+  if (!Recognition) {
+    busy = false;
+    render();
+    status('Speech recognition unavailable. Try Chrome or Edge.');
+    return;
+  }
+  const full = mode === 'full';
+  let index = full ? results.findIndex(result => result === null) : selected;
+  if (index < 0) {
+    busy = false;
+    render();
+    return;
+  }
+  selected = index;
+  results[index] = null;
+  let consumed = 0;
+  let complete = false;
+  let failed = false;
+  try {
+    const recogniser = new Recognition();
+    recognition = recogniser;
+    recogniser.lang = $('accent').value;
+    recogniser.continuous = full;
+    recogniser.interimResults = false;
+    recogniser.onlocalstart = () => status('Loading speech recognition on this device… | جارٍ تحميل التعرّف على الكلام على هذا الجهاز…');
+    recogniser.onstart = () => status('Speak the highlighted sentence, then pause | تحدث بالجملة المحددة ثم توقف قليلاً');
+    recogniser.onresult = event => {
+      if (recognition !== recogniser || complete || failed) return;
+      for (let position = Math.max(consumed, event.resultIndex); position < event.results.length; position++) {
+        const segment = event.results[position];
+        if (!segment.isFinal) break;
+        consumed = position + 1;
+        const result = assess(lines[index], segment[0]?.transcript ?? '');
+        if (!result) {
+          status('No recognised words. Try again. | أعد المحاولة');
+          continue;
+        }
+        results[index] = result;
+        index = full ? results.findIndex(item => item === null) : -1;
+        if (index < 0) {
+          complete = true;
+          try { recogniser.stop(); } catch {}
+          return;
+        }
+        selected = index;
+        render();
+        status('Next sentence. Speak, then pause. | الجملة التالية');
+      }
+    };
+    recogniser.onerror = event => {
+      if (recognition !== recogniser) return;
+      failed = true;
+      status('Recognition error (' + event.error + '). Try again. | أعد المحاولة');
+    };
+    recogniser.onend = () => {
+      if (recognition !== recogniser) return;
+      recognition = null;
+      busy = false;
+      render();
+      if (complete) status(full ? 'Full dialogue assessed | اكتمل تقييم الحوار' : 'Assessment complete | تم التقييم');
+      else if (!failed) status('Microphone session ended. Press Speech check to resume. | اضغط لاختبار النطق للمتابعة');
+    };
+    render();
+    recogniser.start();
+  } catch (error) {
+    recognition = null;
+    busy = false;
+    render();
+    status(error.message);
+  }
+}
 $('record').onclick=()=>{if(mode==='full'&&results.every(x=>x!==null)){results=lines.map(()=>null);selected=0}checkSpeech()};
 render();
