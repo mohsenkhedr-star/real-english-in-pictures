@@ -8,7 +8,7 @@ liveVideo.muted=true;liveVideo.loop=true;liveVideo.playsInline=true;liveVideo.pr
 liveVideo.style.width='100%';liveVideo.style.borderRadius='12px';liveVideo.style.display='block';
 liveVideo.setAttribute('aria-label','Live dialogue video');
 const liveNo=(location.pathname.match(/(01-\d{2})\.html/)||[])[1];
-if(liveNo){liveVideo.src=new URL('videos/'+liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideo);}
+if(liveNo){liveVideo.src=new URL(liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideo);}
 function playLiveVideo(){if(liveVideo.src)liveVideo.play().catch(()=>{});}
 function pauseLiveVideo(){liveVideo.pause();}
 
