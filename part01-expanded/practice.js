@@ -2,15 +2,21 @@
 // Live dialogue video: silent clip of this dialogue's book characters, shown
 // above the dialogue. It never autoplays: it starts only when Listen playback
 // starts and pauses when playback stops or finishes, looping while the
-// dialogue audio plays.
+// dialogue audio plays. On every highlighted line the camera focuses on the
+// speaker (Speaker A on the left, Speaker B on the right) and the clip
+// restarts, so the movement lines up with the highlighted line.
+const liveVideoWrap=document.createElement('div');
+liveVideoWrap.style.cssText='width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;display:block;background:#000';
 const liveVideo=document.createElement('video');
 liveVideo.muted=true;liveVideo.loop=true;liveVideo.playsInline=true;liveVideo.preload='metadata';
-liveVideo.style.width='100%';liveVideo.style.borderRadius='12px';liveVideo.style.display='block';
+liveVideo.style.cssText='display:block;position:relative;width:100%;max-width:none;transition:transform .45s ease,width .45s ease';
 liveVideo.setAttribute('aria-label','Live dialogue video');
+liveVideoWrap.append(liveVideo);
 const liveNo=(location.pathname.match(/(01-\d{2})\.html/)||[])[1];
-if(liveNo){liveVideo.src=new URL(liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideo);}
-function playLiveVideo(){if(liveVideo.src)liveVideo.play().catch(()=>{});}
-function pauseLiveVideo(){liveVideo.pause();}
+if(liveNo){liveVideo.src=new URL(liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideoWrap);}
+function setLiveSpeaker(side){liveVideo.style.width='200%';liveVideo.style.transform=side==='right'?'translateX(-50%)':'translateX(0)';}
+function playLiveVideo(){if(!liveVideo.src)return;try{liveVideo.currentTime=0;}catch(e){}liveVideo.play().catch(()=>{});}
+function pauseLiveVideo(){liveVideo.pause();liveVideo.style.width='100%';liveVideo.style.transform='translateX(0)';}
 
 
 // The dialogue controls, continuous recognition, and scorer extend the approved player.
@@ -247,6 +253,8 @@ function play(sequence) {
     cursor = sequence[position];
     const turn = turns[cursor];
     render();
+    setLiveSpeaker(turn.speaker.endsWith('-B') ? 'right' : 'left');
+    playLiveVideo();
     showActiveTurn();
     const next = () => step(position + 1);
     if (!audio) {
