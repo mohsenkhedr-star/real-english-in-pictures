@@ -3,14 +3,97 @@
 // The dialogue controls, continuous recognition, and scorer extend the approved player.
 const $ = id => document.getElementById(id);
 const hero = $("practice");
-const turns = Array.from($("liveDialogue").children, row => ({
-  row,
-  button: row.querySelector(".turn-button"),
-  english: row.querySelector(".english").textContent,
-  speaker: row.dataset.speaker,
-  voiceGender: row.dataset.voiceGender,
-  sentenceId: row.id,
-}));
+
+// ---- Live video (KALIMA) ----
+// One silent video per chapter (the book has one scene picture per chapter).
+// The video sits above the dialogue, never autoplays, and only moves while the
+// dialogue audio plays. Per-page segment map: [A start, B start] in seconds,
+// so the clip seeks to the part where the speaking character is visibly talking.
+// A segment that starts at 5s or later does not loop past the end.
+const livePageMatch = window.location.pathname.match(/(V01-\d\d-\d\d)\.html/);
+const livePageId = livePageMatch ? livePageMatch[1]
+  : (document.querySelector(".dialogue-line")?.id || "").replace(/-S\d+$/, "");
+const liveChapterId = livePageId.split("-").slice(0, 2).join("-");
+const liveSegments = {
+  "V01-01-01": [0, 4], "V01-01-02": [4, 0], "V01-01-03": [0, 4],
+  "V01-02-01": [0, 4], "V01-02-02": [0, 4],
+  "V01-03-01": [3, 7], "V01-03-02": [7, 3],
+  "V01-04-01": [5, 0], "V01-04-02": [0, 5],
+  "V01-05-01": [5, 1], "V01-05-02": [5, 1],
+  "V01-06-01": [3, 6], "V01-06-02": [3, 6],
+};
+// Voice-gender corrections: the page's data-voice-gender is wrong for these
+// speakers (the book's pictures show a female server in V01-04 and two women
+// in V01-05, but the pages mark them male). The TTS fallback must use the
+// picture's genders so a woman never gets a male voice.
+const liveGenders = {
+  "V01-04-01": { A: "female" },
+  "V01-05-01": { A: "female", B: "female" },
+};
+let liveVideo = null;
+if (liveSegments[livePageId]) {
+  liveVideo = document.createElement("video");
+  liveVideo.muted = true;
+  liveVideo.loop = true;
+  liveVideo.playsInline = true;
+  liveVideo.preload = "auto";
+  liveVideo.className = "live-video";
+  liveVideo.setAttribute("aria-label", "Characters from this dialogue");
+  liveVideo.style.cssText = "width:100%;max-width:640px;display:block;margin:0 auto 16px;border-radius:12px;";
+  try {
+    liveVideo.src = new URL(`${liveChapterId}.mp4`, document.currentScript.src).href;
+  } catch {
+    liveVideo.src = `${liveChapterId}.mp4`;
+  }
+  const dialogueList = $("liveDialogue");
+  if (dialogueList && dialogueList.parentNode) dialogueList.parentNode.insertBefore(liveVideo, dialogueList);
+  else hero.prepend(liveVideo);
+}
+function liveSpeakerLetter(turn) {
+  return String(turn.speaker || "").slice(-1);
+}
+function liveSegmentStart(turn) {
+  const seg = liveSegments[livePageId];
+  if (!seg) return 0;
+  return liveSpeakerLetter(turn) === "A" ? seg[0] : seg[1];
+}
+function liveSeek(start) {
+  if (!liveVideo) return;
+  const apply = () => { try { liveVideo.currentTime = start; } catch {} };
+  if (liveVideo.readyState >= 1) apply();
+  else liveVideo.addEventListener("loadedmetadata", apply, { once: true });
+}
+function startLiveVideo(turn) {
+  if (!liveVideo) return;
+  const start = liveSegmentStart(turn);
+  liveVideo.loop = start < 5;
+  liveSeek(start);
+  liveVideo.play().catch(() => {});
+}
+function pauseLiveVideo() {
+  if (!liveVideo) return;
+  liveVideo.pause();
+}
+function stopLiveVideo() {
+  if (!liveVideo) return;
+  liveVideo.pause();
+  try { liveVideo.currentTime = 0; } catch {}
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) stopLiveVideo(); });
+window.addEventListener("pagehide", () => stopLiveVideo());
+
+const turns = Array.from($("liveDialogue").children, row => {
+  const speakerLetter = String(row.dataset.speaker || "").slice(-1);
+  const genderOverride = liveGenders[livePageId]?.[speakerLetter];
+  return {
+    row,
+    button: row.querySelector(".turn-button"),
+    english: row.querySelector(".english").textContent,
+    speaker: row.dataset.speaker,
+    voiceGender: genderOverride ?? row.dataset.voiceGender,
+    sentenceId: row.id,
+  };
+});
 const modeButtons = { listen: $("all"), single: $("single"), full: $("full") };
 const indices = turns.map((_, index) => index);
 const singleScores = turns.map(() => null);
@@ -135,16 +218,18 @@ function finish(current) {
   if (task !== current) return false;
   task = null;
   cursor = null;
+  stopLiveVideo();
   render();
   return true;
 }
 
 function stop() {
-  if (!task) return;
+  if (!task) { stopLiveVideo(); return; }
   const previous = task;
   task = null;
   cursor = null;
   previous.cancel();
+  stopLiveVideo();
   render();
   status("Stopped.", "تم الإيقاف.");
 }
@@ -186,21 +271,31 @@ function showPlaybackFailure(current) {
 }
 
 function playInBrowser(current, turn, next) {
-  if (!synthesis || !window.SpeechSynthesisUtterance) return showPlaybackFailure(current);
+  if (!synthesis || !window.SpeechSynthesisUtterance) {
+    showPlaybackFailure(current);
+    startLiveVideo(turn);
+    return;
+  }
   current.voices ??= assignVoices(current.accent);
   const voice = current.voices.get(turn.speaker);
-  if (!voice) return showPlaybackFailure(current);
+  if (!voice) {
+    showPlaybackFailure(current);
+    startLiveVideo(turn);
+    return;
+  }
   const utterance = new SpeechSynthesisUtterance(turn.english);
   current.utterance = utterance;
   utterance.voice = voice;
   utterance.lang = current.accent;
   utterance.rate = current.speed;
-  utterance.onend = next;
+  utterance.onstart = () => startLiveVideo(turn);
+  utterance.onend = () => { pauseLiveVideo(); next(); };
   utterance.onerror = () => showPlaybackFailure(current);
   try {
     synthesis.speak(utterance);
   } catch {
     showPlaybackFailure(current);
+    startLiveVideo(turn);
   }
 }
 
@@ -233,7 +328,7 @@ function play(sequence) {
     const turn = turns[cursor];
     render();
     showActiveTurn();
-    const next = () => step(position + 1);
+    const next = () => { pauseLiveVideo(); step(position + 1); };
     if (!audio) {
       playInBrowser(current, turn, next);
       return;
@@ -248,9 +343,11 @@ function play(sequence) {
       audio.pause();
       playInBrowser(current, turn, next);
     };
+    audio.onplaying = () => startLiveVideo(turn);
     audio.onended = () => {
       if (settled || task !== current) return;
       settled = true;
+      pauseLiveVideo();
       next();
     };
     audio.onerror = fallback;
