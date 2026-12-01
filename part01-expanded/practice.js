@@ -199,6 +199,7 @@ function assignVoices(accent) {
 
 function showPlaybackFailure(current) {
   if (task !== current) return;
+  playLiveVideo();
   status(
     "Playback is unavailable for this accent. Try the other accent or reopen the page.",
     "التشغيل غير متاح لهذه اللهجة. جرّب اللهجة الأخرى أو أعد فتح الصفحة."
@@ -215,7 +216,8 @@ function playInBrowser(current, turn, next) {
   utterance.voice = voice;
   utterance.lang = current.accent;
   utterance.rate = current.speed;
-  utterance.onend = next;
+  utterance.onstart = () => { if (task === current) { setLiveSpeaker(turn.speaker.endsWith('-B') ? 'right' : 'left'); playLiveVideo(); } };
+  utterance.onend = () => { pauseLiveVideo(); next(); };
   utterance.onerror = () => showPlaybackFailure(current);
   try {
     synthesis.speak(utterance);
@@ -233,13 +235,14 @@ function play(sequence) {
       if (audio) {
         audio.onended = null;
         audio.onerror = null;
+        audio.onplaying = null;
+        audio.onpause = null;
         audio.pause();
       }
       synthesis?.cancel();
     },
   };
   task = current;
-  playLiveVideo();
   status("Playing…", "جارٍ التشغيل…");
 
   function step(position) {
@@ -254,7 +257,6 @@ function play(sequence) {
     const turn = turns[cursor];
     render();
     setLiveSpeaker(turn.speaker.endsWith('-B') ? 'right' : 'left');
-    playLiveVideo();
     showActiveTurn();
     const next = () => step(position + 1);
     if (!audio) {
@@ -271,9 +273,12 @@ function play(sequence) {
       audio.pause();
       playInBrowser(current, turn, next);
     };
+    audio.onplaying = () => { if (task !== current) return; setLiveSpeaker(turn.speaker.endsWith('-B') ? 'right' : 'left'); playLiveVideo(); };
+    audio.onpause = () => { if (task === current) pauseLiveVideo(); };
     audio.onended = () => {
       if (settled || task !== current) return;
       settled = true;
+      pauseLiveVideo();
       next();
     };
     audio.onerror = fallback;
