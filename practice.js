@@ -2,15 +2,21 @@ const $=id=>document.getElementById(id);
 // Live dialogue video: silent clip of this dialogue's book characters, shown
 // above the dialogue. It never autoplays: it starts only when Listen playback
 // starts and pauses when playback stops or finishes, looping while the
-// dialogue audio plays.
+// dialogue audio plays. On every highlighted line the camera focuses on the
+// speaker (Speaker A on the left, Speaker B on the right) and the clip
+// restarts, so the movement lines up with the highlighted line.
+const liveVideoWrap=document.createElement('div');
+liveVideoWrap.style.cssText='width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;display:block;background:#000';
 const liveVideo=document.createElement('video');
 liveVideo.muted=true;liveVideo.loop=true;liveVideo.playsInline=true;liveVideo.preload='metadata';
-liveVideo.style.width='100%';liveVideo.style.borderRadius='12px';liveVideo.style.display='block';
+liveVideo.style.cssText='display:block;position:relative;width:100%;max-width:none;transition:transform .45s ease,width .45s ease';
 liveVideo.setAttribute('aria-label','Live dialogue video');
+liveVideoWrap.append(liveVideo);
 const liveNo=(location.pathname.match(/(01-\d{2})\.html/)||[])[1];
-if(liveNo){liveVideo.src=new URL(liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideo);}
-function playLiveVideo(){if(liveVideo.src)liveVideo.play().catch(()=>{});}
-function pauseLiveVideo(){liveVideo.pause();}
+if(liveNo){liveVideo.src=new URL(liveNo+'.mp4',location.href).href;const liveSection=document.querySelector('section');if(liveSection)liveSection.prepend(liveVideoWrap);}
+function setLiveSpeaker(side){liveVideo.style.width='200%';liveVideo.style.transform=side==='right'?'translateX(-50%)':'translateX(0)';}
+function playLiveVideo(){if(!liveVideo.src)return;try{liveVideo.currentTime=0;}catch(e){}liveVideo.play().catch(()=>{});}
+function pauseLiveVideo(){liveVideo.pause();liveVideo.style.width='100%';liveVideo.style.transform='translateX(0)';}
 let selected=0,mode='listen',results=lines.map(()=>null),busy=false,recognition,token=0,rec,stream,url;const voiceCache={};
 const speechReady = import(new URL('speech/recognition.js', document.currentScript.src))
   .then(module => module.Recognition, () => window.SpeechRecognition || window.webkitSpeechRecognition);
@@ -20,7 +26,7 @@ function voices(){return window.speechSynthesis?speechSynthesis.getVoices().filt
 function populate(){const vs=voices();for(const [i,id] of ['voiceA','voiceB'].entries()){const el=$(id),old=el.value;el.replaceChildren();vs.forEach(v=>{const o=document.createElement('option');o.value=v.voiceURI;o.textContent=v.name;el.append(o)});if(vs.some(v=>v.voiceURI===old))el.value=old;else if(vs.length)el.selectedIndex=Math.min(i,vs.length-1)}$('voiceNote').textContent=vs.length<2?'Fewer than two matching voices available; install/select adult voices in your device. No random fallback.':'Choose two adult voices; assignments stay fixed throughout playback. Adult age is not guaranteed by browser metadata.'}
 if(window.speechSynthesis){speechSynthesis.onvoiceschanged=populate;populate()}$('accent').onchange=populate;
 function stop(){pauseLiveVideo();token++;if(window.speechSynthesis)speechSynthesis.cancel();if(recognition){try{recognition.abort()}catch{}recognition=null}busy=false;render()}
-function speak(seq){if(!window.speechSynthesis)return status('Speech playback unavailable');const vs=voices(),chosen=['voiceA','voiceB'].map(id=>vs.find(v=>v.voiceURI===$(id).value));stop();const t=token;busy=true;render();playLiveVideo();if(chosen.some(v=>!v))return status('No matching voice available. Choose another accent or install voices.');function step(k){if(t!==token)return;if(k===seq.length){pauseLiveVideo();busy=false;render();return status('Playback complete | انتهى الاستماع')}selected=seq[k];render();const u=new SpeechSynthesisUtterance(lines[selected]);u.voice=chosen[selected%2];u.lang=$('accent').value;u.rate=Number($('speed').value);u.onend=()=>step(k+1);u.onerror=e=>{if(t===token){pauseLiveVideo();busy=false;render();status(e.error)}};status('Listening | استمع');speechSynthesis.speak(u)}step(0)}
+function speak(seq){if(!window.speechSynthesis)return status('Speech playback unavailable');const vs=voices(),chosen=['voiceA','voiceB'].map(id=>vs.find(v=>v.voiceURI===$(id).value));stop();const t=token;busy=true;render();playLiveVideo();if(chosen.some(v=>!v))return status('No matching voice available. Choose another accent or install voices.');function step(k){if(t!==token)return;if(k===seq.length){pauseLiveVideo();busy=false;render();return status('Playback complete | انتهى الاستماع')}selected=seq[k];render();setLiveSpeaker(selected%2?'right':'left');playLiveVideo();const u=new SpeechSynthesisUtterance(lines[selected]);u.voice=chosen[selected%2];u.lang=$('accent').value;u.rate=Number($('speed').value);u.onend=()=>step(k+1);u.onerror=e=>{if(t===token){pauseLiveVideo();busy=false;render();status(e.error)}};status('Listening | استمع');speechSynthesis.speak(u)}step(0)}
 function choose(m){stop();mode=m;results=lines.map(()=>null);selected=0;render();status(m==='single'?'Select a sentence | اختر جملة':m==='full'?'Speak each highlighted sentence | تحدث بالجملة المحددة':'Listening mode | الاستماع')}
 $('listen').onclick=()=>speak(mode==='full'?lines.map((_,j)=>j):[selected]);$('all').onclick=()=>{choose('listen');speak(lines.map((_,j)=>j))};$('end').onclick=stop;$('single').onclick=()=>choose('single');$('full').onclick=()=>choose('full');$('reset').onclick=()=>{stop();if(mode==='single')results[selected]=null;else{results=lines.map(()=>null);selected=0}render();status('Scores reset | تمت إعادة التقييم')};
 async function checkSpeech() {
