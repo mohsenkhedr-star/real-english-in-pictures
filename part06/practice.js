@@ -15,7 +15,7 @@ const livePageId = livePageMatch ? livePageMatch[1]
   : (document.querySelector(".dialogue-line")?.id || "").replace(/-S\d+$/, "");
 const liveSegments = {
   "06-01": [3, 0],
-  "06-02": [0, 5],
+  "06-02": [3, 0],
   "06-03": [0, 2],
   "06-04": [0, 5],
   "06-05": [0, 4],
