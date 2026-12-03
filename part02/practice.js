@@ -14,7 +14,7 @@ const livePageMatch = window.location.pathname.match(/(02-\d\d)\.html/);
 const livePageId = livePageMatch ? livePageMatch[1]
   : (document.querySelector(".dialogue-line")?.id || "").replace(/-S\d+$/, "");
 const liveSegments = {
-  "02-01": [5, 0],
+  "02-01": [0, 5],
   "02-02": [0, 3],
   "02-03": [0, 4],
   "02-04": [0, 1],
