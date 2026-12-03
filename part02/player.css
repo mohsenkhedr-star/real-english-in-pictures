@@ -80,11 +80,7 @@ select { padding: .25rem .35rem; }
   padding: .55rem .75rem;
   scroll-margin: 1rem;
 }
-.dialogue-line.active {
-  background: #fff0ce;
-  border-color: #c79242;
-  border-left-color: var(--gold);
-}
+.dialogue-line.active{background:#ffd34d;border-color:#c79242;border-left-color:#b97f1f;box-shadow:0 0 0 2px #c79242,0 0 18px 4px rgba(247,183,49,.55);}
 .dialogue-line:has(.turn-button:focus-visible) { outline: 3px solid #a36516; outline-offset: 2px; }
 .speaker { color: #34565a; font-size: .83rem; font-weight: 700; margin-bottom: .1rem; }
 .translation { text-align: right; margin-top: .2rem; }
