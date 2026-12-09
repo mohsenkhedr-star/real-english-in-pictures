@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Bad Day · KALIMA</title>
+  <base href="html/">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <span class="brand">KALIMA</span>
+    <a href="index.html">All dialogues <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جميع الحوارات</span></a>
+  </header>
+  <div class="page-title">
+    <div class="chapter bilingual">
+      <span>V3-26 · Feelings, Health & Daily Routines</span>
+      <span lang="ar" dir="rtl">المشاعر والصحة والروتين اليومي</span>
+    </div>
+    <h1>A Bad Day</h1>
+    <p lang="ar" dir="rtl">يوم سيئ</p>
+  </div>
+  <p class="situation">A stressful day at work. Mia comes home upset, and her flatmate Jack helps her calm down. <span lang="ar" dir="rtl">يوم مرهق في العمل. تعود ميا إلى البيت منزعجة، ويساعدها زميلها في السكن جاك على الهدوء.</span></p>
+  <section id="practice" class="panel" data-bundled-audio="true" aria-label="Pronunciation practice">
+    <noscript>
+      <div class="status"><p>Enable JavaScript to listen and check your speech.</p><p lang="ar" dir="rtl">فعّل جافاسكربت للاستماع واختبار النطق.</p></div>
+    </noscript>
+    <div class="settings">
+      <label>Accent <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اللهجة</span>
+        <select id="accent">
+          <option value="en-GB">British | بريطانية</option>
+          <option value="en-US">American | أمريكية</option>
+        </select>
+      </label>
+      <label>Speed <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">السرعة</span>
+        <select id="speed">
+          <option value="1">Normal | عادية</option>
+          <option value="0.75">Slow | بطيئة</option>
+        </select>
+      </label>
+    </div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button id="all" type="button" aria-pressed="true"><span>Listen to all</span><span lang="ar" dir="rtl">استمع للكل</span></button>
+      <button id="single" type="button" aria-pressed="false"><span>Single sentence</span><span lang="ar" dir="rtl">جملة واحدة</span></button>
+      <button id="full" type="button" aria-pressed="false"><span>Full dialogue</span><span lang="ar" dir="rtl">الحوار الكامل</span></button>
+    </div>
+    <div class="controls">
+      <button class="primary" id="listen" type="button" hidden>Listen <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">استمع</span></button>
+      <button class="primary" id="record" type="button" hidden>Speech check <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اختبر نطقك</span></button>
+      <button id="end" type="button" disabled>Stop <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إيقاف</span></button>
+      <button id="reset" type="button" hidden>Reset scores <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إعادة</span></button>
+    </div>
+    <div class="status" role="status" aria-live="polite" aria-atomic="true">
+      <p id="status-en"></p>
+      <p id="status-ar" lang="ar" dir="rtl"></p>
+    </div>
+    <p class="progress" id="count"></p>
+    <ol id="liveDialogue" class="dialogue">
+      <li class="dialogue-line" id="V3-26-S01" data-speaker="V3-26-A" data-voice-gender="female">
+        <p class="speaker">Mia <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">ميا</span></p>
+        <p class="english">What a bad day. My boss blew up at me in front of everyone, and I nearly broke down in tears.</p>
+        <p class="translation" lang="ar" dir="rtl">يا له من يوم سيئ. انفجر مديري غضبًا في وجهي أمام الجميع، وكدت أنهار باكية.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 1 · Mia | اختر الجملة 1" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-26-S02" data-speaker="V3-26-B" data-voice-gender="male">
+        <p class="speaker">Jack <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جاك</span></p>
+        <p class="english">Oh no, that's awful. Come and sit down, take a moment to cool off before you say something you might regret.</p>
+        <p class="translation" lang="ar" dir="rtl">يا إلهي، هذا فظيع. تعالي واجلسي، خذي لحظة لتهدئي قبل أن تقولي شيئًا قد تندمين عليه.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 2 · Jack | اختر الجملة 2" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-26-S03" data-speaker="V3-26-A" data-voice-gender="female">
+        <p class="speaker">Mia <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">ميا</span></p>
+        <p class="english">You're right. I just need to calm down and breathe for a minute.</p>
+        <p class="translation" lang="ar" dir="rtl">معك حق. أحتاج فقط إلى الهدوء والتنفس لدقيقة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 3 · Mia | اختر الجملة 3" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-26-S04" data-speaker="V3-26-B" data-voice-gender="male">
+        <p class="speaker">Jack <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جاك</span></p>
+        <p class="english">Of course. Do you feel up to talking about it, or should we just get a cup of tea?</p>
+        <p class="translation" lang="ar" dir="rtl">بالطبع. هل تشعرين بأنك قادرة على الحديث عن ذلك، أم نكتفي بكوب من الشاي؟</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 4 · Jack | اختر الجملة 4" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-26-S05" data-speaker="V3-26-A" data-voice-gender="female">
+        <p class="speaker">Mia <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">ميا</span></p>
+        <p class="english">Tea first, please. I don't feel up to going back in there today.</p>
+        <p class="translation" lang="ar" dir="rtl">الشاي أولًا، من فضلك. لا أشعر بأنني قادرة على العودة إلى هناك اليوم.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 5 · Mia | اختر الجملة 5" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-26-S06" data-speaker="V3-26-B" data-voice-gender="male">
+        <p class="speaker">Jack <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جاك</span></p>
+        <p class="english">Good idea. Let's cool off together, and tomorrow will feel like a fresh start.</p>
+        <p class="translation" lang="ar" dir="rtl">فكرة جيدة. لنهدأ معًا، وسيبدو الغد كبداية جديدة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 6 · Jack | اختر الجملة 6" aria-pressed="false" hidden></button>
+      </li>
+    </ol>
+    <div id="finalResults" class="results" hidden>
+      <h2>Results <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">النتائج</span></h2>
+      <div class="word-estimate"><p>Scores estimate how closely the recognised words match. They do not measure phonetic pronunciation accuracy.</p><p lang="ar" dir="rtl">تقدّر الدرجات مدى تطابق الكلمات التي تعرّف عليها المتصفح، ولا تقيس دقّة النطق الصوتي.</p></div>
+      <ol id="feedback"></ol>
+      <p id="overall-result" class="overall" hidden>Overall average <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتوسط الكلّي</span> <span id="overall"></span></p>
+    </div>
+  </section>
+  <footer>Author: Mohsen Khedr</footer>
+</main>
+<script src="score.js" defer></script>
+<script src="practice.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Barbecue · KALIMA</title>
+  <base href="html/">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <span class="brand">KALIMA</span>
+    <a href="index.html">All dialogues <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جميع الحوارات</span></a>
+  </header>
+  <div class="page-title">
+    <div class="chapter bilingual">
+      <span>V3-22 · Aussie Life</span>
+      <span lang="ar" dir="rtl">الحياة الأسترالية</span>
+    </div>
+    <h1>The Barbecue</h1>
+    <p lang="ar" dir="rtl">الشواء</p>
+  </div>
+  <p class="situation">A Saturday afternoon in the backyard. Sarah and Tom get the barbecue ready for their friends. <span lang="ar" dir="rtl">عصر يوم السبت في الفناء الخلفي. سارة وتوم يجهّزان الشواء لأصدقائهما.</span></p>
+  <section id="practice" class="panel" data-bundled-audio="true" aria-label="Pronunciation practice">
+    <noscript>
+      <div class="status"><p>Enable JavaScript to listen and check your speech.</p><p lang="ar" dir="rtl">فعّل جافاسكربت للاستماع واختبار النطق.</p></div>
+    </noscript>
+    <div class="settings">
+      <label>Accent <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اللهجة</span>
+        <select id="accent">
+          <option value="en-GB">British | بريطانية</option>
+          <option value="en-US">American | أمريكية</option>
+        </select>
+      </label>
+      <label>Speed <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">السرعة</span>
+        <select id="speed">
+          <option value="1">Normal | عادية</option>
+          <option value="0.75">Slow | بطيئة</option>
+        </select>
+      </label>
+    </div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button id="all" type="button" aria-pressed="true"><span>Listen to all</span><span lang="ar" dir="rtl">استمع للكل</span></button>
+      <button id="single" type="button" aria-pressed="false"><span>Single sentence</span><span lang="ar" dir="rtl">جملة واحدة</span></button>
+      <button id="full" type="button" aria-pressed="false"><span>Full dialogue</span><span lang="ar" dir="rtl">الحوار الكامل</span></button>
+    </div>
+    <div class="controls">
+      <button class="primary" id="listen" type="button" hidden>Listen <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">استمع</span></button>
+      <button class="primary" id="record" type="button" hidden>Speech check <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اختبر نطقك</span></button>
+      <button id="end" type="button" disabled>Stop <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إيقاف</span></button>
+      <button id="reset" type="button" hidden>Reset scores <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إعادة</span></button>
+    </div>
+    <div class="status" role="status" aria-live="polite" aria-atomic="true">
+      <p id="status-en"></p>
+      <p id="status-ar" lang="ar" dir="rtl"></p>
+    </div>
+    <p class="progress" id="count"></p>
+    <ol id="liveDialogue" class="dialogue">
+      <li class="dialogue-line" id="V3-22-S01" data-speaker="V3-22-A" data-voice-gender="female">
+        <p class="speaker">Sarah <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">سارة</span></p>
+        <p class="english">Tom, can you lend a hand with the barbie? I need help with the snags and the salad.</p>
+        <p class="translation" lang="ar" dir="rtl">توم، هل تساعدني في الشواء؟ أحتاج إلى مساعدة في النقانق والسلطة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 1 · Sarah | اختر الجملة 1" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-22-S02" data-speaker="V3-22-B" data-voice-gender="male">
+        <p class="speaker">Tom <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">توم</span></p>
+        <p class="english">Of course. Let's crack on now, the guests will rock up soon and I want everything ready.</p>
+        <p class="translation" lang="ar" dir="rtl">بالطبع. هيا نبدأ العمل بجدية الآن، فالضيوف سيصلون قريبًا وأريد أن يكون كل شيء جاهزًا.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 2 · Tom | اختر الجملة 2" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-22-S03" data-speaker="V3-22-A" data-voice-gender="female">
+        <p class="speaker">Sarah <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">سارة</span></p>
+        <p class="english">Great. Can you chuck in some ice for the esky too, the drinks need to stay cold.</p>
+        <p class="translation" lang="ar" dir="rtl">رائع. هل يمكنك أيضًا أن تضيف بعض الثلج إلى صندوق التبريد، فالمشروبات يجب أن تبقى باردة.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 3 · Sarah | اختر الجملة 3" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-22-S04" data-speaker="V3-22-B" data-voice-gender="male">
+        <p class="speaker">Tom <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">توم</span></p>
+        <p class="english">I will knock off at four today, so we can start the barbie on time.</p>
+        <p class="translation" lang="ar" dir="rtl">سأنتهي من العمل في الرابعة اليوم، لنتمكن من بدء الشواء في موعده.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 4 · Tom | اختر الجملة 4" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-22-S05" data-speaker="V3-22-A" data-voice-gender="female">
+        <p class="speaker">Sarah <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">سارة</span></p>
+        <p class="english">Perfect. Just crack on with the salad while I light the barbecue.</p>
+        <p class="translation" lang="ar" dir="rtl">رائع. واصل العمل على السلطة بينما أشعل الشواية.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 5 · Sarah | اختر الجملة 5" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-22-S06" data-speaker="V3-22-B" data-voice-gender="male">
+        <p class="speaker">Tom <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">توم</span></p>
+        <p class="english">No worries. When everyone rocks up, we will have a great arvo together.</p>
+        <p class="translation" lang="ar" dir="rtl">لا مشكلة. عندما يصل الجميع، سنقضي عصرًا جميلًا معًا.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 6 · Tom | اختر الجملة 6" aria-pressed="false" hidden></button>
+      </li>
+    </ol>
+    <div id="finalResults" class="results" hidden>
+      <h2>Results <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">النتائج</span></h2>
+      <div class="word-estimate"><p>Scores estimate how closely the recognised words match. They do not measure phonetic pronunciation accuracy.</p><p lang="ar" dir="rtl">تقدّر الدرجات مدى تطابق الكلمات التي تعرّف عليها المتصفح، ولا تقيس دقّة النطق الصوتي.</p></div>
+      <ol id="feedback"></ol>
+      <p id="overall-result" class="overall" hidden>Overall average <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتوسط الكلّي</span> <span id="overall"></span></p>
+    </div>
+  </section>
+  <footer>Author: Mohsen Khedr</footer>
+</main>
+<script src="score.js" defer></script>
+<script src="practice.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop In for a Cuppa · KALIMA</title>
+  <base href="html/">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <span class="brand">KALIMA</span>
+    <a href="index.html">All dialogues <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">جميع الحوارات</span></a>
+  </header>
+  <div class="page-title">
+    <div class="chapter bilingual">
+      <span>V3-02 · Everyday Life at Home & Around Town</span>
+      <span lang="ar" dir="rtl">الحياة اليومية في البيت وحول المدينة</span>
+    </div>
+    <h1>Drop In for a Cuppa</h1>
+    <p lang="ar" dir="rtl">زيارة لشرب الشاي</p>
+  </div>
+  <p class="situation">A sunny afternoon at home. Sarah drops in on her neighbour Tom for a cup of tea. <span lang="ar" dir="rtl">بعد ظهر يوم مشمس في البيت. سارة تزور جارها توم لشرب كوب من الشاي.</span></p>
+  <section id="practice" class="panel" data-bundled-audio="true" aria-label="Pronunciation practice">
+    <noscript>
+      <div class="status"><p>Enable JavaScript to listen and check your speech.</p><p lang="ar" dir="rtl">فعّل جافاسكربت للاستماع واختبار النطق.</p></div>
+    </noscript>
+    <div class="settings">
+      <label>Accent <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اللهجة</span>
+        <select id="accent">
+          <option value="en-GB">British | بريطانية</option>
+          <option value="en-US">American | أمريكية</option>
+        </select>
+      </label>
+      <label>Speed <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">السرعة</span>
+        <select id="speed">
+          <option value="1">Normal | عادية</option>
+          <option value="0.75">Slow | بطيئة</option>
+        </select>
+      </label>
+    </div>
+    <div class="modes" role="group" aria-label="Practice mode">
+      <button id="all" type="button" aria-pressed="true"><span>Listen to all</span><span lang="ar" dir="rtl">استمع للكل</span></button>
+      <button id="single" type="button" aria-pressed="false"><span>Single sentence</span><span lang="ar" dir="rtl">جملة واحدة</span></button>
+      <button id="full" type="button" aria-pressed="false"><span>Full dialogue</span><span lang="ar" dir="rtl">الحوار الكامل</span></button>
+    </div>
+    <div class="controls">
+      <button class="primary" id="listen" type="button" hidden>Listen <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">استمع</span></button>
+      <button class="primary" id="record" type="button" hidden>Speech check <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">اختبر نطقك</span></button>
+      <button id="end" type="button" disabled>Stop <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إيقاف</span></button>
+      <button id="reset" type="button" hidden>Reset scores <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">إعادة</span></button>
+    </div>
+    <div class="status" role="status" aria-live="polite" aria-atomic="true">
+      <p id="status-en"></p>
+      <p id="status-ar" lang="ar" dir="rtl"></p>
+    </div>
+    <p class="progress" id="count"></p>
+    <ol id="liveDialogue" class="dialogue">
+      <li class="dialogue-line" id="V3-02-S01" data-speaker="V3-02-A" data-voice-gender="female">
+        <p class="speaker">Sarah <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">سارة</span></p>
+        <p class="english">Hi Tom, I was just passing by, so I thought I'd drop in for a cuppa.</p>
+        <p class="translation" lang="ar" dir="rtl">مرحبًا توم، كنت أمرّ من هنا، ففكرت أن أزورك لشرب كوب من الشاي.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 1 · Sarah | اختر الجملة 1" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-02-S02" data-speaker="V3-02-B" data-voice-gender="male">
+        <p class="speaker">Tom <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">توم</span></p>
+        <p class="english">Come in, Sarah, lovely to see you. We can hang out for a while, I've got the afternoon free.</p>
+        <p class="translation" lang="ar" dir="rtl">تفضلي بالدخول يا سارة، سعيد برؤيتك. يمكننا قضاء بعض الوقت معًا، فأنا متفرغ هذا العصر.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 2 · Tom | اختر الجملة 2" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-02-S03" data-speaker="V3-02-A" data-voice-gender="female">
+        <p class="speaker">Sarah <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">سارة</span></p>
+        <p class="english">Perfect. I should come around more often, I always enjoy our chats.</p>
+        <p class="translation" lang="ar" dir="rtl">رائع. ينبغي أن أزورك أكثر، فأنا أستمتع دائمًا بأحاديثنا.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 3 · Sarah | اختر الجملة 3" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-02-S04" data-speaker="V3-02-B" data-voice-gender="male">
+        <p class="speaker">Tom <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">توم</span></p>
+        <p class="english">Any time. Make yourself at home and chill out, I'll put the kettle on.</p>
+        <p class="translation" lang="ar" dir="rtl">في أي وقت. اشعري وكأنك في بيتك واسترخي، سأشغّل الغلاية.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 4 · Tom | اختر الجملة 4" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-02-S05" data-speaker="V3-02-A" data-voice-gender="female">
+        <p class="speaker">Sarah <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">سارة</span></p>
+        <p class="english">I picked up your favourite biscuits on the way here, so we can share them.</p>
+        <p class="translation" lang="ar" dir="rtl">اشتريت البسكويت المفضل لديك في طريقي إلى هنا، لنتشاركه.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 5 · Sarah | اختر الجملة 5" aria-pressed="false" hidden></button>
+      </li>
+      <li class="dialogue-line" id="V3-02-S06" data-speaker="V3-02-B" data-voice-gender="male">
+        <p class="speaker">Tom <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">توم</span></p>
+        <p class="english">Lovely, thanks. Let's chill out and enjoy a quiet cuppa together.</p>
+        <p class="translation" lang="ar" dir="rtl">جميل، شكرًا. لنسترخي ونستمتع بكوب شاي هادئ معًا.</p>
+        <button class="turn-button" type="button" aria-label="Select sentence 6 · Tom | اختر الجملة 6" aria-pressed="false" hidden></button>
+      </li>
+    </ol>
+    <div id="finalResults" class="results" hidden>
+      <h2>Results <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">النتائج</span></h2>
+      <div class="word-estimate"><p>Scores estimate how closely the recognised words match. They do not measure phonetic pronunciation accuracy.</p><p lang="ar" dir="rtl">تقدّر الدرجات مدى تطابق الكلمات التي تعرّف عليها المتصفح، ولا تقيس دقّة النطق الصوتي.</p></div>
+      <ol id="feedback"></ol>
+      <p id="overall-result" class="overall" hidden>Overall average <span aria-hidden="true">|</span> <span lang="ar" dir="rtl">المتوسط الكلّي</span> <span id="overall"></span></p>
+    </div>
+  </section>
+  <footer>Author: Mohsen Khedr</footer>
+</main>
+<script src="score.js" defer></script>
+<script src="practice.js" defer></script>
+</body>
+</html>
