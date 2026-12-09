@@ -257,7 +257,7 @@ function stop() {
 function availableVoices(accent) {
   return synthesis.getVoices().filter(voice => (
     voice.lang.replace("_", "-").toLowerCase() === accent.toLowerCase()
-    && !/child|kid|junior|baby|whisper/i.test(voice.name)
+    && !/child|kid|junior|baby|whisper|\bana\b|\bnicky\b/i.test(voice.name)
   )).sort((left, right) => left.name.localeCompare(right.name));
 }
 
@@ -270,8 +270,8 @@ function assignVoices(accent) {
     const unused = voices.filter(voice => ![...assignments.values()].includes(voice));
     const saved = unused.find(voice => voice.voiceURI === selectedVoiceIDs.get(key));
     const pattern = speaker.voiceGender === "female"
-      ? /female|samantha|susan|hazel|victoria|zira|serena|kate|emily/i
-      : /\bmale\b|daniel|alex|fred|tom|david|george|oliver|aaron/i;
+      ? /female|samantha|susan|hazel|victoria|zira|serena|kate|emily|aria|jenny|michelle|emma|ava|sonia|libby|karen|moira|tessa|veena|fiona|natasha|amber|sara|jane/i
+      : /\bmale\b|daniel|alex|fred|tom|david|george|oliver|aaron|christopher|eric|guy|roger|andrew|brian|steffan|ryan|mark|kevin|jason|tony|davis/i;
     const choice = saved ?? unused.find(voice => pattern.test(voice.name)) ?? unused[0] ?? voices[0];
     if (choice) {
       selectedVoiceIDs.set(key, choice.voiceURI);

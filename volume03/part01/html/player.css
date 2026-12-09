@@ -113,8 +113,9 @@ footer { margin-top: 1.25rem; font-size: .9rem; }
   border-radius: .55rem;
   padding: .8rem 1rem;
   text-decoration: none;
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
 }
-.catalogue a:hover { border-color: var(--teal); }
+.catalogue a:hover { border-color: var(--teal); transform: translateY(-2px); box-shadow: 0 8px 18px rgba(22, 58, 60, .20); }
 .catalogue .id { color: #496467; font-size: .83rem; margin-bottom: .15rem; }
 .catalogue .title { font-weight: 750; text-decoration: underline; text-underline-offset: .16em; }
 .catalogue [lang="ar"] { text-align: right; }
