@@ -3,7 +3,7 @@
     "id": "06-01",
     "lines": [
       "Have you read the council's proposal?",
-      "Only the summary, so I may be missing some context.",
+      "Only the summary, so I may have missed out on some of the detail.",
       "The committee seems to have reached a deadlock.",
       "Then let's hear both sides before we judge."
     ],
@@ -74,7 +74,7 @@
       "Is there anything I should know before the ceremony?",
       "Customs vary, so it is fine to ask the hosts.",
       "I would like to show respect without making assumptions.",
-      "A thoughtful question is a good place to start."
+      "A thoughtful question is a good way to kick things off."
     ],
     "avatars": [
       "06-04-A",
@@ -97,7 +97,7 @@
       "The path looks different after the rain.",
       "Parts of the soil were washed away into the creek.",
       "Shall we choose another route for our walk?",
-      "Yes, and we can describe what we saw to the park team."
+      "Yes, and we can fill the park team in on what we saw."
     ],
     "avatars": [
       "06-05-A",
@@ -344,7 +344,7 @@
       "How would we keep the main hall cooler during heatwaves?",
       "We could shade the west-facing windows to reduce the need for cooling.",
       "Could we compare the upfront costs and expected emissions reductions for both options?",
-      "Yes. We can show what each estimate assumes about the weather and how we use the hall.",
+      "Yes. We can set out what each estimate assumes about the weather and how we use the hall.",
       "That gives the committee a clear basis for its decision."
     ],
     "avatars": [
