@@ -15,9 +15,9 @@ const livePageId = livePageMatch ? livePageMatch[1]
   : (document.querySelector(".dialogue-line")?.id || "").replace(/-S\d+$/, "");
 const liveChapterId = livePageId.split("-").slice(0, 2).join("-");
 const liveSegments = {
-  "V01-01-01": [0, 4], "V01-01-02": [4, 0], "V01-01-03": [0, 4],
+  "V01-01-01": [0, 4], "V01-01-02": [4, 0], "V01-01-03": [0, 5],
   "V01-02-01": [0, 4], "V01-02-02": [0, 4],
-  "V01-03-01": [3, 7], "V01-03-02": [7, 3],
+  "V01-03-01": [0, 5], "V01-03-02": [0, 5],
   "V01-04-01": [5, 0], "V01-04-02": [0, 5],
   "V01-05-01": [5, 1], "V01-05-02": [5, 1],
   "V01-06-01": [3, 6], "V01-06-02": [3, 6],
@@ -30,17 +30,17 @@ const liveSegments = {
   "V01-13-01": [5, 4], "V01-13-02": [5, 4],
   "V01-14-01": [0, 5], "V01-14-02": [0, 5],
   "V01-15-01": [4, 0], "V01-15-02": [4, 0],
-  "V01-16-01": [6, 0], "V01-16-02": [6, 0], "V01-16-03": [0, 6],
+  "V01-16-01": [0, 5], "V01-16-02": [0, 5], "V01-16-03": [0, 6],
   "V01-17-01": [7, 0], "V01-17-02": [7, 0], "V01-17-03": [7, 0],
   "V01-18-01": [0, 5], "V01-18-02": [0, 5],
   "V01-19-01": [2, 0], "V01-19-02": [2, 0],
   "V01-20-01": [2, 0], "V01-20-02": [0, 2], "V01-20-03": [0, 2],
-  "V01-21-01": [7, 4], "V01-21-02": [7, 4],
+  "V01-21-01": [0, 5], "V01-21-02": [0, 5],
   "V01-22-01": [1, 4], "V01-22-02": [1, 0],
   "V01-23-01": [3, 0], "V01-23-02": [3, 0],
   "V01-24-01": [4, 0], "V01-24-02": [0, 4],
   "V01-25-01": [0, 4], "V01-25-02": [4, 0],
-  "V01-26-01": [4, 0], "V01-26-02": [0, 4], "V01-26-03": [4, 0],
+  "V01-26-01": [4, 0], "V01-26-02": [0, 5], "V01-26-03": [4, 0],
   "V01-27-01": [0, 4], "V01-27-02": [4, 0],
   "V01-28-01": [0, 0], "V01-28-02": [0, 0],
   "V01-29-01": [0, 4], "V01-29-02": [0, 4],
@@ -51,10 +51,10 @@ const liveSegments = {
   "V01-34-01": [0, 3], "V01-34-02": [3, 4],
   "V01-35-01": [0, 1], "V01-35-02": [0, 1],
   "V01-36-01": [2, 1], "V01-36-02": [2, 1],
-  "V01-37-01": [0, 5], "V01-37-02": [5, 0],
+  "V01-37-01": [0, 5], "V01-37-02": [0, 5],
   "V01-38-01": [2, 0], "V01-38-02": [2, 0],
   "V01-39-01": [0, 5], "V01-39-02": [0, 5],
-  "V01-40-01": [5, 2], "V01-40-02": [5, 2],
+  "V01-40-01": [0, 5], "V01-40-02": [5, 2],
 };
 // Voice-gender corrections: the page's data-voice-gender is wrong for these
 // speakers (the book's pictures show a female server in V01-04 and two women
@@ -106,6 +106,25 @@ const liveGenders = {
   "V01-40-01": { B: "female" },
   "V01-40-02": { A: "male", B: "female" },
 };
+// Per-dialogue video overrides (LIKELY round): these dialogues have their own
+// 10 s pan video because the chapter video shows the wrong scene/people.
+// Any dialogue not listed here keeps using the chapter video.
+const liveVideoOverrides = {
+  "V01-01-03": "V01-01-03.mp4",
+  "V01-03-01": "V01-03-01.mp4",
+  "V01-03-02": "V01-03-02.mp4",
+  "V01-04-02": "V01-04-02.mp4",
+  "V01-14-01": "V01-14-01.mp4",
+  "V01-14-02": "V01-14-01.mp4",
+  "V01-16-01": "V01-16-01.mp4",
+  "V01-16-02": "V01-16-01.mp4",
+  "V01-21-01": "V01-21-01.mp4",
+  "V01-21-02": "V01-21-01.mp4",
+  "V01-26-02": "V01-26-02.mp4",
+  "V01-37-01": "V01-37-01.mp4",
+  "V01-37-02": "V01-37-02.mp4",
+  "V01-40-01": "V01-40-01.mp4",
+};
 let liveVideo = null;
 if (liveSegments[livePageId]) {
   liveVideo = document.createElement("video");
@@ -117,9 +136,9 @@ if (liveSegments[livePageId]) {
   liveVideo.setAttribute("aria-label", "Characters from this dialogue");
   liveVideo.style.cssText = "width:100%;max-width:640px;display:block;margin:0 auto 16px;border-radius:12px;";
   try {
-    liveVideo.src = new URL(`${liveChapterId}.mp4`, document.currentScript.src).href;
+    liveVideo.src = new URL(liveVideoOverrides[livePageId] ?? `${liveChapterId}.mp4`, document.currentScript.src).href;
   } catch {
-    liveVideo.src = `${liveChapterId}.mp4`;
+    liveVideo.src = liveVideoOverrides[livePageId] ?? `${liveChapterId}.mp4`;
   }
   const dialogueList = $("liveDialogue");
   if (dialogueList && dialogueList.parentNode) dialogueList.parentNode.insertBefore(liveVideo, dialogueList);
